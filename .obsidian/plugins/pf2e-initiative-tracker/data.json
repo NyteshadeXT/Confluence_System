@@ -1,0 +1,448 @@
+{
+  "players": [],
+  "parties": [
+    {
+      "name": "Deep Wilds",
+      "players": [
+        "Jaina",
+        "Skarr",
+        "Tubs",
+        "Xevious"
+      ],
+      "excludedPlayers": []
+    }
+  ],
+  "defaultParty": null,
+  "statuses": [
+    {
+      "id": "Blinded",
+      "name": "Blinded",
+      "description": ""
+    },
+    {
+      "id": "Broken",
+      "name": "Broken",
+      "description": ""
+    },
+    {
+      "id": "Clumsy",
+      "name": "Clumsy",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Concealed",
+      "name": "Concealed",
+      "description": ""
+    },
+    {
+      "id": "Confused",
+      "name": "Confused",
+      "description": ""
+    },
+    {
+      "id": "Controlled",
+      "name": "Controlled",
+      "description": ""
+    },
+    {
+      "id": "Dazzled",
+      "name": "Dazzled",
+      "description": ""
+    },
+    {
+      "id": "Deafened",
+      "name": "Deafened",
+      "description": ""
+    },
+    {
+      "id": "Doomed",
+      "name": "Doomed",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Drained",
+      "name": "Drained",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Dying",
+      "name": "Dying",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Encumbered",
+      "name": "Encumbered",
+      "description": ""
+    },
+    {
+      "id": "Enfeebled",
+      "name": "Enfeebled",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Fascinated",
+      "name": "Fascinated",
+      "description": ""
+    },
+    {
+      "id": "Fatigued",
+      "name": "Fatigued",
+      "description": ""
+    },
+    {
+      "id": "Fleeing",
+      "name": "Fleeing",
+      "description": ""
+    },
+    {
+      "id": "Friendly",
+      "name": "Friendly",
+      "description": ""
+    },
+    {
+      "id": "Frightened",
+      "name": "Frightened",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Grabbed",
+      "name": "Grabbed",
+      "description": ""
+    },
+    {
+      "id": "Helpful",
+      "name": "Helpful",
+      "description": ""
+    },
+    {
+      "id": "Hidden",
+      "name": "Hidden",
+      "description": ""
+    },
+    {
+      "id": "Hostile",
+      "name": "Hostile",
+      "description": ""
+    },
+    {
+      "id": "Immobilized",
+      "name": "Immobilized",
+      "description": ""
+    },
+    {
+      "id": "Indifferent",
+      "name": "Indifferent",
+      "description": ""
+    },
+    {
+      "id": "Invisible",
+      "name": "Invisible",
+      "description": ""
+    },
+    {
+      "id": "Observed",
+      "name": "Observed",
+      "description": ""
+    },
+    {
+      "id": "Off-Guard",
+      "name": "Off-Guard",
+      "description": ""
+    },
+    {
+      "id": "Paralyzed",
+      "name": "Paralyzed",
+      "description": ""
+    },
+    {
+      "id": "Persistent Damage",
+      "name": "Persistent Damage",
+      "description": ""
+    },
+    {
+      "id": "Petrified",
+      "name": "Petrified",
+      "description": ""
+    },
+    {
+      "id": "Prone",
+      "name": "Prone",
+      "description": ""
+    },
+    {
+      "id": "Quickened",
+      "name": "Quickened",
+      "description": ""
+    },
+    {
+      "id": "Raging",
+      "name": "Raging",
+      "description": ""
+    },
+    {
+      "id": "Restrained",
+      "name": "Restrained",
+      "description": ""
+    },
+    {
+      "id": "Sickened",
+      "name": "Sickened",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Slowed",
+      "name": "Slowed",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Stunned",
+      "name": "Stunned",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Stupefied",
+      "name": "Stupefied",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    },
+    {
+      "id": "Unconscious",
+      "name": "Unconscious",
+      "description": ""
+    },
+    {
+      "id": "Undetected",
+      "name": "Undetected",
+      "description": ""
+    },
+    {
+      "id": "Unfriendly",
+      "name": "Unfriendly",
+      "description": ""
+    },
+    {
+      "id": "Unnoticed",
+      "name": "Unnoticed",
+      "description": ""
+    },
+    {
+      "id": "Wounded",
+      "name": "Wounded",
+      "description": "",
+      "hasAmount": true,
+      "startingAmount": 1
+    }
+  ],
+  "unconsciousId": "Unconscious",
+  "version": [
+    0,
+    1,
+    26
+  ],
+  "canUseDiceRoll": false,
+  "preferStatblockLink": false,
+  "modifier": null,
+  "sync": true,
+  "playerMarker": "default",
+  "monsterMarker": "default",
+  "state": {
+    "creatures": [
+      {
+        "name": "Jaina",
+        "initiative": 9,
+        "static": false,
+        "modifier": 1,
+        "hp": 13,
+        "currentMaxHP": 13,
+        "ac": 11,
+        "currentAC": 11,
+        "note": "Jaina",
+        "path": "Players/Shattering/Jaina.md",
+        "id": "player-note:Players/Shattering/Jaina.md",
+        "currentHP": 13,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "needsInitiativeReroll": false,
+        "number": 0,
+        "enabled": true,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
+      },
+      {
+        "name": "Skarr",
+        "initiative": 8,
+        "static": false,
+        "modifier": 1,
+        "hp": 11,
+        "currentMaxHP": 11,
+        "ac": 11,
+        "currentAC": 11,
+        "note": "Skarr",
+        "path": "Players/Shattering/Skarr.md",
+        "id": "player-note:Players/Shattering/Skarr.md",
+        "currentHP": 11,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "needsInitiativeReroll": false,
+        "number": 0,
+        "enabled": true,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
+      },
+      {
+        "name": "Tubs",
+        "initiative": 3,
+        "static": false,
+        "modifier": 1,
+        "hp": 11,
+        "currentMaxHP": 11,
+        "ac": 11,
+        "currentAC": "11",
+        "note": "Tubs",
+        "path": "Players/Shattering/Tubs.md",
+        "id": "player-note:Players/Shattering/Tubs.md",
+        "currentHP": 11,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "needsInitiativeReroll": false,
+        "number": 0,
+        "enabled": true,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
+      },
+      {
+        "name": "Xevious",
+        "initiative": 9,
+        "static": false,
+        "modifier": 0,
+        "hp": 14,
+        "currentMaxHP": 14,
+        "ac": 10,
+        "currentAC": "10",
+        "note": "Xevious",
+        "path": "Players/Shattering/Xevious.md",
+        "id": "player-note:Players/Shattering/Xevious.md",
+        "currentHP": 14,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "needsInitiativeReroll": false,
+        "number": 0,
+        "enabled": true,
+        "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
+      },
+      {
+        "name": "Blood Hawk",
+        "initiative": 18,
+        "static": false,
+        "modifier": 5,
+        "hp": 27,
+        "currentMaxHP": 27,
+        "ac": 15,
+        "currentAC": 15,
+        "path": "Bestiary/Monster Manual 2/Blood Hawk.md",
+        "id": "ID_c8c85828ab2b",
+        "currentHP": 27,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "needsInitiativeReroll": false,
+        "number": 1,
+        "enabled": true,
+        "level": 1,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Blood Hawk",
+        "initiative": 24,
+        "static": false,
+        "modifier": 5,
+        "hp": 27,
+        "currentMaxHP": 27,
+        "ac": 15,
+        "currentAC": 15,
+        "path": "Bestiary/Monster Manual 2/Blood Hawk.md",
+        "id": "ID_e87b69f908a9",
+        "currentHP": 27,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": null,
+        "needsInitiativeReroll": false,
+        "number": 2,
+        "enabled": true,
+        "level": 1,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      }
+    ],
+    "state": false,
+    "name": "The Silent Hunt",
+    "round": 1,
+    "logFile": ""
+  },
+  "condense": false,
+  "clamp": true,
+  "autoKnockout": true,
+  "beginnerTips": true,
+  "displayDifficulty": true,
+  "encounters": {},
+  "warnedAboutImports": false,
+  "openState": {
+    "battle": true,
+    "party": true,
+    "status": true,
+    "plugin": true,
+    "player": true,
+    "builder": true
+  },
+  "hpOverflow": "ignore",
+  "additiveTemp": false,
+  "logging": false,
+  "logFolder": "/",
+  "useLegacy": false,
+  "diplayPlayerHPValues": true,
+  "builder": {
+    "showParty": true,
+    "showXP": true,
+    "sidebarIcon": true
+  },
+  "rollPlayerInitiatives": 0
+}

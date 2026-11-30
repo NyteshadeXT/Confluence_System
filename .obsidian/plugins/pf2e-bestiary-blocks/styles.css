@@ -1,0 +1,282 @@
+/* @settings
+name: PF2e Bestiary Blocks
+id: pf2e-bestiary-blocks
+settings:
+  - id: pf2-bestiary-follow-theme
+    title: Follow active theme
+    description: Use the active theme’s colors and fonts. With ITS Theme, this also uses its statblock styling when enabled.
+    type: class-toggle
+    default: false
+  - id: pf2-bestiary-text-size
+    title: Text size
+    type: variable-number-slider
+    default: 0.94
+    min: 0.75
+    max: 1.5
+    step: 0.01
+    format: rem
+  - id: pf2-bestiary-card-width
+    title: Maximum card width
+    type: variable-number-slider
+    default: 48
+    min: 24
+    max: 72
+    step: 1
+    format: rem
+  - id: pf2-bestiary-hide-portraits
+    title: Hide portraits
+    type: class-toggle
+    default: false
+  - id: pf2-bestiary-hide-sources
+    title: Hide source credits
+    type: class-toggle
+    default: false
+*/
+
+.pf2-statblock {
+    --pf2-surface: #fffdf7;
+    --pf2-ink: #211e1a;
+    --pf2-heading-ink: var(--pf2-ink);
+    --pf2-rule: #383127;
+    --pf2-trait-border: #c8a767;
+    --pf2-trait-bg: #651f16;
+    --pf2-trait-ink: #fffdf7;
+    --pf2-size-bg: #25624c;
+    --pf2-uncommon-bg: #96511b;
+    --pf2-rare-bg: #285579;
+    --pf2-unique-bg: #613c72;
+    --pf2-link: #305044;
+    --pf2-font: var(--font-interface, system-ui, sans-serif);
+    --pf2-heading-font: "Arial Narrow", "Roboto Condensed", var(--pf2-font);
+    --pf2-font-size: var(--pf2-bestiary-text-size, 0.94rem);
+    --pf2-line-height: 1.32;
+    --pf2-width: var(--pf2-bestiary-card-width, 48rem);
+    --pf2-padding: 0.8rem 1rem;
+    --pf2-portrait-display: block;
+    --pf2-portrait-width: 23cqi;
+    --pf2-portrait-gap: 0.85rem;
+    --pf2-source-display: block;
+    --pf2-hanging-indent: 0.8em;
+    --pf2-roll-result-bg: color-mix(in srgb, var(--pf2-surface) 86%, #d79526);
+    --pf2-roll-result-accent: #9b6717;
+    --pf2-action-icon-gap: 0.25em;
+
+    container-type: inline-size;
+    display: flow-root;
+    box-sizing: border-box;
+    inline-size: 100%;
+    max-inline-size: var(--pf2-width);
+    padding: var(--pf2-padding);
+    background: var(--pf2-surface);
+    color: var(--pf2-ink);
+    font-family: var(--pf2-font);
+    font-size: var(--pf2-font-size);
+    line-height: var(--pf2-line-height);
+    overflow-wrap: break-word;
+}
+
+.pf2-bestiary-follow-theme .pf2-statblock {
+    --pf2-surface: var(--statblock-background-color, var(--background-primary, #fffdf7));
+    --pf2-ink: var(--statblock-font-color, var(--text-normal, #211e1a));
+    --pf2-heading-ink: var(--statblock-heading-font-color, var(--pf2-ink));
+    --pf2-rule: var(--statblock-rule-color, var(--background-modifier-border, #383127));
+    --pf2-link: var(--link-color, var(--pf2-ink));
+    --pf2-font: var(--statblock-content-font, var(--font-text, system-ui, sans-serif));
+    --pf2-heading-font: var(--statblock-heading-font, var(--h1-font, var(--pf2-font)));
+    --pf2-roll-result-accent: var(--interactive-accent, #9b6717);
+    --pf2-roll-result-bg: var(--background-secondary, var(--pf2-surface));
+}
+
+.pf2-bestiary-hide-portraits .pf2-statblock { --pf2-portrait-display: none; }
+.pf2-bestiary-hide-sources .pf2-statblock { --pf2-source-display: none; }
+
+.pf2-statblock .pf2-statblock__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.45rem;
+    border-block-end: 1px solid var(--pf2-rule);
+    color: var(--pf2-heading-ink);
+    font-family: var(--pf2-heading-font);
+    font-size: 1.18em;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.pf2-statblock .pf2-statblock__level { flex-shrink: 0; }
+.pf2-statblock .pf2-statblock__traits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin-block: 0.18rem 0.3rem;
+}
+.pf2-statblock .pf2-statblock__trait {
+    padding: 0.04em 0.42em;
+    border: 1px solid var(--pf2-trait-border);
+    background: var(--pf2-trait-bg);
+    color: var(--pf2-trait-ink);
+    font: 800 0.76em / 1.25 var(--pf2-heading-font);
+    text-transform: uppercase;
+}
+.pf2-statblock .pf2-statblock__trait[data-kind="size"] { background: var(--pf2-size-bg); }
+.pf2-statblock .pf2-statblock__trait[data-kind="uncommon"] { background: var(--pf2-uncommon-bg); }
+.pf2-statblock .pf2-statblock__trait[data-kind="rare"] { background: var(--pf2-rare-bg); }
+.pf2-statblock .pf2-statblock__trait[data-kind="unique"] { background: var(--pf2-unique-bg); }
+.pf2-statblock .pf2-statblock__trait :is(p, div) { display: inline; margin: 0; }
+.pf2-statblock a.internal-link, .pf2-statblock a.external-link { color: var(--pf2-link); }
+.pf2-statblock .pf2-statblock__trait a { color: inherit; text-decoration: none; }
+.pf2-statblock .pf2-statblock__trait a:hover { text-decoration: underline; }
+
+.pf2-statblock .pf2-statblock__section {
+    padding-block: 0.22em;
+}
+.pf2-statblock .pf2-statblock__section + .pf2-statblock__section::before {
+    content: "";
+    display: block;
+    overflow: hidden;
+    border-block-start: 1px solid var(--pf2-rule);
+    margin-block-end: 0.22em;
+}
+.pf2-statblock .pf2-statblock__row > p {
+    margin: 0;
+    padding-inline-start: var(--pf2-hanging-indent);
+    text-indent: calc(-1 * var(--pf2-hanging-indent));
+}
+.pf2-statblock .pf2-statblock__row > p + p { margin-block-start: 0.25em; }
+.pf2-statblock .pf2-statblock__row + .pf2-statblock__row { margin-block-start: 0.15em; }
+.pf2-statblock .pf2-statblock__row strong { color: inherit; }
+
+.pf2-statblock .pf2-statblock__portrait {
+    display: var(--pf2-portrait-display);
+    float: right;
+    inline-size: var(--pf2-portrait-width);
+    margin: 0.15rem 0 0.4rem var(--pf2-portrait-gap);
+}
+.pf2-statblock .pf2-statblock__body:not(:has(.pf2-statblock__portrait img)) .pf2-statblock__portrait { display: none; }
+.pf2-statblock .pf2-statblock__portrait img {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+    margin-inline: auto;
+    cursor: zoom-in;
+}
+.pf2-statblock :is(.pf2-statblock__portrait, .pf2-statblock__source) p { margin: 0; }
+.pf2-statblock .pf2-statblock__source {
+    display: var(--pf2-source-display);
+    margin-block-start: 0.45em;
+    font-size: 0.85em;
+}
+
+@container (max-width: 25rem) {
+    .pf2-statblock .pf2-statblock__portrait {
+        float: none;
+        inline-size: min(45%, 10rem);
+        margin: 0.25rem auto 0.5rem;
+    }
+    .pf2-statblock .pf2-statblock__header {
+        flex-wrap: wrap;
+    }
+}
+
+.pf2-statblock-combatant {
+    box-sizing: border-box;
+    align-self: stretch;
+    flex: 1 1 auto;
+    inline-size: 100%;
+    min-inline-size: 0;
+}
+
+.pf2-statblock-art-preview {
+    position: fixed;
+    z-index: var(--layer-tooltip, 10000);
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-m, 8px);
+    background: var(--background-primary);
+    box-shadow: var(--shadow-l);
+    pointer-events: none;
+}
+
+.pf2-bestiary-search__filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+    gap: 0.5rem;
+}
+.pf2-bestiary-search__filters label:first-child { grid-column: 1 / -1; }
+.pf2-bestiary-search__filters :is(input, select) {
+    display: block;
+    inline-size: 100%;
+    margin-block-start: 0.2rem;
+}
+.pf2-bestiary-search__results {
+    display: grid;
+    gap: 0.3rem;
+    max-block-size: 55vh;
+    overflow: auto;
+    padding: 0.25rem;
+}
+.pf2-bestiary-search [hidden] { display: none; }
+.pf2-bestiary-search__result {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    min-block-size: 2rem;
+    block-size: auto;
+    text-align: start;
+}
+.pf2-bestiary-search__result span:last-child { flex-shrink: 0; }
+.pf2-bestiary-search__actions { margin-block-end: 0.6rem; }
+
+.pf2-bestiary-search__result { inline-size: 100%; white-space: normal; }
+.pf2-bestiary-search__result span:first-child { overflow-wrap: anywhere; }
+
+.pf2-statblock button.pf2-statblock__roll {
+    display: inline;
+    padding: 0;
+    height: auto;
+    background: transparent;
+    color: inherit;
+    box-shadow: none;
+    font: inherit;
+    text-decoration: underline dotted;
+    text-underline-offset: 0.16em;
+    cursor: pointer;
+}
+
+.pf2-statblock__roll-result:not(:empty) {
+    display: block;
+    inline-size: fit-content;
+    box-sizing: border-box;
+    max-inline-size: 100%;
+    margin-block: 0.3em 0.45em;
+    margin-inline-start: var(--pf2-hanging-indent);
+    padding: 0.22em 0.6em;
+    border-inline-start: 3px solid var(--pf2-roll-result-accent);
+    border-radius: 0.2em;
+    background: var(--pf2-roll-result-bg);
+    color: var(--pf2-ink);
+    font-weight: 600;
+}
+
+.pf2-statblock .pf2-actions {
+    display: inline-block;
+    padding-inline: var(--pf2-action-icon-gap) !important;
+    margin-inline: 0 !important;
+    white-space: nowrap;
+}
+
+.pf2-statblock button.pf2-statblock__ability-roll {
+    margin-inline-start: var(--pf2-hanging-indent);
+    padding: 0.16em 0.3em;
+}
+
+.pf2-statblock--dungeon .pf2-statblock__group-title {
+    margin: 0 0 0.2em;
+    font-family: var(--pf2-heading-font);
+    font-size: 1em;
+    font-weight: 800;
+    color: var(--pf2-heading-ink);
+}

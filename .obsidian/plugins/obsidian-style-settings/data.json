@@ -17,5 +17,6 @@
   "ITS@@code-bg@@light": "#1B2735",
   "ITS@@code-text@@light": "#53A8FF",
   "ITS@@code-bg@@dark": "#1B2735",
-  "ITS@@code-text@@dark": "#53A8FF"
+  "ITS@@code-text@@dark": "#53A8FF",
+  "pf2e-bestiary-blocks@@pf2-bestiary-follow-theme": true
 }

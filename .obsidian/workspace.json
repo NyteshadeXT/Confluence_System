@@ -36,34 +36,17 @@
             }
           },
           {
-            "id": "c89bed9f09a9c567",
-            "type": "leaf",
-            "dimension": 20,
-            "state": {
-              "type": "ttrpg-tools-screen-controller",
-              "state": {
-                "payload": {
-                  "kind": "image",
-                  "source": "app://617cd9714292ab4bb1b26e93c071a83c9cdd/C:/Users/kkroe/Documents/Obsidian/Confluence_System/zz_attachments/essence-mind.png?1786314570031",
-                  "filePath": "zz_attachments/essence-mind.png"
-                }
-              },
-              "icon": "layout-dashboard",
-              "title": "Player screen controller"
-            }
-          },
-          {
             "id": "b3210b5061077ddf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Uncommon/Perception & Mastery/Mind.md",
+                "file": "Dungeons/Deep Wilds.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Mind"
+              "title": "Deep Wilds"
             }
           },
           {
@@ -92,6 +75,20 @@
               },
               "icon": "lucide-file",
               "title": "Cheat Sheet - Powers - System Data Library"
+            }
+          },
+          {
+            "id": "fc1a90b8a2264532",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Players/Shattering/Tubs.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Tubs"
             }
           }
         ],
@@ -242,30 +239,40 @@
             }
           },
           {
-            "id": "8aaae81255e04a43",
+            "id": "58ea1bafda04c38d",
             "type": "leaf",
             "state": {
-              "type": "initiative-tracker-view",
+              "type": "pf2e-bestiary-search",
+              "state": {},
+              "icon": "skull",
+              "title": "PF2e Bestiary"
+            }
+          },
+          {
+            "id": "6d1607c27bc48da6",
+            "type": "leaf",
+            "state": {
+              "type": "pf2e-initiative-tracker-view",
               "state": {},
               "icon": "initiative-tracker",
-              "title": "Initiative Tracker"
+              "title": "PF2e Initiative Tracker"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       },
       {
-        "id": "4e4d25b265416d24",
+        "id": "4f98a4cc507b9bb5",
         "type": "tabs",
         "children": [
           {
-            "id": "46346279d7798bcb",
+            "id": "f217e7f07ee69ee3",
             "type": "leaf",
             "state": {
-              "type": "initiative-tracker-creature-view",
+              "type": "pf2e-initiative-tracker-creature-view",
               "state": {
-                "creatureId": "ID_a939191a0bc8",
-                "creatureName": "Blood Hawk"
+                "creatureId": "player-note:Players/Shattering/Xevious.md",
+                "creatureName": "Xevious"
               },
               "icon": "initiative-tracker-creature-view",
               "title": "Combatant"
@@ -286,59 +293,38 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "initiative-tracker:Initiative Tracker Encounter Builder": false,
-      "obsidian-5e-statblocks:Open Creature pane": false,
-      "randomness:Open Randomness generator browser": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian42-brat:BRAT": false,
+      "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "floating": {
-    "id": "2d2f7dddc9dabe45",
-    "type": "floating",
-    "children": [
-      {
-        "id": "3ca51c2a0161dfde",
-        "type": "window",
-        "children": [
-          {
-            "id": "00eff4d9898451ee",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "84448e80c858b1e0",
-                "type": "leaf",
-                "state": {
-                  "type": "ttrpg-tools-screen-view",
-                  "state": {
-                    "payload": {
-                      "kind": "image",
-                      "source": "app://617cd9714292ab4bb1b26e93c071a83c9cdd/C:/Users/kkroe/Documents/Obsidian/Confluence_System/zz_attachments/essence-mind.png?1786314570031",
-                      "filePath": "zz_attachments/essence-mind.png"
-                    }
-                  },
-                  "icon": "monitor-up",
-                  "title": "Screen"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 3456,
-        "y": -216,
-        "width": 640,
-        "height": 672,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "c89bed9f09a9c567",
+  "active": "b3210b5061077ddf",
   "lastOpenFiles": [
-    "Essence Powers/Powers Query.md",
-    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
-    "Essence Powers/E/Eyebite.md",
+    "Players/Shattering/Xevious.md",
+    "Players/Shattering/Tubs.md",
+    "Players/Shattering/Skarr.md",
+    "Players/Shattering/Jaina.md",
+    "Bestiary/Monster Manual 2/Blood Hawk.md",
+    "Dungeons/Deep Wilds.md",
     "zz-templates/Templete - Item.md",
+    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
+    "zz-attachments/Pasted image 20260726175649.png",
+    "zz-attachments/xevious.png",
+    "zz-attachments/tubs.jpg",
+    "zz-attachments/skarr.jpg",
+    "zz-attachments/jaina.png",
+    "Players/Shattering",
+    "Players",
+    "Bestiary/Monster Manual/Green Dragon (Young).md",
+    "Bestiary/Monster Manual/Needlefang Drake Swarm.md",
+    "Bestiary/Monster Manual/Deathjump Spider.md",
+    "Bestiary/Homebrew/Myconid Sporekin.md",
+    "Bestiary/Monster Manual 2/Bloodthorn Vine.md",
+    "Bestiary/Monster Manual 2/Myconid Guard.md",
+    "Bestiary/Monster Manual 2/Ankheg Broodling.md",
+    "Essences/Uncommon/Perception & Mastery/Mind.md",
+    "Essence Powers/Powers Query.md",
+    "Essence Powers/E/Eyebite.md",
     "Essence Powers/L/Lance_of_Faith.md",
     "Equipment/Weapons/Dagger (Dungeon-Born).md",
     "Rules/Rules for Dungeons.md",
@@ -347,39 +333,18 @@
     "Essence Powers/E/Exacting_Strike.md",
     "Essence Powers/E/Eldritch_Blast.md",
     "Essence Powers/C/Cleave.md",
-    "Equipment/Wyrmtooth.md",
-    "Equipment/Temp Potency Note.md",
-    "Equipment/Foundation Sigil.md",
-    "Dungeons/Current Map Status.md",
-    "Dungeons/Deep Wilds.md",
-    "Equipment/Crafting Resources/Corpse Flower.md",
-    "Essences/Uncommon/Perception & Mastery/Mind.md",
-    "Essence Powers/C/Chill_Wind.md",
-    "Essence Powers/C/Cause_Fear.md",
-    "Essence Powers/B/Brute_Strike.md",
-    "Essence Powers/S/Staggering_Smite.md",
-    "Essence Powers/P/Passing_Attack.md",
-    "Essence Powers/D/Deft_Strike.md",
-    "Essence Powers/S/Split_the_Sky.md",
-    "zz_attachments/Pasted image 20260824223236.png",
+    "zz-attachments/Pasted image 20260824223236.png",
     "ZoomMap/PlayerScreen/Fog/image-zz_attachments-deep-wilds-dungeon.png.png",
     "Equipment/Consumables",
     "Equipment/Crafting Resources",
     "Equipment/Armor & Shields",
     "Equipment/Weapons",
     "zz_attachments/deep-wilds-emerald-proving-ground.png.crdownload",
-    "zz_attachments/green-dragon.png",
-    "zz_attachments/deep-wilds-emerald-proving-ground.png",
-    "zz_attachments/deep-wilds-webbed-hollow.png",
-    "zz_attachments/deep-wilds-sporekin-enclave.png",
-    "zz_attachments/healing-potion.png",
-    "zz_attachments/deathjump-spider.png",
-    "zz_attachments/spiderling.png",
+    "zz-attachments/green-dragon.png",
+    "zz-attachments/deep-wilds-emerald-proving-ground.png",
+    "zz-attachments/deep-wilds-webbed-hollow.png",
     "zz-templates",
-    "zz_attachments/myconid-rotpriest.png",
     "Bestiary/Homebrew",
-    "Essences/Rare/Multiplicity & Division",
-    "Essences/Rare/Malice & Spiritual Corruption",
-    "Essences/Uncommon/Corruption & Taint"
+    "Essences/Rare/Multiplicity & Division"
   ]
 }

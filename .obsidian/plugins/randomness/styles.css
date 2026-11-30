@@ -439,6 +439,64 @@
     border-color: var(--interactive-accent);
 }
 
+/* Favourites sort toggle on the section header (issue #15). Sits
+ * after the count badge; accent border when a non-default sort is
+ * active so the user can see why rows aren't in pin order. */
+.randomness-browser-fav-sort-btn {
+    background: var(--background-secondary);
+    color: var(--text-muted);
+    border: 1px solid var(--background-modifier-border);
+    padding: 0 0.35em;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8em;
+    line-height: 1.3;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+.randomness-browser-fav-sort-btn:hover {
+    background: var(--background-modifier-hover);
+    color: var(--text-normal);
+}
+
+.randomness-browser-fav-sort-btn-active {
+    color: var(--text-normal);
+    border-color: var(--interactive-accent);
+}
+
+/* ▲▼ manual reorder buttons on favourite rows. Stacked vertically
+ * and compact so they don't push the Roll button out of line. */
+.randomness-browser-move {
+    display: inline-flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 1px;
+}
+
+.randomness-browser-move-btn {
+    background: transparent;
+    color: var(--text-muted);
+    border: none;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    cursor: pointer;
+    font-size: 0.55em;
+    line-height: 1;
+    height: 0.9em;
+}
+
+.randomness-browser-move-btn:hover:not(:disabled) {
+    color: var(--text-normal);
+    background: transparent;
+}
+
+.randomness-browser-move-btn:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
 /* Table name + optional source-file subtitle. The pinned-section
  * variant stacks them vertically (display: flex column on the
  * containing label wrap). Regular tree shows just the name. */
@@ -478,15 +536,51 @@
 }
 
 .randomness-browser-result {
-    border-top: 1px solid var(--background-modifier-border);
-    padding-top: 0.5em;
-    /* Cap height so a very long result doesn't push the list out of
-     * view; the body itself scrolls if needed. */
+    /* The grip above draws the divider line. Cap height so a very
+     * long result doesn't push the list out of view; the body
+     * itself scrolls if needed. */
     max-height: 40%;
     display: flex;
     flex-direction: column;
     gap: 0.4em;
     flex-shrink: 0;
+}
+
+/* Dragged to a size: the grip sets an explicit height and the
+ * 40% cap no longer applies. */
+.randomness-browser-result.is-sized {
+    max-height: none;
+    min-height: 0;
+}
+
+/* Drag grip between the tree and the result panel. Sits on the
+ * panel's top border; drag to resize, double-click to reset. */
+.randomness-browser-result-grip {
+    flex-shrink: 0;
+    height: 9px;
+    margin: -4px 0;
+    cursor: ns-resize;
+    position: relative;
+    touch-action: none;
+}
+.randomness-browser-result-grip::before {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; top: 4px;
+    border-top: 1px solid var(--background-modifier-border);
+}
+.randomness-browser-result-grip::after {
+    content: "";
+    position: absolute;
+    left: 50%; top: 3px;
+    width: 28px; height: 3px;
+    margin-left: -14px;
+    border-radius: 2px;
+    background: var(--background-modifier-border);
+}
+.randomness-browser-result-grip:hover::after,
+.randomness-browser-result-grip.is-dragging::after {
+    background: var(--interactive-accent);
 }
 
 .randomness-browser-result-hint {
@@ -534,6 +628,10 @@
     border-radius: 3px;
     padding: 0.5em;
     overflow-y: auto;
+    /* Fill whatever height the panel has (sized or capped) and
+     * scroll inside it rather than pushing the panel taller. */
+    flex: 1 1 auto;
+    min-height: 0;
     /* Keep whitespace from multi-result rolls (newline-joined). */
     white-space: pre-wrap;
     font-family: inherit;
@@ -693,6 +791,8 @@
   background: var(--background-modifier-hover); color: var(--text-normal);
   font-weight: 600;
 }
+/* settings: the per-tab "Show … tab" toggles sit under one heading row */
+.randomness-setting-indent { padding-left: 1.5em; }
 
 /* overlay icon buttons (PNG top-left, lock/copy top-right) */
 .randomness-portrait-iconbtn {
@@ -1128,6 +1228,93 @@
 .randomness-deck-block .randomness-deck-card-img {
     height: 340px;
 }
+/* Multi-card deal (`deck:Name|5`): the hand as a wrapping row of
+   smaller cards, oldest-dealt first. */
+.randomness-deck-hand {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 8px;
+}
+.randomness-deck-hand .randomness-deck-card {
+    margin: 0;
+    flex: 0 1 auto;
+    max-width: 150px;
+}
+.randomness-deck-block .randomness-deck-hand .randomness-deck-card-img {
+    height: 170px;
+}
+.randomness-deck-block:has(.randomness-deck-hand) {
+    max-width: 680px;
+}
+/* Dungeon grids (`deck:Name|2x2`): W×H tiles, each turned its own
+   way; hover a tile for its reroll/rotate buttons. Quarter-turn
+   decks should use square card art — a 90°-turned rectangle
+   overflows its cell. */
+.randomness-deck-gridblock {
+    max-width: fit-content;
+}
+.randomness-deck-grid {
+    display: grid;
+    gap: 6px;
+    justify-content: center;
+    margin: 4px auto;
+}
+.randomness-deck-tile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.randomness-deck-tile-img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+}
+.randomness-deck-tile-img.is-reversed {
+    transform: rotate(180deg);
+}
+.randomness-deck-tile-img.is-turned-right {
+    transform: rotate(90deg);
+}
+.randomness-deck-tile-img.is-turned-left {
+    transform: rotate(-90deg);
+}
+.randomness-deck-tile-text {
+    font-size: var(--font-ui-small);
+    text-align: center;
+    padding: 4px;
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    align-self: stretch;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+}
+.randomness-deck-tilebtns {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    display: flex;
+    gap: 2px;
+    opacity: 0;
+    transition: opacity 120ms ease;
+}
+.randomness-deck-tile:hover .randomness-deck-tilebtns,
+.randomness-deck-tilebtns:focus-within {
+    opacity: 0.95;
+}
+.randomness-deck-tilebtn {
+    font-size: var(--font-ui-smaller);
+    padding: 0 4px;
+    cursor: pointer;
+}
+.randomness-deck-grid-hint {
+    grid-column: 1 / -1;
+}
 .randomness-deck-block-controls {
     display: flex;
     align-items: center;
@@ -1151,6 +1338,12 @@
 }
 .randomness-deck-card-img.is-reversed {
     transform: rotate(180deg);
+}
+.randomness-deck-card-img.is-turned-right {
+    transform: rotate(90deg);
+}
+.randomness-deck-card-img.is-turned-left {
+    transform: rotate(-90deg);
 }
 .randomness-deck-card-name {
     font-weight: 600;
@@ -1219,10 +1412,29 @@
 .randomness-deck-inline-img.is-reversed {
     transform: rotate(180deg);
 }
+.randomness-deck-inline-img.is-turned-right {
+    transform: rotate(90deg);
+}
+.randomness-deck-inline-img.is-turned-left {
+    transform: rotate(-90deg);
+}
+.randomness-deck-turn-select {
+    margin-right: 6px;
+}
 .randomness-deck-inline-name {
     font-weight: 600;
 }
 .randomness-deck-inline-count {
     color: var(--text-muted);
     font-size: var(--font-ui-smaller);
+}
+
+/* Controls rendered into a note are not text, and starting a
+ * drag-select on one is never useful. `makeEditorSafe()` adds this
+ * class unless the element is a whole rendered result — those people
+ * do select and copy. A class rather than an inline style so no
+ * JavaScript writes to `el.style`; it survives `cloneNode` just the
+ * same, which the editor guard relies on. */
+.randomness-no-select {
+    user-select: none;
 }

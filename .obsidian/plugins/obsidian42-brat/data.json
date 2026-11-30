@@ -1,0 +1,29 @@
+{
+  "pluginList": [
+    "NyteshadeXT/pf2e-initiative-tracker",
+    "NyteshadeXT/pf2e-bestiary-blocks"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "NyteshadeXT/pf2e-initiative-tracker",
+      "version": ""
+    },
+    {
+      "repo": "NyteshadeXT/pf2e-bestiary-blocks",
+      "version": ""
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "globalTokenName": "",
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": false,
+  "allowIncompatiblePlugins": false
+}

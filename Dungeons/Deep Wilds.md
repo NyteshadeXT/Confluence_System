@@ -148,6 +148,18 @@ As soon as the party commits to one of the two trails leading away from the clea
 
 Unknown to the players, this is the Dungeon acknowledging that new Seekers have entered its domain.
 
+> [!warning]
+> If this is not the players first trip through the Dungeon add the following:
+> 
+> **The Watching Fungi** 
+> While traveling through a previously explored passage to area 2, the PCs notice small, pale fungal growths along the walls. These weren't present during their first expedition. As the party approaches, the fungi slowly turn toward them, their caps opening to expose faintly luminous interiors.
+> 
+> If the PCs disturb them, the fungi release a nearly invisible cloud of spores. Nothing immediately happens. 
+> 
+> However, during the party's next creature encounter, the inhabitants appear unusually aware of their approach. 
+> 
+> The fungi may be functioning as a primitive warning network, but the players have no way to confirm that yet. 
+
 > [!tip]+ Treasure
 > None. The knowledge gained here is the party's first reward. They discover that the Dungeon is a living place governed by its own laws rather than those of the outside world.
 

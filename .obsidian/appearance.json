@@ -4,8 +4,7 @@
   "theme": "obsidian",
   "enabledCssSnippets": [
     "item-card",
-    "dnd4e-item",
-    "randomness",
-    "creature-notes"
-  ]
+    "dnd4e-item"
+  ],
+  "showRibbon": true
 }
