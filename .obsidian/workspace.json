@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Weapons/Dagger (Dungeon-Born).md",
+                "file": "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Dagger (Dungeon-Born)"
+              "title": "Bastard Sword (Dungeon-Born)"
             }
           },
           {
@@ -39,26 +39,14 @@
             "id": "b3210b5061077ddf",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "zz-attachments/Pasted image 20260816110700.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260816110700"
-            }
-          },
-          {
-            "id": "dd6ec33bca1c7f67",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Wyrmtooth.md",
+                "file": "Equipment/Defenses/Doctrine of the Fleeting Step.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Wyrmtooth"
+              "title": "Doctrine of the Fleeting Step"
             }
           },
           {
@@ -76,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -282,37 +270,39 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "dd6ec33bca1c7f67",
+  "active": "b3210b5061077ddf",
   "lastOpenFiles": [
-    "Equipment/Temp Potency Note.md",
-    "Equipment/Foundation Sigil.md",
+    "Equipment/Defenses/Doctrine of the Unyielding Body.md",
+    "Equipment/Defenses/Doctrine of the Unbroken Mind.md",
+    "Equipment/Defenses/Doctrine of the Fleeting Step.md",
+    "Equipment/Training Manuals/1) Training Manuals.md",
+    "Equipment/Defenses/Codex of the Fleeting Step.md",
+    "Equipment/Defenses/Codex of the Unyielding Body.md",
+    "Equipment/Defenses/Codex of the Unbroken Mind.md",
+    "Equipment/Defenses",
+    "Equipment/New folder",
     "Dungeons/Deep Wilds.md",
-    "Bestiary/Homebrew/Myconid Sporekin.md",
-    "Bestiary/Bestiary Search.md",
-    "Bestiary/Monster Manual 3/Sporeback Frog.md",
-    "Bestiary/Monster Manual 3/Spiderling.md",
-    "Bestiary/Monster Manual 2/Myconid Guard.md",
-    "Bestiary/Monster Manual 2/Myconid Rotpriest.md",
-    "Bestiary/Monster Manual 2/Bloodthorn Vine.md",
-    "Bestiary/Monster Manual 2/Gray Ooze.md",
-    "Bestiary/Monster Manual 2/Blood Hawk.md",
-    "Bestiary/Monster Manual 2/Ankheg Broodling.md",
-    "Bestiary/Monster Manual/Needlefang Drake Swarm.md",
-    "Bestiary/Monster Manual/Green Dragon (Young).md",
-    "Bestiary/Monster Manual/Deathjump Spider.md",
-    "Equipment/Armor & Shields/Light Shield (Dungeon-Born).md",
-    "Equipment/Armor & Shields/Plate Armor (Dungeon-Born).md",
-    "Equipment/Armor & Shields/Scale Armor (Dungeon-Born).md",
-    "Equipment/Armor & Shields/Chainmail (Dungeon-Born).md",
-    "Equipment/Armor & Shields/Hide Armor (Dungeon-Born).md",
-    "Equipment/Armor & Shields/Cloth Armor (Dungeon-Born).md",
-    "Equipment/Armor & Shields/Heavy Shield (Dungeon-Born).md",
-    "zz-attachments/Pasted image 20261201152159.png",
-    "Equipment/Armor & Shields/Leather Armor (Dungeon-Born).md",
-    "zz-templates/Templete - Item.md",
-    "zz-attachments/placeholder - item.png",
-    "zz-templates/Template - Power.md",
+    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
+    "Rules/Important Charts.md",
+    "zz-templates/Template - Roll Dungeon Loot.md",
     "zz-attachments/Pasted image 20260816110700.png",
+    "Rules/Rules for Dungeons.md",
+    "Equipment/Crafting Resources/Creature Core - Hunt.md",
+    "Bestiary/Monster Manual/Deathjump Spider.md",
+    "Dungeon Doors.md",
+    "Untitled.md",
+    "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
+    "Equipment/Weapons/Composite Shortbow (Dungeon-Born).md",
+    "Equipment/Weapons/Falchion (Dungeon-Born).md",
+    "Equipment/Weapons/Dagger (Dungeon-Born).md",
+    "Equipment/Weapons/Battleaxe (Dungeon-Born).md",
+    "Equipment/Training Manuals/Codex of Commanding Presence.md",
+    "Equipment/Training Manuals/Codex of Arcane Principles.md",
+    "Equipment/Crafting Resources/Stonebloom.md",
+    "Equipment/Crafting Resources/Quintessence.md",
+    "Equipment/Crafting Resources/Ironroot.md",
+    "zz-attachments/Pasted image 20261201152159.png",
+    "zz-attachments/placeholder - item.png",
     "zz-attachments/placeholder - creature.png",
     "zz-attachments/tubs.jpg",
     "zz-attachments/xevious.png",
@@ -327,8 +317,6 @@
     "Equipment/Consumables",
     "Equipment/Crafting Resources",
     "Equipment/Armor & Shields",
-    "Equipment/Weapons",
-    "zz_attachments/deep-wilds-emerald-proving-ground.png.crdownload",
-    "zz-templates"
+    "Equipment/Weapons"
   ]
 }

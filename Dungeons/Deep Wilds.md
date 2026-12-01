@@ -1,3 +1,10 @@
+---
+attunements:
+  - Fungus
+  - Hunt
+  - Growth
+---
+
 # Map
  - [One Page Dungeon Generator](https://watabou.github.io/one-page-dungeon/?seed=566533133&name=Deep%20Wilds%20Dungeon)
  
