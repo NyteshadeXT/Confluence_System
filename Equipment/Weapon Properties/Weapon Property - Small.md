@@ -1,0 +1,1 @@
+**Small:** This property describes a two-handed or a versatile weapon that a Small character can use in the same way a Medium character can. A halfling can use a shortbow, for example, even though halflings can’t normally use two-handed weapons.

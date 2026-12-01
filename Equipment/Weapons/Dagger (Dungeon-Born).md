@@ -37,7 +37,7 @@ views:
 > **Range** 5/10
 > 
 > **Expert Bonus** +3
-> **Master Bonus** *Bleed* The target takes 1d6 persistent bleed damage. You gain an item bonus to this bleed damage equal to the weapon's item bonus to attack rolls.
+> **Master Bonus** *Quick Cut* You gain a +2 circumstance bonus to your attack roll against a target you have already hit with a different weapon this turn.
 > 
 > **Weight** 1
 > **Hands** 1

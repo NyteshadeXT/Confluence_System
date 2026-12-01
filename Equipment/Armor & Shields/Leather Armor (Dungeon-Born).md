@@ -22,7 +22,7 @@ views:
     name: Table
 
 ```
-# Battleaxe
+# Leather Armor
 
 > [!metadata]
 > **Iron** • **Light** • **Common** • **25 gp**

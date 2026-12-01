@@ -6,7 +6,7 @@ tags:
 name: Skarr
 Player: Jody
 pronounced:
-art: zz-Attachments/skarr.jpg
+art: zz-Attachments/placeholder-character.png
 status: Active
 whichParty: Shattering
 level:

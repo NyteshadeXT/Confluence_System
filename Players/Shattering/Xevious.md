@@ -6,7 +6,7 @@ tags:
 name: Xevious
 Player: Steve
 pronounced:
-art: zz-Attachments/xevious.png
+art: zz-Attachments/placeholder-character.png
 status: Active
 whichParty: Shattering
 level: 

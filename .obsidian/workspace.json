@@ -39,14 +39,12 @@
             "id": "b3210b5061077ddf",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Dungeons/Deep Wilds.md",
-                "mode": "preview",
-                "source": true
+                "file": "zz-attachments/Pasted image 20260816110700.png"
               },
-              "icon": "lucide-file",
-              "title": "Deep Wilds"
+              "icon": "lucide-image",
+              "title": "Pasted image 20260816110700"
             }
           },
           {
@@ -55,12 +53,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "zz-templates/Templete - Item.md",
-                "mode": "source",
+                "file": "Equipment/Wyrmtooth.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Templete - Item"
+              "title": "Wyrmtooth"
             }
           },
           {
@@ -76,23 +74,9 @@
               "icon": "lucide-file",
               "title": "Cheat Sheet - Powers - System Data Library"
             }
-          },
-          {
-            "id": "fc1a90b8a2264532",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Players/Shattering/Tubs.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Tubs"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -298,53 +282,53 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "b3210b5061077ddf",
+  "active": "dd6ec33bca1c7f67",
   "lastOpenFiles": [
-    "Players/Shattering/Xevious.md",
-    "Players/Shattering/Tubs.md",
-    "Players/Shattering/Skarr.md",
-    "Players/Shattering/Jaina.md",
-    "Bestiary/Monster Manual 2/Blood Hawk.md",
+    "Equipment/Temp Potency Note.md",
+    "Equipment/Foundation Sigil.md",
     "Dungeons/Deep Wilds.md",
+    "Bestiary/Homebrew/Myconid Sporekin.md",
+    "Bestiary/Bestiary Search.md",
+    "Bestiary/Monster Manual 3/Sporeback Frog.md",
+    "Bestiary/Monster Manual 3/Spiderling.md",
+    "Bestiary/Monster Manual 2/Myconid Guard.md",
+    "Bestiary/Monster Manual 2/Myconid Rotpriest.md",
+    "Bestiary/Monster Manual 2/Bloodthorn Vine.md",
+    "Bestiary/Monster Manual 2/Gray Ooze.md",
+    "Bestiary/Monster Manual 2/Blood Hawk.md",
+    "Bestiary/Monster Manual 2/Ankheg Broodling.md",
+    "Bestiary/Monster Manual/Needlefang Drake Swarm.md",
+    "Bestiary/Monster Manual/Green Dragon (Young).md",
+    "Bestiary/Monster Manual/Deathjump Spider.md",
+    "Equipment/Armor & Shields/Light Shield (Dungeon-Born).md",
+    "Equipment/Armor & Shields/Plate Armor (Dungeon-Born).md",
+    "Equipment/Armor & Shields/Scale Armor (Dungeon-Born).md",
+    "Equipment/Armor & Shields/Chainmail (Dungeon-Born).md",
+    "Equipment/Armor & Shields/Hide Armor (Dungeon-Born).md",
+    "Equipment/Armor & Shields/Cloth Armor (Dungeon-Born).md",
+    "Equipment/Armor & Shields/Heavy Shield (Dungeon-Born).md",
+    "zz-attachments/Pasted image 20261201152159.png",
+    "Equipment/Armor & Shields/Leather Armor (Dungeon-Born).md",
     "zz-templates/Templete - Item.md",
-    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
-    "zz-attachments/Pasted image 20260726175649.png",
-    "zz-attachments/xevious.png",
+    "zz-attachments/placeholder - item.png",
+    "zz-templates/Template - Power.md",
+    "zz-attachments/Pasted image 20260816110700.png",
+    "zz-attachments/placeholder - creature.png",
     "zz-attachments/tubs.jpg",
-    "zz-attachments/skarr.jpg",
-    "zz-attachments/jaina.png",
+    "zz-attachments/xevious.png",
+    "zz-attachments/Pasted image 20260824223236.png",
+    "zz-attachments/Pasted image 20260816110530.png",
+    "zz-attachments/Pasted image 20260726175947.png",
+    "zz-attachments/Pasted image 20260726175757.png",
+    "zz_attachments",
+    "Equipment/Weapon Properties",
     "Players/Shattering",
     "Players",
-    "Bestiary/Monster Manual/Green Dragon (Young).md",
-    "Bestiary/Monster Manual/Needlefang Drake Swarm.md",
-    "Bestiary/Monster Manual/Deathjump Spider.md",
-    "Bestiary/Homebrew/Myconid Sporekin.md",
-    "Bestiary/Monster Manual 2/Bloodthorn Vine.md",
-    "Bestiary/Monster Manual 2/Myconid Guard.md",
-    "Bestiary/Monster Manual 2/Ankheg Broodling.md",
-    "Essences/Uncommon/Perception & Mastery/Mind.md",
-    "Essence Powers/Powers Query.md",
-    "Essence Powers/E/Eyebite.md",
-    "Essence Powers/L/Lance_of_Faith.md",
-    "Equipment/Weapons/Dagger (Dungeon-Born).md",
-    "Rules/Rules for Dungeons.md",
-    "Essence Powers/E/Evasive_Strike.md",
-    "Essence Powers/E/Eldritch_Rain.md",
-    "Essence Powers/E/Exacting_Strike.md",
-    "Essence Powers/E/Eldritch_Blast.md",
-    "Essence Powers/C/Cleave.md",
-    "zz-attachments/Pasted image 20260824223236.png",
-    "ZoomMap/PlayerScreen/Fog/image-zz_attachments-deep-wilds-dungeon.png.png",
     "Equipment/Consumables",
     "Equipment/Crafting Resources",
     "Equipment/Armor & Shields",
     "Equipment/Weapons",
     "zz_attachments/deep-wilds-emerald-proving-ground.png.crdownload",
-    "zz-attachments/green-dragon.png",
-    "zz-attachments/deep-wilds-emerald-proving-ground.png",
-    "zz-attachments/deep-wilds-webbed-hollow.png",
-    "zz-templates",
-    "Bestiary/Homebrew",
-    "Essences/Rare/Multiplicity & Division"
+    "zz-templates"
   ]
 }

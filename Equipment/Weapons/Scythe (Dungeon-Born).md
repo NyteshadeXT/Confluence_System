@@ -1,0 +1,43 @@
+---
+cssclasses:
+  - dnd4e-item
+art: 
+rank: iron
+rarity: common
+type: permenant
+alias: 
+---
+
+```base
+views:
+  - type: cards
+    name: View
+    filters:
+      and:
+        - if(this.art, art == this.art, false)
+    order: []
+    image: note.art
+    limit: 1
+  - type: table
+    name: Table
+
+```
+
+# Scythe
+
+> [!metadata]
+> **Iron** • **Simple** • **Melee** • **Common** • **5 gp**
+
+*A long haft bearing a curved blade designed for broad cutting attacks.*
+
+> [!power|weapon]-
+> **Weapon Group:** Heavy Blade
+> 
+> **Damage** 2d4 slashing
+> **Range** -
+> 
+> **Expert Bonus** +2
+> **Master Bonus** *Sweep* This weapon makes wide swinging attacks. When you attack with this weapon, you gain a +2 circumstance bonus to your attack roll if you already attempted to attack a different target this turn using this weapon.
+> 
+> **Weight** 10 lb.
+> **Hands** 2

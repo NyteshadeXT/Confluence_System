@@ -24,7 +24,7 @@ level:
 
 ```statblock
 layout: Basic Dungeon Layout
-image: image.png
+image: placeholder - creature.png
 name: name
 size: size
 rank: rank

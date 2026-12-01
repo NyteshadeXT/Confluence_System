@@ -1,6 +1,6 @@
 {
   "livePreview": false,
-  "attachmentFolderPath": "zz_attachments",
+  "attachmentFolderPath": "zz-attachments",
   "alwaysUpdateLinks": true,
   "readableLineLength": false
 }

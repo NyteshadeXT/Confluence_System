@@ -1,0 +1,1 @@
+**Versatile:** Versatile weapons are one-handed, but you can use them two-handed. If you do, you deal an extra 1 point of damage when you roll damage for the weapon. A Small character such as a halfling must use a versatile weapon two-handed and doesn’t deal extra damage.

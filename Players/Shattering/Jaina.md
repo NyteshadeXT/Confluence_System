@@ -6,7 +6,7 @@ tags:
 name: Jaina
 Player: Bob
 pronounced:
-art: zz-Attachments/jaina.png
+art: zz-Attachments/placeholder-character.png
 status: Active
 whichParty: Shattering
 level:

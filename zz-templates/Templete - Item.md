@@ -1,7 +1,7 @@
 ---
 cssclasses:
   - dnd4e-item
-art: zz_attachments/image.png
+art: zz-attachments/placeholder - item.png
 rank: 
 rarity: 
 type: 

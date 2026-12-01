@@ -1,0 +1,1 @@
+**Light Thrown:** A ranged basic attack with a light thrown weapon uses your Dexterity. Light thrown weapons don’t deal as much damage as heavy thrown weapons, but some powers let you hurl several of them at once or in rapid succession.

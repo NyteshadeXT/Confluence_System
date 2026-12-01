@@ -1,0 +1,1 @@
+**High Crit:** A high crit weapon deals more damage when you score a critical hit with it. A critical hit deals maximum weapon damage and an extra 1[W] at Iron, an extra 2[W] at Bronze, and an extra 3[W] at Silver levels. This extra damage is in addition to any critical damage the weapon supplies if it is a magic weapon.

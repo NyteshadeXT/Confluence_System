@@ -1,0 +1,1 @@
+**Mighty X:** When you deal damage with this weapon, deal additional weapon damage equal to your Strength modifier (minimum 0), up to a maximum of X.

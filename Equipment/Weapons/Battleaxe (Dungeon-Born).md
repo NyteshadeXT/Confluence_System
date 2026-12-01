@@ -37,7 +37,7 @@ views:
 > **Range** -
 > 
 > **Expert Bonus** +2
-> **Master Bonus** *Sweep* This weapon makes wide swinging attacks. When you attack with this weapon, you gain a +2 circumstance bonus to your attack roll if you already attempted to attack a different target this turn using this weapon.
+> **Master Bonus** *Rend* Once per turn, when you hit a Bloodied creature with this weapon, deal additional damage equal to your Strength modifier (minimum 1).
 > 
 > **Weight** 1
 > **Hands** 1

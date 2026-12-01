@@ -217,7 +217,7 @@ Characters who examine the area before or after combat may attempt the following
 > As the final manifestation dissolves, the last of the purple-and-gold wisps do not fade. Instead, they circle one another before condensing into a pair of softly glowing orb suspended just above the moss.  One is emerald in color and the other Violet. Touching the orb causes it to dissolve into harmless light, leaving behind:
 > 
 > - consumable::[[Potion of Healing]] [rank::iron] [gp::50] [qty::001]
-> - consumable::[[The Woodsman First Lessons]] [rank::iron] [gp::???]
+> - consumable::[[Treatise of the Woodsman]] [rank::iron] [gp::???]
 
 [[Deep Wilds#Map|Return to Map]]
 
@@ -276,7 +276,7 @@ Characters examining the grove may attempt the following:
 
 > [!tip]+ Treasure  
 > As the second Blood Hawk dissolves into drifting purple-and-gold wisps, a handful of the lights spiral together before condensing into another lustrous violet orb. Touching the orb reveals:
-> -  consumable::[[Treatise of the Hidebound]] [rank::iron] [gp::???]
+> -  consumable::[[Manual of the Hidebound]] [rank::iron] [gp::???]
 > 
 > A DC 16 perception check to investigate the area reveals the blood hawk nest.  In the nest the players find a strange rune.
 > - consumable::[[Foundation Sigil]] [rank::iron] [gp::???] [qty::002]
@@ -726,8 +726,8 @@ When the Corpseflower is neutralized, read:
 
 > [!tip]+ Treasure  
 > Two violet orbs and one crimson orb emerge from the Corpseflower’s crystalline heart. The violet orbs contain:
-> - consumable::[[Treatise of the Hidebound]] [rank::iron] [gp::???] [qty::001]
-> - consumable::[[Treatise of the Flowing Weave]] [rank::iron] [gp::???] [qty::001]
+> - consumable::[[Manual of the Hidebound]] [rank::iron] [gp::???] [qty::001]
+> - consumable::[[Manual of the Flowing Weave]] [rank::iron] [gp::???] [qty::001]
 > 
 > The crimson orb contains one of the following:
 > -  consumable::[[Mind|Mind Essence]] [gp::???]
@@ -797,7 +797,7 @@ The ooze instinctively engulfs unattended equipment before pursuing living creat
 
 > [!tip]+ Treasure  
 > Two untouched treasure orbs remain where the previous expedition earned them.
-> - consumable::[[Treatise of the Iron Wall]] [rank::iron] [qty::001]
+> - consumable::[[Manual of the Iron Wall]] [rank::iron] [qty::001]
 > - consumable::[[Codex of the Open Eye]] [rank::iron] [qty::001]
 > 
 > Defeating the Grey Ooze also causes it to transform into wisps of gold and blue light like the other manifestations.  It leaves behind a Silver orb.
@@ -929,7 +929,7 @@ If the party struggles, don't leave them guessing forever. Every incorrect activ
 > [!tip]+ Treasure
 > Successfully completing the puzzle causes a pair of violet Dungeon Orbs to appear
 > - consumable::[[Codex of Arcane Principles]] [rank::iron] [qty::001]
-> - consumable::[[Manual of the Unyielding Body]] [rank::iron] [qty::001]
+> - consumable::[[Codex of the Unyielding Body]] [rank::iron] [qty::001]
 
 [[Deep Wilds#Map|Return to Map]]
 
@@ -1018,7 +1018,7 @@ Instead:
 > [!tip]+ Treasure
 > Successfully completing the puzzle causes a pair of violet Dungeon Orbs to appear
 > - consumable::[[Treatise of the Long Reach]] [rank::iron] [qty::001]
-> - consumable::[[The Archers Measure]] [rank::iron] [qty::001]
+> - consumable::[[Treatise of the Archers Measure]] [rank::iron] [qty::001]
 > 
 > The section of the Dungeon becomes an herb garden upon defeat of the Bloodthorn Vine.  The following herbs can be gathered.
 > - consumable::[[Heartleaf]] [rank::iron] [qty::003]
@@ -1264,7 +1264,7 @@ Reaching the cocoon requires climbing into the lower canopy or bringing the sect
 > As the final manifestation dissolves, some of its purple-and-gold light gathers rather than fading. Two Dungeon Orbs slowly condense among the fallen webs.
 > 
 > The violet orb dissolves into:
-> - consumable::[[Manual of the Dancing Blade]] [rank::iron] [qty::001]
+> - consumable::[[Treatise of the Dancing Blade]] [rank::iron] [qty::001]
 > 
 > The azure orb dissolves into:
 > - consumable::[[Quintessence]] [rank::iron] [qty::001]

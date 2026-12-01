@@ -1,0 +1,1 @@
+**Off-Hand** An off-hand weapon is light enough that you can hold it and attack effectively with it while holding a weapon in your main hand. You can’t attack with both weapons in the same turn, unless you have a power that lets you do so, but you can attack with either weapon.

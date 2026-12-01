@@ -1,0 +1,1 @@
+**Heavy Thrown:** You hurl a thrown weapon from your hand, rather than using it to loose a projectile. A ranged basic attack with a heavy thrown weapon uses your Strength instead of your Dexterity for the attack and damage rolls.

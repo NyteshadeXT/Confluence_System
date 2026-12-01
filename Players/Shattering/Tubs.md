@@ -6,7 +6,7 @@ tags:
 name: Tubs
 Player: Kev
 pronounced:
-art: zz-Attachments/tubs.jpg
+art: zz-Attachments/placeholder-character.png
 status: Active
 whichParty: Shattering
 level: 
