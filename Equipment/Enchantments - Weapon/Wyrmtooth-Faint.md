@@ -1,11 +1,13 @@
 ---
 cssclasses:
   - dnd4e-item
-art: 
-rank: iron
+art: wyrmtooth_weapon.png
+rank: iron 5
 rarity: uncommon
 type: enchantment
-alias: "Wyrmtooth Enchantment"
+applies_to: weapon
+weapon_mode: melee
+alias: "Wyrmtooth Enchantment (Faint)"
 ---
 
 ```base
@@ -22,25 +24,25 @@ views:
     name: Table
 ````
 
-# Wyrmtooth
+# Wyrmtooth (Faint)
 
 > [!metadata]  
-> **Iron** • **Melee Weapon Enchantment** • **Uncommon** • **??? gp**
+> **Iron 5** • **Melee Weapon Enchantment** • **Uncommon** • **??? gp**
 
 _The weapon takes on subtle draconic characteristics as Dungeon Essence settles into its form. Blades develop pale, fang-like edges, axe heads grow tooth-like serrations, and striking surfaces develop ridges reminiscent of a wyrm's maw. Whatever its shape, a Wyrmtooth weapon bites through supernatural defenses that would turn aside lesser attacks._
 
 > [!power|passive]-  
 > ## Wyrmtooth
 > 
-> Attacks made with this weapon gain Resistance Penetration 5 against creatures of this item's Rank or lower.
-> 
-> Resistance Penetration reduces applicable Damage Resistance by the listed amount when resolving damage from the attack. It cannot reduce a resistance below 0.
+> Attacks made with this weapon gain Resistance Penetration against creatures of this item's Rank or lower. Resistance Penetration reduces applicable Damage Resistance by the listed amount when resolving damage from the attack. It cannot reduce a resistance below 0.
 > 
 > **Example:** An attack made with an Iron Rank Wyrmtooth weapon against an Iron Rank creature with Resist 10 treats that creature as having Resist 5 for that attack. If the creature instead has Resist 5, the attack ignores the resistance completely. Resistance Penetration does not change the creature's actual Resistance; it only reduces how much applies against that attack.
-> 
-> **Critical:** +1d6 damage. In addition, the target's Damage Resistances are reduced by 5 (save ends).
 >
-> ## Wyrm's Hunger
+> Wielding this weapon grants an Enhancement bonus to attack and damage rolls equal to the strength of the enchantment. This weapon also gains an additional +1d6 damage per bonus on a critical hit.
+> 
+> **Faint** +1; 1d6 on critical; damage resistances are reduced by 5 (save ends).
+>
+> ## Wyrm's Hunger - Daily
 > 
 > **Free Action**
 > 
@@ -53,14 +55,14 @@ _The weapon takes on subtle draconic characteristics as Dungeon Essence settles 
 > **Pattern** Wyrmtooth  
 > **Complexity** Standard
 > 
-> **Crafting DC** 17 (Iron)  
+> **Crafting DC** 15 (Iron)  
 > **Crafting Progress** 20  
 > **Batch Size** 1 weapon
 > 
 > **Supplies**
 > - Dungeon-bound Melee Weapon ×1
 > - Iron Rank Creature Core (Dragon, Venom, or Might) ×1
-> - [[Quintessence]] ×3
+> - [[Quintessence]] ×2
 > - Gold 75 gp
 > 
 > **Notes**

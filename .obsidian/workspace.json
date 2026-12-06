@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Defenses/Doctrine of the Fleeting Step.md",
-                "mode": "preview",
+                "file": "Equipment/Enchantments - Armor/Barkskin-Vibrant.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Doctrine of the Fleeting Step"
+              "title": "Barkskin-Vibrant"
             }
           },
           {
@@ -56,11 +56,25 @@
               "type": "markdown",
               "state": {
                 "file": "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
               "title": "Cheat Sheet - Powers - System Data Library"
+            }
+          },
+          {
+            "id": "82734b87a1103b06",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Equipment/Equipment Notes.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Equipment Notes"
             }
           }
         ],
@@ -123,7 +137,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 397.5
   },
   "right": {
     "id": "483c8bef7c6ab98a",
@@ -243,7 +257,7 @@
             "state": {
               "type": "pf2e-initiative-tracker-creature-view",
               "state": {
-                "creatureId": "player-note:Players/Shattering/Xevious.md",
+                "creatureId": "ID_999b0aeb3b2b",
                 "creatureName": "Xevious"
               },
               "icon": "initiative-tracker-creature-view",
@@ -272,35 +286,41 @@
   },
   "active": "b3210b5061077ddf",
   "lastOpenFiles": [
-    "Equipment/Defenses/Doctrine of the Unyielding Body.md",
-    "Equipment/Defenses/Doctrine of the Unbroken Mind.md",
-    "Equipment/Defenses/Doctrine of the Fleeting Step.md",
-    "Equipment/Training Manuals/1) Training Manuals.md",
-    "Equipment/Defenses/Codex of the Fleeting Step.md",
-    "Equipment/Defenses/Codex of the Unyielding Body.md",
-    "Equipment/Defenses/Codex of the Unbroken Mind.md",
+    "Equipment/Enchantments - Armor/Fortified-Ascendant.md",
+    "Equipment/Enchantments - Armor/Fortified-Brilliant.md",
+    "Equipment/Enchantments - Armor/Fortified-Faint.md",
+    "Equipment/Enchantments - Armor/Fortified-Glimmering.md",
+    "Equipment/Enchantments - Armor/Fortified-Radiant.md",
+    "Equipment/Enchantments - Armor/Fortified-Vibrant.md",
+    "Equipment/Enchantments - Weapon/Augmented-Faint.md",
+    "Equipment/Feet Slot Items/Acrobat Boots.md",
+    "Equipment/Hand Slot Items/Burglars Gloves.md",
+    "Equipment/Hand Slot Items",
+    "Equipment/Feet Slot Items",
+    "Equipment/Enchantments - Weapon/Wyrmtooth-Faint.md",
+    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
+    "zz-attachments/wyrmtooth_weapon.png",
+    "Equipment/Enchantments - Armor/Barkskin-Vibrant.md",
+    "Equipment/Enchantments - Armor/Barkskin-Radiant.md",
+    "Equipment/Enchantments - Armor/Barkskin-Glimmering.md",
+    "Equipment/Enchantments - Armor/Barkskin-Faint.md",
+    "Equipment/Enchantments - Armor/Barkskin-Brilliant.md",
+    "Equipment/Enchantments - Weapon/Opportunist-Ascendant.md",
+    "zz-attachments/barkskin_armor.png",
+    "Equipment/Enchantments - Armor/Barkskin-Ascendant.md",
+    "Equipment/Enchantments - Weapon/Opportunist-Vibrant.md",
+    "Equipment/Enchantments - Weapon/Opportunist-Radiant.md",
+    "Equipment/Enchantments - Weapon/Opportunist-Glimmering.md",
+    "Equipment/Enchantments - Weapon/Opportunist-Faint.md",
+    "Equipment/Enchantments - Weapon/Opportunist-Brilliant.md",
+    "Equipment/Enchantments - Weapon/Augmented-Vibrant.md",
+    "Equipment/Enchantments - Weapon/Augmented-Ascendant.md",
+    "Equipment/Enchantments - Weapon/Augmented-Brilliant.md",
+    "Equipment/Enchantments - Armor",
+    "Equipment/Enchantments - Weapon",
     "Equipment/Defenses",
     "Equipment/New folder",
-    "Dungeons/Deep Wilds.md",
-    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
-    "Rules/Important Charts.md",
-    "zz-templates/Template - Roll Dungeon Loot.md",
     "zz-attachments/Pasted image 20260816110700.png",
-    "Rules/Rules for Dungeons.md",
-    "Equipment/Crafting Resources/Creature Core - Hunt.md",
-    "Bestiary/Monster Manual/Deathjump Spider.md",
-    "Dungeon Doors.md",
-    "Untitled.md",
-    "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
-    "Equipment/Weapons/Composite Shortbow (Dungeon-Born).md",
-    "Equipment/Weapons/Falchion (Dungeon-Born).md",
-    "Equipment/Weapons/Dagger (Dungeon-Born).md",
-    "Equipment/Weapons/Battleaxe (Dungeon-Born).md",
-    "Equipment/Training Manuals/Codex of Commanding Presence.md",
-    "Equipment/Training Manuals/Codex of Arcane Principles.md",
-    "Equipment/Crafting Resources/Stonebloom.md",
-    "Equipment/Crafting Resources/Quintessence.md",
-    "Equipment/Crafting Resources/Ironroot.md",
     "zz-attachments/Pasted image 20261201152159.png",
     "zz-attachments/placeholder - item.png",
     "zz-attachments/placeholder - creature.png",
@@ -308,15 +328,9 @@
     "zz-attachments/xevious.png",
     "zz-attachments/Pasted image 20260824223236.png",
     "zz-attachments/Pasted image 20260816110530.png",
-    "zz-attachments/Pasted image 20260726175947.png",
-    "zz-attachments/Pasted image 20260726175757.png",
     "zz_attachments",
     "Equipment/Weapon Properties",
     "Players/Shattering",
-    "Players",
-    "Equipment/Consumables",
-    "Equipment/Crafting Resources",
-    "Equipment/Armor & Shields",
-    "Equipment/Weapons"
+    "Players"
   ]
 }

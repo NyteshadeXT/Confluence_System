@@ -1412,6 +1412,13 @@ When the Young Green Dragon reaches 0 hit points, I would make its dissolution n
 > - currency::75 gp
 > 
 > The bronze orb dissolves into:
-> - permenant::[[Wyrmtooth]] [[Dagger (Dungeon-Born)]] [rank::iron] [gp::???] [qty::001]
+> - permenant::[[Wyrmtooth-Faint]] [[Dagger (Dungeon-Born)]] [rank::iron] [gp::???] [qty::001]
 
 [[Deep Wilds#Map|Return to Map]]
+
+
+
+
+
+
+
