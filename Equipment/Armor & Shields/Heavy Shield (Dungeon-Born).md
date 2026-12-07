@@ -23,7 +23,7 @@ views:
 
 ```
 
-# Light Shield
+# Heavy Shield
 
 > [!metadata]
 > **Iron** • **Common** • **10 gp**
