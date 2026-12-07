@@ -13,26 +13,43 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
-                "mode": "source",
+                "file": "Dungeons/Deep Wilds.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Bastard Sword (Dungeon-Born)"
+              "title": "Deep Wilds"
             }
           },
           {
-            "id": "6bef2766af0ca576",
+            "id": "c820af749ab40e12",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essence Powers/L/Lance_of_Faith.md",
+                "file": "Errors.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Lance_of_Faith"
+              "title": "Errors"
+            }
+          },
+          {
+            "id": "566f2e8e5c492f29",
+            "type": "leaf",
+            "dimension": 20,
+            "state": {
+              "type": "ttrpg-tools-screen-controller",
+              "state": {
+                "payload": {
+                  "kind": "image",
+                  "source": "app://6d030a9d5e6419385a73d49b0cab4843b850/C:/Users/kkroe/Documents/Obsidian/Confluence_System/zz-attachments/deep-wilds-corpseflower-garden.png?1796598832914",
+                  "filePath": "zz-attachments/deep-wilds-corpseflower-garden.png"
+                }
+              },
+              "icon": "layout-dashboard",
+              "title": "Player screen controller"
             }
           },
           {
@@ -78,7 +95,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -257,8 +274,8 @@
             "state": {
               "type": "pf2e-initiative-tracker-creature-view",
               "state": {
-                "creatureId": "ID_999b0aeb3b2b",
-                "creatureName": "Xevious"
+                "creatureId": "ID_2b685ab9788b",
+                "creatureName": "Blood Hawk"
               },
               "icon": "initiative-tracker-creature-view",
               "title": "Combatant"
@@ -284,38 +301,109 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "b3210b5061077ddf",
+  "floating": {
+    "id": "3f3b3559a7860bee",
+    "type": "floating",
+    "children": [
+      {
+        "id": "874a4113f00f3614",
+        "type": "window",
+        "children": [
+          {
+            "id": "759ab263fdb6722d",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "068fe51926aa9fe1",
+                "type": "leaf",
+                "state": {
+                  "type": "pf2e-initiative-tracker-player-view",
+                  "state": {},
+                  "icon": "lucide-view",
+                  "title": "Player View"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 4096,
+        "y": -216,
+        "width": 640,
+        "height": 672,
+        "maximize": false,
+        "zoom": 0
+      },
+      {
+        "id": "c76ae1884646fc55",
+        "type": "window",
+        "children": [
+          {
+            "id": "560c8ff3182421c1",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "d47e308746eb215e",
+                "type": "leaf",
+                "state": {
+                  "type": "ttrpg-tools-screen-view",
+                  "state": {
+                    "payload": {
+                      "kind": "image",
+                      "source": "app://6d030a9d5e6419385a73d49b0cab4843b850/C:/Users/kkroe/Documents/Obsidian/Confluence_System/zz-attachments/deep-wilds-corpseflower-garden.png?1796598832914",
+                      "filePath": "zz-attachments/deep-wilds-corpseflower-garden.png"
+                    }
+                  },
+                  "icon": "monitor-up",
+                  "title": "Screen"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 3456,
+        "y": -216,
+        "width": 640,
+        "height": 672,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "c820af749ab40e12",
   "lastOpenFiles": [
+    "Dungeons/Deep Wilds.md",
+    "Errors.md",
+    "Equipment/Weapons/Shortsword (Dungeon-Born).md",
+    "Equipment/Equipment Notes.md",
+    "Rules/Concealment.md",
+    "Rules/Conditions.md",
+    "Rules/Crafting.md",
+    "Rules/Important Charts.md",
+    "Equipment/Weapon Properties/Weapon Property - High Crit.md",
+    "Equipment/Weapons/Warhammer (Dungeon-Born).md",
+    "Equipment/Enchantments - Armor/Barkskin-Vibrant.md",
+    "Ancestry/Runic.md",
+    "Ancestry/Leonid.md",
+    "Ancestry/Auran.md",
+    "Essence Powers/L/Lance_of_Faith.md",
+    "Equipment/Weapons/Quarterstaff (Dungeon-Born).md",
+    "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
+    "Equipment/Training Manuals/Treatise of the Woodsman.md",
+    "ZoomMap/PlayerScreen/Fog/image-zz-attachments-deep-wilds-dungeon.png.png",
+    "Ancestry/Smoulder.md",
+    "Ancestry/Human.md",
+    "Ancestry/Elf.md",
+    "Ancestry/Draconian.md",
     "Equipment/Enchantments - Armor/Fortified-Ascendant.md",
     "Equipment/Enchantments - Armor/Fortified-Brilliant.md",
     "Equipment/Enchantments - Armor/Fortified-Faint.md",
     "Equipment/Enchantments - Armor/Fortified-Glimmering.md",
-    "Equipment/Enchantments - Armor/Fortified-Radiant.md",
-    "Equipment/Enchantments - Armor/Fortified-Vibrant.md",
-    "Equipment/Enchantments - Weapon/Augmented-Faint.md",
-    "Equipment/Feet Slot Items/Acrobat Boots.md",
-    "Equipment/Hand Slot Items/Burglars Gloves.md",
     "Equipment/Hand Slot Items",
     "Equipment/Feet Slot Items",
-    "Equipment/Enchantments - Weapon/Wyrmtooth-Faint.md",
-    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
     "zz-attachments/wyrmtooth_weapon.png",
-    "Equipment/Enchantments - Armor/Barkskin-Vibrant.md",
-    "Equipment/Enchantments - Armor/Barkskin-Radiant.md",
-    "Equipment/Enchantments - Armor/Barkskin-Glimmering.md",
-    "Equipment/Enchantments - Armor/Barkskin-Faint.md",
-    "Equipment/Enchantments - Armor/Barkskin-Brilliant.md",
-    "Equipment/Enchantments - Weapon/Opportunist-Ascendant.md",
     "zz-attachments/barkskin_armor.png",
-    "Equipment/Enchantments - Armor/Barkskin-Ascendant.md",
-    "Equipment/Enchantments - Weapon/Opportunist-Vibrant.md",
-    "Equipment/Enchantments - Weapon/Opportunist-Radiant.md",
-    "Equipment/Enchantments - Weapon/Opportunist-Glimmering.md",
-    "Equipment/Enchantments - Weapon/Opportunist-Faint.md",
-    "Equipment/Enchantments - Weapon/Opportunist-Brilliant.md",
-    "Equipment/Enchantments - Weapon/Augmented-Vibrant.md",
-    "Equipment/Enchantments - Weapon/Augmented-Ascendant.md",
-    "Equipment/Enchantments - Weapon/Augmented-Brilliant.md",
     "Equipment/Enchantments - Armor",
     "Equipment/Enchantments - Weapon",
     "Equipment/Defenses",
@@ -327,7 +415,6 @@
     "zz-attachments/tubs.jpg",
     "zz-attachments/xevious.png",
     "zz-attachments/Pasted image 20260824223236.png",
-    "zz-attachments/Pasted image 20260816110530.png",
     "zz_attachments",
     "Equipment/Weapon Properties",
     "Players/Shattering",

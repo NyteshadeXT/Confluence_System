@@ -23,7 +23,7 @@ views:
 
 ```
 
-# The Woodsman First Lessons
+# Treatise of the Woodsman
 
 > [!metadata]
 > **Training Manual** • **??? gp**

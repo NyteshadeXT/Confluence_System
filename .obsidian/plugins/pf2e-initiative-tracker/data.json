@@ -1,5 +1,13 @@
 {
-  "players": [],
+  "players": [
+    {
+      "name": "Ivan",
+      "hp": 10,
+      "ac": "10",
+      "modifier": 1,
+      "player": true
+    }
+  ],
   "parties": [
     {
       "name": "Deep Wilds",
@@ -7,7 +15,8 @@
         "Jaina",
         "Skarr",
         "Tubs",
-        "Xevious"
+        "Xevious",
+        "Ivan"
       ],
       "excludedPlayers": []
     }
@@ -270,78 +279,116 @@
         "name": "Jaina",
         "initiative": 9,
         "static": false,
-        "modifier": 0,
-        "hp": 0,
+        "modifier": 1,
+        "hp": 13,
         "currentMaxHP": 13,
+        "ac": 11,
         "currentAC": 11,
-        "id": "ID_488a2adac9cb",
-        "currentHP": 13,
+        "note": "Jaina",
+        "path": "Players/Shattering/Jaina.md",
+        "id": "player-note:Players/Shattering/Jaina.md",
+        "currentHP": 9,
         "tempHP": 0,
         "status": [],
-        "manualOrder": null,
+        "manualOrder": 4,
         "needsInitiativeReroll": false,
         "number": 0,
         "enabled": true,
         "player": true,
         "active": false,
         "hidden": false,
-        "friendly": false
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
       },
       {
         "name": "Skarr",
-        "initiative": 8,
+        "initiative": 21,
         "static": false,
-        "modifier": 0,
-        "hp": 0,
+        "modifier": 1,
+        "hp": 11,
         "currentMaxHP": 11,
+        "ac": 11,
         "currentAC": 11,
-        "id": "ID_d98bc92938c8",
+        "note": "Skarr",
+        "path": "Players/Shattering/Skarr.md",
+        "id": "player-note:Players/Shattering/Skarr.md",
         "currentHP": 11,
         "tempHP": 0,
         "status": [],
-        "manualOrder": null,
+        "manualOrder": 1,
         "needsInitiativeReroll": false,
         "number": 0,
         "enabled": true,
         "player": true,
         "active": false,
         "hidden": false,
-        "friendly": false
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
       },
       {
         "name": "Tubs",
-        "initiative": 3,
+        "initiative": 0,
         "static": false,
-        "modifier": 0,
-        "hp": 0,
+        "modifier": 1,
+        "hp": 11,
         "currentMaxHP": 11,
+        "ac": 11,
         "currentAC": 11,
-        "id": "ID_eaa838eaa82b",
+        "note": "Tubs",
+        "path": "Players/Shattering/Tubs.md",
+        "id": "player-note:Players/Shattering/Tubs.md",
         "currentHP": 11,
         "tempHP": 0,
         "status": [],
-        "manualOrder": null,
+        "manualOrder": 8,
+        "needsInitiativeReroll": true,
+        "number": 0,
+        "enabled": true,
+        "player": true,
+        "active": true,
+        "hidden": false,
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
+      },
+      {
+        "name": "Xevious",
+        "initiative": 21,
+        "static": false,
+        "modifier": 0,
+        "hp": 14,
+        "currentMaxHP": 14,
+        "ac": 10,
+        "currentAC": 10,
+        "note": "Xevious",
+        "path": "Players/Shattering/Xevious.md",
+        "id": "player-note:Players/Shattering/Xevious.md",
+        "currentHP": 8,
+        "tempHP": 0,
+        "status": [],
+        "manualOrder": 0,
         "needsInitiativeReroll": false,
         "number": 0,
         "enabled": true,
         "player": true,
         "active": false,
         "hidden": false,
-        "friendly": false
+        "friendly": false,
+        "statblock-link": "[[Players/Shattering/Xevious#Combat Reference]]"
       },
       {
-        "name": "Xevious",
-        "initiative": 9,
+        "name": "Ivan",
+        "initiative": 2,
         "static": false,
-        "modifier": 0,
-        "hp": 0,
-        "currentMaxHP": 14,
-        "currentAC": 10,
-        "id": "ID_999b0aeb3b2b",
-        "currentHP": 14,
+        "modifier": 1,
+        "hp": 10,
+        "currentMaxHP": 10,
+        "ac": "10",
+        "currentAC": "10",
+        "id": "ID_0adb0809a8c8",
+        "currentHP": 10,
         "tempHP": 0,
         "status": [],
-        "manualOrder": null,
+        "manualOrder": 7,
         "needsInitiativeReroll": false,
         "number": 0,
         "enabled": true,
@@ -352,7 +399,7 @@
       },
       {
         "name": "Blood Hawk",
-        "initiative": 18,
+        "initiative": 0,
         "static": false,
         "modifier": 5,
         "hp": 27,
@@ -360,12 +407,31 @@
         "ac": 15,
         "currentAC": 15,
         "path": "Bestiary/Monster Manual 2/Blood Hawk.md",
-        "id": "ID_c8c85828ab2b",
-        "currentHP": 27,
+        "id": "ID_cada18597898",
+        "currentHP": 0,
         "tempHP": 0,
-        "status": [],
-        "manualOrder": null,
-        "needsInitiativeReroll": false,
+        "status": [
+          {
+            "id": "Dying",
+            "name": "Dying",
+            "description": "",
+            "hasAmount": true,
+            "startingAmount": 1,
+            "amount": 1
+          },
+          {
+            "id": "Unconscious",
+            "name": "Unconscious",
+            "description": ""
+          },
+          {
+            "id": "Prone",
+            "name": "Prone",
+            "description": ""
+          }
+        ],
+        "manualOrder": 3,
+        "needsInitiativeReroll": true,
         "number": 1,
         "enabled": true,
         "level": 1,
@@ -375,7 +441,7 @@
       },
       {
         "name": "Blood Hawk",
-        "initiative": 24,
+        "initiative": 0,
         "static": false,
         "modifier": 5,
         "hp": 27,
@@ -383,12 +449,115 @@
         "ac": 15,
         "currentAC": 15,
         "path": "Bestiary/Monster Manual 2/Blood Hawk.md",
-        "id": "ID_e87b69f908a9",
-        "currentHP": 27,
+        "id": "ID_2b685ab9788b",
+        "currentHP": 0,
         "tempHP": 0,
-        "status": [],
-        "manualOrder": null,
-        "needsInitiativeReroll": false,
+        "status": [
+          {
+            "id": "Dying",
+            "name": "Dying",
+            "description": "",
+            "hasAmount": true,
+            "startingAmount": 1,
+            "amount": 1
+          },
+          {
+            "id": "Unconscious",
+            "name": "Unconscious",
+            "description": ""
+          },
+          {
+            "id": "Prone",
+            "name": "Prone",
+            "description": ""
+          }
+        ],
+        "manualOrder": 2,
+        "needsInitiativeReroll": true,
+        "number": 2,
+        "enabled": true,
+        "level": 1,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Ankheg Broodling",
+        "initiative": 0,
+        "static": false,
+        "modifier": 1,
+        "hp": 1,
+        "currentMaxHP": 1,
+        "ac": 15,
+        "currentAC": 15,
+        "path": "Bestiary/Monster Manual 2/Ankheg Broodling.md",
+        "id": "ID_caa8f93b3bbb",
+        "currentHP": 0,
+        "tempHP": 0,
+        "status": [
+          {
+            "id": "Dying",
+            "name": "Dying",
+            "description": "",
+            "hasAmount": true,
+            "startingAmount": 1,
+            "amount": 1
+          },
+          {
+            "id": "Unconscious",
+            "name": "Unconscious",
+            "description": ""
+          },
+          {
+            "id": "Prone",
+            "name": "Prone",
+            "description": ""
+          }
+        ],
+        "manualOrder": 5,
+        "needsInitiativeReroll": true,
+        "number": 1,
+        "enabled": true,
+        "level": 1,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Ankheg Broodling",
+        "initiative": 0,
+        "static": false,
+        "modifier": 1,
+        "hp": 1,
+        "currentMaxHP": 1,
+        "ac": 15,
+        "currentAC": 15,
+        "path": "Bestiary/Monster Manual 2/Ankheg Broodling.md",
+        "id": "ID_09f948d9687b",
+        "currentHP": 0,
+        "tempHP": 0,
+        "status": [
+          {
+            "id": "Dying",
+            "name": "Dying",
+            "description": "",
+            "hasAmount": true,
+            "startingAmount": 1,
+            "amount": 1
+          },
+          {
+            "id": "Unconscious",
+            "name": "Unconscious",
+            "description": ""
+          },
+          {
+            "id": "Prone",
+            "name": "Prone",
+            "description": ""
+          }
+        ],
+        "manualOrder": 6,
+        "needsInitiativeReroll": true,
         "number": 2,
         "enabled": true,
         "level": 1,
@@ -398,7 +567,7 @@
       }
     ],
     "state": false,
-    "name": "The Silent Hunt",
+    "name": "The Hunter's Snare",
     "round": 1,
     "logFile": ""
   },

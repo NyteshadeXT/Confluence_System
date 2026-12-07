@@ -226,6 +226,18 @@ Characters who examine the area before or after combat may attempt the following
 > - consumable::[[Potion of Healing]] [rank::iron] [gp::50] [qty::001]
 > - consumable::[[Treatise of the Woodsman]] [rank::iron] [gp::???]
 
+
+
+> [!tip]+ Treasure 12.06.2026
+>
+> As the encounter ends, the remaining purple-and-gold wisps circle one another before condensing into 3 softly glowing orbs (violet ×2, bronze) suspended just above the ground. Touching the orbs causes them to dissolve into harmless light, leaving behind:
+>
+> - consumable::[[Treatise of the Woodsman]] [rank::iron] [gp::???] [qty::001]
+> - consumable::[[Codex of the Living World]] [rank::iron] [gp::???] [qty::001]
+> - permanent::[[Quarterstaff (Dungeon-Born)]] [rank::iron] [gp::???] [qty::001]
+
+
+
 [[Deep Wilds#Map|Return to Map]]
 
 # Location 3 – The Silent Hunt
@@ -287,6 +299,15 @@ Characters examining the grove may attempt the following:
 > 
 > A DC 16 perception check to investigate the area reveals the blood hawk nest.  In the nest the players find a strange rune.
 > - consumable::[[Foundation Sigil]] [rank::iron] [gp::???] [qty::002]
+
+> [!tip]+ Treasure 12.06.2026
+>
+> As the encounter ends, the remaining purple-and-gold wisps circle one another before condensing into 2 softly glowing orbs (bronze, violet) suspended just above the ground. Touching the orbs causes them to dissolve into harmless light, leaving behind:
+>
+> - permanent::[[Warhammer (Dungeon-Born)]] [rank::iron] [gp::???] [qty::001]
+> - consumable::[[Treatise of the Long Reach]] [rank::iron] [gp::???] [qty::001]
+
+
 
 [[Deep Wilds#Map|Return to Map]]
 
@@ -396,6 +417,14 @@ Once the first character reaches the opposite side, the roots slowly come to res
 > Players who stop to investigate or fill waterskins are rewarded with something that initially looks like ordinary water but is noticeably different.
 > - consumable::[[Crystal Water]] [rank::iron] [gp::???]
 
+> [!tip]+ Treasure 12.06.2026
+>
+> As the encounter ends, the remaining purple-and-gold wisps circle one another before condensing into a softly glowing violet orb suspended just above the ground. Touching the orb causes it to dissolve into harmless light, leaving behind:
+>
+> - consumable::[[Manual of the Whirling Chain]] [rank::iron] [gp::???] [qty::001]
+
+
+
 [[Deep Wilds#Map|Return to Map]]
 
 # Location 5 – The Hunter's Snare
@@ -482,6 +511,17 @@ Xavious hears the Shard speak again.
 > 
 > The gold orb contains:
 > - crafting::[[Creature Core - Hunt]] [rank::iron] [gp::???] [qty::001]
+
+
+
+> [!tip]+ Treasure 12.06.2026
+>
+> As the encounter ends, the remaining purple-and-gold wisps circle one another before condensing into 3 softly glowing orbs (emerald, bronze, violet) suspended just above the ground. Touching the orbs causes them to dissolve into harmless light, leaving behind:
+>
+> - consumable::[[Ironroot]] [rank::iron] [gp::???] [qty::001]
+> - permanent::[[Shortsword (Dungeon-Born)]] [rank::iron] [gp::???] [qty::001]
+> - consumable::[[Manual of the Flowing Staff]] [rank::iron] [gp::???] [qty::001]
+
 
 [[Deep Wilds#Map|Return to Map]]
 

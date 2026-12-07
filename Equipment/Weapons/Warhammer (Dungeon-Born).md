@@ -23,7 +23,7 @@ views:
 
 ```
 
-# Warhammer
+# Warhammer (Dungeon Born)
 
 > [!metadata]
 > **Iron** • **Martial** • **Melee** • **Common** • **15 gp**

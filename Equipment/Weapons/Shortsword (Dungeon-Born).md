@@ -23,7 +23,7 @@ views:
 
 ```
 
-# Shortsword
+# Shortsword (Dungeon Born)
 
 > [!metadata]
 > **Iron** • **Martial** • **Melee** • **Common** • **10 gp**

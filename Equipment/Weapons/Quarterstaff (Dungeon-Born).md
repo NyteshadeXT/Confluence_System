@@ -23,7 +23,7 @@ views:
 
 ```
 
-# Quarterstaff
+# Quarterstaff (Dungeon-Born)
 
 > [!metadata]
 > **Iron** • **Simple** • **Melee** • **Common** • **5 gp**
