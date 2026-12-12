@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Errors.md",
+                "file": "Equipment/Consumables/Awakening Stone - Foundational.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Errors"
+              "title": "Awakening Stone - Foundational"
             }
           },
           {
@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -284,35 +284,35 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "b3210b5061077ddf",
+  "active": "c820af749ab40e12",
   "lastOpenFiles": [
+    "Equipment/Consumables/Foundation Sigil.md",
+    "Equipment/Consumables/Awakening Stone - Foundational.md",
+    "Equipment/Consumables/Potion of Healing.md",
+    "zz-attachments/awakening-stone.png",
+    "Rules/Rules for Dungeons.md",
+    "Equipment/Training Manuals/Doctrine of the Fleeting Step.md",
+    "Equipment/Weapon Properties/Weapon Property - Versatile.md",
+    "Equipment/Weapon Properties/Weapon Property - Small.md",
+    "Equipment/Weapon Properties/Weapon Property - Reach.md",
+    "Equipment/Weapon Properties/Weapon Property - Off-Hand.md",
+    "Equipment/Weapon Properties/Weapon Property - Mighty.md",
+    "Equipment/Weapon Properties/Weapon Property - Load.md",
+    "Equipment/Weapon Properties/Weapon Property - Light Thrown.md",
+    "Equipment/Weapon Properties/Weapon Property - High Crit.md",
+    "Equipment/Weapon Properties/Weapon Property - Heavy Thrown.md",
+    "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
+    "Equipment/Weapons/Battleaxe (Dungeon-Born).md",
+    "Equipment/Weapons/Club (Dungeon-Born).md",
+    "Errors.md",
+    "Equipment/Armor & Shields/Heavy Shield (Dungeon-Born).md",
+    "Untitled.md",
     "Equipment/Enchantments - Armor/Fortified-Faint.md",
     "Equipment/Enchantments - Armor/Barkskin-Faint.md",
     "Equipment/Enchantments - Armor/Barkskin-Vibrant.md",
     "Equipment/Training Manuals/1) Training Manuals.md",
     "Equipment/Equipment Notes.md",
-    "Essence Powers/Cheat Sheet - Powers - System Data Library.md",
-    "Errors.md",
-    "Dungeons/Deep Wilds.md",
-    "Equipment/Weapons/Shortsword (Dungeon-Born).md",
-    "Rules/Concealment.md",
-    "Rules/Conditions.md",
-    "Rules/Crafting.md",
-    "Rules/Important Charts.md",
-    "Equipment/Weapon Properties/Weapon Property - High Crit.md",
-    "Equipment/Weapons/Warhammer (Dungeon-Born).md",
-    "Ancestry/Runic.md",
-    "Ancestry/Leonid.md",
-    "Ancestry/Auran.md",
-    "Essence Powers/L/Lance_of_Faith.md",
-    "Equipment/Weapons/Quarterstaff (Dungeon-Born).md",
-    "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
-    "Equipment/Training Manuals/Treatise of the Woodsman.md",
     "ZoomMap/PlayerScreen/Fog/image-zz-attachments-deep-wilds-dungeon.png.png",
-    "Ancestry/Smoulder.md",
-    "Ancestry/Human.md",
-    "Ancestry/Elf.md",
-    "Ancestry/Draconian.md",
     "Equipment/Hand Slot Items",
     "Equipment/Feet Slot Items",
     "zz-attachments/wyrmtooth_weapon.png",
@@ -327,7 +327,6 @@
     "zz-attachments/placeholder - creature.png",
     "zz-attachments/tubs.jpg",
     "zz-attachments/xevious.png",
-    "zz-attachments/Pasted image 20260824223236.png",
     "zz_attachments",
     "Equipment/Weapon Properties",
     "Players/Shattering",

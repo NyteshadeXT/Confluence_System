@@ -1,7 +1,7 @@
 ---
 cssclasses:
   - dnd4e-item
-art: healing-potion.png
+art: zz-attachments/healing-potion.png
 rank: iron
 rarity: common
 type: consumable

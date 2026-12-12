@@ -1,7 +1,7 @@
 ---
 cssclasses:
   - dnd4e-item
-art: zz_attachments/foundation-sigil.png
+art: zz-attachments/foundation-sigil.png
 rank: iron
 rarity: uncommon
 type: consumable
