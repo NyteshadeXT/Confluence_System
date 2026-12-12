@@ -1,13 +1,11 @@
 <%*
 const dropChance = 50;
 const soloGuaranteedDrops = 2;
-const silverChanceWithinDrop = 25;
+const categoryWeights = { equipment: 65, progression: 10, currency: 25 };
 const defaultPartyLevel = 5;
 // GM Core Table 10-9, Party Currency for four PCs at levels 1–20.
 const partyCurrency = [40, 70, 120, 200, 320, 500, 720, 1000, 1400, 2000,
 2800, 4000, 6000, 9000, 13000, 20000, 30000, 50000, 80000, 140000];
-const essenceChanceWithinRare = 25;
-const offAttunementChance = 5;
 const rarityWeights = { common: 60, uncommon: 25, rare: 10, scarce: 4, unique: 1 };
 const { vault, metadataCache } = tp.app;
 const source = tp.config.target_file;
@@ -16,13 +14,27 @@ const normalize = value => String(value ?? "").trim().toLowerCase();
 const fieldKey = value => normalize(value).replace(/[^a-z]/g, "");
 const field = (properties, names) => Object.entries(properties ?? {})
 .find(([key]) => names.includes(fieldKey(key)))?.[1];
-const distinct = values => [...new Map(values.map(value => [normalize(value), value])).values()];
-const essenceNames = value => distinct((Array.isArray(value) ? value : [value])
-.flatMap(entry => String(entry ?? "").split(/[,;\r\n]+/))
-.map(entry => entry.trim().replace(/^\[\[(?:[^|\]]*\|)?([^\]]+)\]\]$/, "$1")
-.split("/").pop().replace(/^essence\s*[-–—:]\s*|\s+essence$/gi, "").trim())
-.filter(Boolean));
+const essenceKey = value => normalize(value)
+  .replace(/^essence\s*[-–—:]\s*|^essence\s+|\s+essence$/g, "")
+  .trim();
+function essenceEntries(value) {
+  return (Array.isArray(value) ? value : [value])
+    .flatMap(entry => String(entry ?? "").split(/[,;\r\n]+/))
+    .map(entry => entry.trim().replace(/^\[\[|\]\]$/g, "").split("|")[0])
+    .map(entry => essenceKey(entry.split("/").pop().replace(/\.md$/i, "")))
+    .filter(Boolean);
+}
+
 const pick = values => values[Math.floor(Math.random() * values.length)];
+function weightedKey(keys, weights) {
+  const total = keys.reduce((sum, key) => sum + weights[key], 0);
+  let ticket = Math.random() * total;
+  return keys.find(key => {
+    ticket -= weights[key];
+    return ticket < 0;
+  });
+}
+
 const isTrainingManual = (file, type) =>
 /\b(?:training manuals?|manuals?|treatise|codex)\b/i.test(type + " " + file.path);
 
@@ -50,51 +62,79 @@ if (limit?.tier) return true;
 return itemRank.value == null || (limit?.value != null && itemRank.value <= limit.value);
 }
 
-const pools = new Map(Object.keys(rarityWeights).map(rarity => [rarity, []]));
+const equipment = [];
+const essences = new Map();
+const awakeningStones = [];
+function lootGroup(segments) {
+  const folder = segments[0] ?? "";
+  if (["armor", "armour", "shields", "armor and shields", "armor & shields",
+       "armour and shields", "armour & shields"].includes(folder)) return "armor & shields";
+  return folder || "equipment";
+}
 for (const file of files) {
 const [root, ...segments] = file.path.split("/").map(normalize);
 const filename = segments.pop();
-if (root !== "equipment" ||
-segments.some(folder => /^weapon propert(?:y|ies)$/.test(folder))) continue;
+if (!["equipment", "essences"].includes(root)) continue;
+if (segments.some(folder => /^weapon propert(?:y|ies)$/.test(folder))) continue;
 
 const properties = metadataCache.getFileCache(file)?.frontmatter;
-const rarity = normalize(properties?.rarity);
-if (!pools.has(rarity) || properties?.random_drop === false ||
-(/^wyrmtooth\b/i.test(file.basename) && properties?.random_drop !== true)) continue;
+if (properties?.random_drop === false ||
+    (/^wyrmtooth\b/i.test(file.basename) && properties?.random_drop !== true)) continue;
 
 const type = fieldKey(properties?.type);
-if (["essence", "essences"].includes(type) || segments.includes("essences") ||
-/^essence\s*[-–—:]|\bessence\.md$/i.test(filename)) continue;
-
 const typeForLoot = normalize(field(properties, ["loottype"]) ?? properties?.type);
 const itemRank = field(properties, rankFields);
 const itemValue = field(properties, rankValueFields);
-const dropRank = String(itemRank ?? "").trim()
-? parseRank(itemRank, itemValue)
-: String(itemValue ?? "").trim() ? null : { tier: null, value: null };
-if (dropRank) pools.get(isTrainingManual(file, typeForLoot) ? "uncommon" : rarity)
-.push({ file, rank: dropRank, properties, segments, isEnchantment: type === "enchantment" });
+const hasRank = Boolean(String(itemRank ?? "").trim());
+const rank = hasRank ? parseRank(itemRank, itemValue)
+  : String(itemValue ?? "").trim() ? null : { tier: null, value: null };
+if (!rank) continue;
+
+if (root === "essences") {
+  const rarity = segments[0];
+  if (Object.hasOwn(rarityWeights, rarity) && !segments.includes("forbidden")) {
+    const key = essenceKey(file.basename);
+    if (!essences.has(key)) essences.set(key, []);
+    essences.get(key).push({ file, rank: hasRank ? rank : null, rarity });
+  }
+  continue;
+}
+
+if (fieldKey(typeForLoot) === "awakeningstone") {
+  awakeningStones.push({ file, rank });
+  continue;
+}
+
+const rarity = normalize(properties?.rarity);
+if (!Object.hasOwn(rarityWeights, rarity) ||
+    ["essence", "essences"].includes(type) || segments.includes("essences") ||
+    /^essence\s*[-–—:]|\bessence\.md$/i.test(filename)) continue;
+
+equipment.push({
+  file, rank, properties, segments, isEnchantment: type === "enchantment",
+  group: lootGroup(segments), rarity: isTrainingManual(file, typeForLoot) ? "uncommon" : rarity
+});
 }
 
 const sourceProperties = metadataCache.getFileCache(source)?.frontmatter;
-const attunementFields = ["dungeonattunements", "dungeonattunement", "attunements", "attunement"];
 const dungeonLink = String(field(sourceProperties, ["dungeon"]) ?? "")
 .trim().replace(/^\[\[|\]\]$/g, "").split("|")[0];
 const dungeon = dungeonLink && metadataCache.getFirstLinkpathDest(dungeonLink, source.path);
 const dungeonProperties = dungeon && metadataCache.getFileCache(dungeon)?.frontmatter;
-const localAttunements = essenceNames(field(sourceProperties, attunementFields));
-const defaultAttunements = localAttunements.length
-? localAttunements : essenceNames(field(dungeonProperties, attunementFields));
+const attunementFields = ["dungeonattunements", "dungeonattunement", "attunements", "attunement"];
+const defaultAttunements = field(sourceProperties, attunementFields) ??
+  field(dungeonProperties, attunementFields);
 const attunementInput = await tp.system.prompt(
-"Dungeon attunements, separated by commas (e.g. Fungus, Hunt, Growth)",
-defaultAttunements.join(", ")
+  "Dungeon attunements, separated by commas (e.g. Hunt, Fungus, Growth)",
+  (Array.isArray(defaultAttunements) ? defaultAttunements : [defaultAttunements ?? ""]).join(", ")
 );
 if (attunementInput == null) return;
-const attunements = essenceNames(attunementInput);
-if (!attunements.length) {
-new tp.obsidian.Notice("Enter at least one Dungeon attunement to roll loot.");
-return;
-}
+const dungeonEssences = essenceEntries(attunementInput);
+const creatureEssenceFields = [
+  ["primaryessence", "primaryessences", "primessence"],
+  ["secondaryessence", "secondaryessences", "secessence"],
+  ["associatedessence", "associatedessences", "assocessence"]
+];
 
 const input = await tp.system.prompt(
 "Defeated foes or completed challenges, separated by commas. Repeat names for multiple foes. Optional rank override: name @ Iron 4."
@@ -102,12 +142,6 @@ const input = await tp.system.prompt(
 const subjects = (input ?? "").split(/[,\r\n]+/).map(name => name.trim()).filter(Boolean);
 if (!subjects.length) return;
 
-const attunementKeys = new Set(attunements.map(normalize));
-const creatureFields = [
-["primaryessence", "primaryessences", "primessence"],
-["secondaryessence", "secondaryessences", "secessence"],
-["associatedessence", "associatedessences", "assocessence"]
-];
 const subjectNotes = new Map();
 function readSubjectNote(name) {
 const target = name.replace(/^\[\[|\]\]$/g, "").split("|")[0].replace(/\.md$/i, "");
@@ -117,7 +151,7 @@ if (subjectNotes.has(key)) return subjectNotes.get(key);
 const pending = (async () => {
 const matches = files.filter(file => normalize(file.basename) === key ||
 normalize(file.path.replace(/\.md$/i, "")) === key);
-if (matches.length !== 1) return { properties: [], content: "", tags: [] };
+if (matches.length !== 1) return { properties: [], tags: [] };
 
 const file = matches[0];
 const cache = metadataCache.getFileCache(file);
@@ -136,19 +170,11 @@ const tags = [
   ...properties.flatMap(props => [field(props, ["tags"])].flat())
 ].flatMap(value => normalize(value).split(/[,\s]+/g))
   .map(tag => tag.replace(/^#/, ""));
-return { properties, content, tags };
+return { properties, tags };
 
 })();
 subjectNotes.set(key, pending);
 return pending;
-}
-
-function offAttunementPool({ properties, content }) {
-const labels = /^[ \t]*(?:>[ \t]*)?(?:[-*][ \t]+)?\*{0,2}(?:Primary|Secondary|Associated) Essences?\*{0,2}[ \t]*:?[ \t]*\*{0,2}[ \t]*([^*\s][^\r\n]*)$/gim;
-const names = properties.flatMap(props =>
-creatureFields.flatMap(keys => essenceNames(field(props, keys))));
-names.push(...[...content.matchAll(labels)].flatMap(match => essenceNames(match[1])));
-return distinct(names).filter(value => !attunementKeys.has(normalize(value)));
 }
 
 const rankedSubjects = [];
@@ -177,7 +203,8 @@ const nonCreature = !minion && !solo && (
   ["hazard", "trap", "challenge"].includes(normalize(get(["type", "layout"]))) ||
   note.tags.some(tag => /^(?:hazard|trap|challenge)(?:\/|$)/.test(tag))
 );
-rankedSubjects.push({ note, limit, minion, solo, nonCreature });
+const essenceKeys = [...dungeonEssences, ...creatureEssenceFields.flatMap(keys => essenceEntries(get(keys)))];
+rankedSubjects.push({ limit, minion, solo, nonCreature, essenceKeys });
 }
 
 const rewards = [];
@@ -188,13 +215,6 @@ function wikiLink(file) {
 const matches = files.filter(note => normalize(note.basename) === normalize(file.basename));
 return matches.length === 1 ? "[[" + file.basename + "]]" :
 "[[" + file.path.replace(/\.md$/i, "") + "|" + file.basename + "]]";
-}
-
-function essenceLink(essence) {
-const name = essence + " Essence";
-const matches = files.filter(file => normalize(file.basename) === normalize(name) ||
-fieldKey(file.basename) === fieldKey("Essence " + essence));
-return matches.length === 1 ? wikiLink(matches[0]) : name;
 }
 
 function silverReward(level) {
@@ -236,7 +256,7 @@ gp: numericGp?.[1] ?? "???"
 };
 }
 
-const baseItems = [...pools.values()].flat().filter(item => !item.isEnchantment);
+const baseItems = equipment.filter(item => !item.isEnchantment);
 const baseTypes = new Map();
 const armorGroups = new Map();
 
@@ -333,57 +353,63 @@ lines.push("> - " + category + "::" + name + rankField + " [gp::" + gp + "] [qty
 return lines.join("\n");
 }
 
-async function rollReward({ note, limit, minion, solo }) {
-  if (!minion && Math.random() * 100 < silverChanceWithinDrop) {
-  rewards.push({ color: "silver", generatedCurrency: true });
-  return;
-  }
-
-  const essenceRank = parseRank(dungeonRank);
-  const allowEssence = (!minion && !solo) || itemFits(essenceRank, limit, minion);
-  const available = [];
+async function rollReward({ limit, minion, essenceKeys }) {
+  const groups = new Map();
   const matchingBases = new Map();
-  for (const [rarity, items] of pools) {
-  const eligible = [];
-  for (const item of items) {
-  if (!itemFits(item.rank, limit, minion)) continue;
-  if (item.isEnchantment) {
-  const bases = (await compatibleBases(item)).filter(base => itemFits(base.rank, limit, minion));
-  if (!bases.length) continue;
-  matchingBases.set(item, bases);
+
+  for (const item of equipment) {
+    if (!itemFits(item.rank, limit, minion)) continue;
+    if (item.isEnchantment) {
+      const bases = (await compatibleBases(item)).filter(base => itemFits(base.rank, limit, minion));
+      if (!bases.length) continue;
+      matchingBases.set(item, bases);
+    }
+
+    if (!groups.has(item.group)) groups.set(item.group, new Map());
+    const pool = groups.get(item.group);
+    if (!pool.has(item.rarity)) pool.set(item.rarity, []);
+    pool.get(item.rarity).push(item);
   }
-  eligible.push(item);
+
+  const defaultEssenceRank = parseRank(dungeonRank) ?? (limit?.tier
+    ? { tier: limit.tier, value: null } : { tier: null, value: null });
+  const essencePool = [];
+  for (const key of essenceKeys) {
+    const matches = essences.get(key) ?? [];
+    const eligible = matches.filter(item => itemFits(item.rank ?? defaultEssenceRank, limit, minion));
+    if (eligible.length !== 1) continue;
+    const [item] = eligible;
+    essencePool.push({ ...item, rank: item.rank ?? defaultEssenceRank });
   }
-  if (eligible.length || (rarity === "rare" && allowEssence)) available.push([rarity, eligible]);
-  }
-  if (!available.length && solo) {
+
+  const stones = awakeningStones.filter(item => itemFits(item.rank, limit, minion));
+  const progressionRarities = [];
+  if (stones.length) progressionRarities.push("uncommon");
+  if (essencePool.length) progressionRarities.push("rare");
+
+  const categories = [];
+  if (groups.size) categories.push("equipment");
+  if (progressionRarities.length) categories.push("progression");
+  if (!minion) categories.push("currency");
+
+  const category = weightedKey(categories, categoryWeights);
+  if (category === "currency") {
     rewards.push({ color: "silver", generatedCurrency: true });
-    return;
-  }
-
-  const totalWeight = available.reduce((sum, [rarity]) => sum + rarityWeights[rarity], 0);
-  let ticket = Math.random() * totalWeight;
-  for (const [rarity, items] of available) {
-  ticket -= rarityWeights[rarity];
-  if (ticket >= 0) continue;
-
-  if (rarity === "rare" && allowEssence &&
-  (!items.length || Math.random() * 100 < essenceChanceWithinRare)) {
-  const offAttunements = Math.random() * 100 < offAttunementChance
-  ? offAttunementPool(note) : [];
-  const essence = pick(offAttunements.length ? offAttunements : attunements);
-  rewards.push({
-  category: "permanent", color: "crimson", name: essenceLink(essence),
-  rank: dungeonRank, gp: "???"
-  });
-  } else {
-  const item = pick(items);
-  rewards.push(item.isEnchantment
-  ? enchantedReward(item, pick(matchingBases.get(item)), rarity)
-  : equipmentReward(item, rarity));
-  }
-  break;
-
+  } else if (category === "progression") {
+    const rarity = weightedKey(progressionRarities, rarityWeights);
+    if (rarity === "uncommon") {
+      rewards.push({ ...equipmentReward(pick(stones), rarity), category: "consumable", color: "emerald" });
+    } else {
+      const item = pick(essencePool);
+      rewards.push({ ...equipmentReward(item, item.rarity), category: "consumable", color: "crimson" });
+    }
+  } else if (category === "equipment") {
+    const pool = pick([...groups.values()]);
+    const rarity = weightedKey([...pool.keys()], rarityWeights);
+    const item = pick(pool.get(rarity));
+    rewards.push(item.isEnchantment
+      ? enchantedReward(item, pick(matchingBases.get(item)), rarity)
+      : equipmentReward(item, rarity));
   }
 }
 

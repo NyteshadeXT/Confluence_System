@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dungeons/Deep Wilds.md",
-                "mode": "preview",
+                "file": "Equipment/Crafting Resources/Creature Core - Hunt.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Deep Wilds"
+              "title": "Creature Core - Hunt"
             }
           },
           {
@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Armor & Shields/Heavy Shield (Dungeon-Born).md",
-                "mode": "preview",
+                "file": "Bestiary/Homebrew/Myconid Sporekin.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Heavy Shield (Dungeon-Born)"
+              "title": "Myconid Sporekin"
             }
           },
           {
@@ -77,8 +77,7 @@
               "title": "Equipment Notes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -284,10 +283,13 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "c820af749ab40e12",
+  "active": "c5ef35b672e71eb1",
   "lastOpenFiles": [
-    "Equipment/Consumables/Foundation Sigil.md",
+    "Dungeons/Deep Wilds.md",
+    "Bestiary/Homebrew/Myconid Sporekin.md",
+    "Equipment/Armor & Shields/Heavy Shield (Dungeon-Born).md",
     "Equipment/Consumables/Awakening Stone - Foundational.md",
+    "Equipment/Consumables/Foundation Sigil.md",
     "Equipment/Consumables/Potion of Healing.md",
     "zz-attachments/awakening-stone.png",
     "Rules/Rules for Dungeons.md",
@@ -305,13 +307,11 @@
     "Equipment/Weapons/Battleaxe (Dungeon-Born).md",
     "Equipment/Weapons/Club (Dungeon-Born).md",
     "Errors.md",
-    "Equipment/Armor & Shields/Heavy Shield (Dungeon-Born).md",
     "Untitled.md",
     "Equipment/Enchantments - Armor/Fortified-Faint.md",
     "Equipment/Enchantments - Armor/Barkskin-Faint.md",
     "Equipment/Enchantments - Armor/Barkskin-Vibrant.md",
     "Equipment/Training Manuals/1) Training Manuals.md",
-    "Equipment/Equipment Notes.md",
     "ZoomMap/PlayerScreen/Fog/image-zz-attachments-deep-wilds-dungeon.png.png",
     "Equipment/Hand Slot Items",
     "Equipment/Feet Slot Items",

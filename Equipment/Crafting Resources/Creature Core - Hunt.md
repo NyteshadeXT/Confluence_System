@@ -5,6 +5,7 @@ art: zz_attachments/creature-core-hunt.png
 rank: Iron
 rarity: Rare
 type: Crafting Resource
+loot_type: creature core
 alias: "Hunt Core"
 ---
 
