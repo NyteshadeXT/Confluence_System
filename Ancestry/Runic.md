@@ -8,7 +8,7 @@ Some scholars speculate the gods created the Runics not as warriors, but as livi
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|10|
+|Hit Points|20|
 |Mana|5|
 |Stamina|3|
 |Healing Surges|3|

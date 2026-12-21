@@ -16,7 +16,7 @@ Dog endures through commitment and awareness. It favors protection, detection, a
 
 **Exertion:** Dog supports sustained exertion tied to guarding, responding, and staying engaged.
 - **Iron Tier:** Gain +1 Stamina at Rank 1 and again at Rank 6
-- **Bronze Tier:** Gain **+**1 Stamina at Bronze Rank 1. No further Stamina gained from Dog in Bronze
+- **Bronze Tier:** Gain +1 Stamina at Bronze Rank 1. No further Stamina gained from Dog in Bronze
 
 **Focus:** Dog has minimal magical inclination.
 - **Iron Tier:** No Mana gained from Dog
@@ -25,6 +25,7 @@ Dog endures through commitment and awareness. It favors protection, detection, a
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Watchful Instinct** Dog stands firm against fear and mental pressure. Gain +1 Will.
 **Rank 5 — Steady Resolve** Increase Wisdom by +1.
 **Rank 9 — Loyal Defender** Gain +1 Fortitude AND +1 to attack rolls against enemies adjacent to your allies.

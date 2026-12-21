@@ -25,6 +25,7 @@ Spider controls encounters before they begin. It reshapes space, restricts movem
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Web Sense** Spider anticipates movement. Gain +1 Reflex.
 **Rank 5 — Calculated Patience** Increase Intelligence by +1.
 **Rank 9 — Layered Control** Gain +1 Reflex AND +1 to attack rolls against targets that are slowed, immobilized, restrained, or granting combat advantage.

@@ -25,6 +25,7 @@ Bear absorbs punishment and answers with relentless force. It favors staying pow
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Thick Hide** Bear endures physical punishment. Gain +1 Fortitude.
 **Rank 5 — Primal Bulk** Increase Constitution by +1.
 **Rank 9 — Unyielding Fury** Gain +1 Fortitude AND +1 to Attack Rolls with Unarmed or Two-Handed weapon powers.

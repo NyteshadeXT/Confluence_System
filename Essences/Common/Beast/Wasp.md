@@ -25,6 +25,7 @@ Wasp punishes intrusion through persistence. It excels at repeated pressure, dis
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Agitating Presence** Wasp acts early and often. Gain +1 Initiative.
 **Rank 5 — Quickened Reflexes** Increase Dexterity by +1.
 **Rank 9 — Escalating Threat** Gain +1 Reflex AND +1 to attack rolls against targets you have already hit this encounter.

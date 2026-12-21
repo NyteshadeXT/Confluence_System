@@ -59,7 +59,7 @@ _The weapon carries a radiant magical aura that gathers along its striking edge 
 >
 > **Supplies**
 > - Dungeon-bound Light Blade Weapon ×1
-> - Bronze Rank Creature Core (Hunt or Perception) ×1
+> - Bronze Rank Creature Core (Hunt or Eye) ×1
 > - [[Quintessence]] ×5
 > - Gold 8,500 gp
 >

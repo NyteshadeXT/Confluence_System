@@ -25,6 +25,7 @@ Cat strikes with speed and precision. It rewards mobility, control of footing, a
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Quickstep** Cat acts before others commit. Gain +1 Initiative.
 **Rank 5 — Feline Grace** Increase Dexterity by +1.
 **Rank 9 — Perfect Balance** Gain +1 Reflex AND +1 to attack rolls when you moved at least 2 squares this turn.

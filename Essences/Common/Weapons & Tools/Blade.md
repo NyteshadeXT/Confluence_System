@@ -24,13 +24,6 @@ Blade rewards decisive action and close engagement. It favors accuracy, follow-t
 
 ---
 
-### Training Interaction
-
-
-Blade does NOT grant armor.
-
----
-
 ### Essence Mastery Milestones
 **Rank 1 — Weapon Training** Blade grants one of the following Light Blade Group Proficiency OR Heavy Blade Group Proficiency.  If the character is already Trained in the selected weapon group, increase to Expert.
 **Rank 3 — Committed Strike** Gain +1 to Attack Rolls with Blade weapons.

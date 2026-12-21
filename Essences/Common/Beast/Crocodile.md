@@ -25,6 +25,7 @@ Crocodile overwhelms through sudden control. It excels at seizing enemies, denyi
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Ambush Instinct** Crocodile strikes first from concealment. Gain +1 Initiative.
 **Rank 5 — Crushing Frame** Increase Strength by +1.
 **Rank 9 — Death Roll** Gain +1 Fortitude AND +1 to attack rolls against grabbed, immobilized, or prone targets.

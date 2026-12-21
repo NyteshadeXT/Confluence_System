@@ -110,8 +110,13 @@ if (!Object.hasOwn(rarityWeights, rarity) ||
     ["essence", "essences"].includes(type) || segments.includes("essences") ||
     /^essence\s*[-–—:]|\bessence\.md$/i.test(filename)) continue;
 
+const isCreatureCore = fieldKey(typeForLoot) === "creaturecore";
+const coreAttunements = isCreatureCore
+  ? essenceEntries(field(properties, ["attunement", "essence"]) ??
+      file.basename.match(/^creature core\s*[-–—:]\s*(.+)$/i)?.[1])
+  : [];
 equipment.push({
-  file, rank, properties, segments, isEnchantment: type === "enchantment",
+  file, rank, properties, segments, isCreatureCore, coreAttunements, isEnchantment: type === "enchantment",
   group: lootGroup(segments), rarity: isTrainingManual(file, typeForLoot) ? "uncommon" : rarity
 });
 }
@@ -203,8 +208,9 @@ const nonCreature = !minion && !solo && (
   ["hazard", "trap", "challenge"].includes(normalize(get(["type", "layout"]))) ||
   note.tags.some(tag => /^(?:hazard|trap|challenge)(?:\/|$)/.test(tag))
 );
-const essenceKeys = [...dungeonEssences, ...creatureEssenceFields.flatMap(keys => essenceEntries(get(keys)))];
-rankedSubjects.push({ limit, minion, solo, nonCreature, essenceKeys });
+const creatureEssences = creatureEssenceFields.flatMap(keys => essenceEntries(get(keys)));
+const essenceKeys = [...dungeonEssences, ...creatureEssences];
+rankedSubjects.push({ limit, minion, solo, nonCreature, essenceKeys, creatureEssences });
 }
 
 const rewards = [];
@@ -227,7 +233,7 @@ return { name: Math.random() < 0.75 ? "Coin Pouch" : "Gem", color: "silver",
 category: "permanent", gp };
 }
 
-function equipmentReward({ file: item, rank }, rarity) {
+function equipmentReward({ file: item, rank, isCreatureCore }, rarity) {
 const properties = metadataCache.getFileCache(item)?.frontmatter;
 const type = normalize(field(properties, ["loottype"]) ?? properties?.type);
 const descriptor = [type, item.path].join(" ").toLowerCase().replace(/[*-]+/g, " ");
@@ -353,12 +359,13 @@ lines.push("> - " + category + "::" + name + rankField + " [gp::" + gp + "] [qty
 return lines.join("\n");
 }
 
-async function rollReward({ limit, minion, essenceKeys }) {
+async function rollReward({ limit, minion, essenceKeys, creatureEssences }) {
   const groups = new Map();
   const matchingBases = new Map();
 
   for (const item of equipment) {
     if (!itemFits(item.rank, limit, minion)) continue;
+    if (item.isCreatureCore && !item.coreAttunements.some(key => creatureEssences.includes(key))) continue;
     if (item.isEnchantment) {
       const bases = (await compatibleBases(item)).filter(base => itemFits(base.rank, limit, minion));
       if (!bases.length) continue;

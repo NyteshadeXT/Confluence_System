@@ -8,7 +8,7 @@ Some believe the gods designed the Elven form to teach patience—that mastery c
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|9|
+|Hit Points|18|
 |Mana|5|
 |Stamina|3|
 |Healing Surges|3|

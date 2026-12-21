@@ -25,6 +25,7 @@ Snake waits for the decisive moment. It favors careful positioning, single decis
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Patient Watch** Snake survives through timing and awareness. Gain +1 Reflex.
 **Rank 5 — Coiled Precision** Increase Dexterity by +1.
 **Rank 9 — Inevitable Strike** Gain +1 Reflex AND +1 to attack rolls against targets granting combat advantage.

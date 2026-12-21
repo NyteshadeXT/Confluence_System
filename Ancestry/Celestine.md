@@ -8,7 +8,7 @@ Ancient inscriptions describe the Celestines as vessels through which divine pur
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|9|
+|Hit Points|18|
 |Mana|6|
 |Stamina|3|
 |Healing Surges|4|

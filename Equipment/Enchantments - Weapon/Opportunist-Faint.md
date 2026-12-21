@@ -59,7 +59,7 @@ _The weapon carries a faint magical aura that gathers along its striking edge wh
 >
 > **Supplies**
 > - Dungeon-bound Light Blade Weapon ×1
-> - Iron Rank Creature Core (Hunt or Perception) ×1
+> - Iron Rank Creature Core (Hunt or Eye) ×1
 > - [[Quintessence]] ×2
 > - Gold 68 gp
 >

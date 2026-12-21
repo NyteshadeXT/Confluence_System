@@ -8,7 +8,7 @@ No true Auran have walked Aetheria for countless ages. Only within the deepest D
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|9|
+|Hit Points|18|
 |Mana|5|
 |Stamina|5|
 |Healing Surges|3|

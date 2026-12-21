@@ -8,7 +8,7 @@ Among the oldest Dungeon murals, Leonids are always depicted in motion, forever 
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|11|
+|Hit Points|22|
 |Mana|3|
 |Stamina|6|
 |Healing Surges|4|

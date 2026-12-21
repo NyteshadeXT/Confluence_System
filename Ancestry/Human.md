@@ -8,7 +8,7 @@ Many scholars believe this was the first form the gods perfected—a vessel capa
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|10|
+|Hit Points|20|
 |Mana|4|
 |Stamina|4|
 |Healing Surges|3|

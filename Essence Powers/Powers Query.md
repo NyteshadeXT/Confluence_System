@@ -1,13 +1,13 @@
 ```base
 and:
-  - file.hasTag("Mind")
+  - file.hasTag("Ape")
 views:
   - type: table
     name: Table
     filters:
       and:
         - file.inFolder("Essence Powers")
-        - essences.contains("Mind")
+        - essences.contains("Ape")
     groupBy:
       property: slot
       direction: ASC

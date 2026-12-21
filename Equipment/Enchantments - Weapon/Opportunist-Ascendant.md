@@ -59,7 +59,7 @@ _The weapon carries a ascendant magical aura that gathers along its striking edg
 >
 > **Supplies**
 > - Dungeon-bound Light Blade Weapon ×1
-> - Silver Rank Creature Core (Hunt or Perception) ×1
+> - Silver Rank Creature Core (Hunt or Eye) ×1
 > - [[Quintessence]] ×7
 > - Gold 212,500 gp
 >

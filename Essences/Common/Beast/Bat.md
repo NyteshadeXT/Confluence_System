@@ -25,6 +25,7 @@ Bat thrives where others are blind. It favors perception, unpredictable movement
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Echo Awareness** Bat acts when others hesitate. Gain +1 Initiative.
 **Rank 5 — Heightened Senses** Increase Wisdom by +1.
 **Rank 9 — Disorienting Presence** Gain +1 Reflex AND +1 to attack rolls against enemies granting combat advantage or that have not yet acted this encounter.

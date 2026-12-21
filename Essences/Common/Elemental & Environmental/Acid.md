@@ -25,7 +25,6 @@ Acid breaks down what resists it. It favors persistent damage, weakened defenses
 ---
 
 ### Essence Mastery Milestones
-
 **Rank 3 — Caustic Resistance** Acid endures hostile substances and degrading effects. Gain +1 Fortitude.  
 **Rank 5 — Corrosive Intellect** Increase Intelligence by +1.  
 **Rank 9 — Dissolving Strike** Gain +1 Fortitude AND +1 to Attack Rolls with Acid or Implement powers.

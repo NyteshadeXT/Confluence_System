@@ -26,13 +26,6 @@ Bludgeon expects to trade blows. Its durability reflects willingness to stay in 
 
 ---
 
-### Training Interaction
-
-
-Bludgeon does NOT grant armor.
-
----
-
 ### Essence Mastery Milestones
 **Rank 1 — Weapon Training** Bludgeon grants one of the following Hammer Group Proficiency, Mace Group Proficiency OR Two-Handed Bludgeon Proficiency.  If the character is already Trained in the selected weapon group, increase to Expert.
 **Rank 3 — Crushing Force** Bludgeon fighters withstand impact and recoil. Gain +1 Fortitude.

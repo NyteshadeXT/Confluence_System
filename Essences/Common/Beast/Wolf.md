@@ -25,8 +25,7 @@ Wolf excels through cooperation and sustained pressure. It rewards positioning, 
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Pack Instinct** Wolf acts when the pack moves. Gain +1 Initiative.
-
 **Rank 5 — Hunter’s Agility** Increase Dexterity by +1.
-
 **Rank 9 — Relentless Pursuit** Gain +1 Reflex AND +1 to attack rolls when you have combat advantage.

@@ -24,14 +24,8 @@ Armor exists to be struck and endure. It mitigates harm through layered defense,
 
 ---
 
-### Training Interaction
-Armor grants the broadest armor proficiency access. At Rank 6, Armor grants one of the following: **Scale Armor Proficiency, Plate Armor Proficiency OR Heavy Shield Proficiency.**
-
-Armor does NOT grant weapon proficiency.
-
----
-
 ### Essence Mastery Milestones
-**Rank 3 — Reinforced Plating** Gain +1 AC.
+**Rank 3 — Varied Defense** Gain one of the following: Scale Armor Proficiency, Plate Armor Proficiency OR Heavy Shield Proficiency.
 **Rank 5 — Hardened Frame** Increase Constitution by +1.
+**Rank 6 — Reinforced Plating** Gain +1 AC.
 **Rank 9 — Unyielding Bulwark** Gain +1 AC AND +1 Fortitude.

@@ -1,125 +1,33 @@
-![[essence-harmony.png|right hmed]]
+![[essence-harmony.png|right]]
 
-## **Core Concept:** Coordinated, supportive, and resonant
+**Core Concept:** Coordination, support, resonance
 
-Harmony triumphs by bringing disparate forces into perfect alignment. It strengthens allies, amplifies shared purpose, and transforms individual actions into coordinated excellence through resonance and synchronization.
+Harmony triumphs by bringing disparate forces into alignment. It strengthens allies, amplifies shared purpose, and transforms individual actions into coordinated excellence through resonance and synchronization. Music may express Harmony, but it does not define it.
 
 **Associated Ability Score:** Charisma
 
----
-
-### Durability
-
-Harmony avoids conflict through cooperation rather than personal resilience. Its greatest protection comes from strengthening those around it.
-
+**Durability:** Harmony survives through cooperation rather than personal fortification.
 - **Iron Tier:** +2 HP per Essence Rank
-    
-- **Bronze Tier:** +3 HP per Essence Rank
-    
+- **Bronze Tier:** +2 HP per Essence Rank
 
----
+**Recovery:** Harmony sustains coordinated groups through steadiness and recovery.
+- **Iron Tier:** Gain +1 Healing Surge at Iron Rank 3
+- **Bronze Tier:** Gain +1 Healing Surge at Bronze Rank 1
 
-### Recovery
+**Exertion:** Harmony supports deliberate, coordinated actions over repeated physical aggression.
+- **Iron Tier:** Gain +1 Stamina at Iron Rank 3
+- **Bronze Tier:** No additional Stamina gained from Harmony in Bronze
 
-Harmony naturally restores balance and reinforces allies, making recovery one of its defining strengths.
-
-- **Iron Tier:** Gain +2 Healing Surges at Iron Rank 3
-    
-- **Bronze Tier:** +3 Healing Surges at Bronze
-    
-
----
-
-### Exertion
-
-Harmony favors measured, deliberate actions over relentless offense. It conserves stamina while maintaining a constant supportive presence.
-
-- **Iron Tier:** Gain +1 Stamina at Rank 3
-    
-- **Bronze Tier:** +2 Stamina at Bronze
-    
-
----
-
-### Focus
-
-Directing resonance requires exceptional concentration. Harmony channels magical energy into sustaining allies and maintaining perfect synchronization.
-
-- **Iron Tier:** Gain +2 Mana at Rank 3
-    
-- **Bronze Tier:** +3 Mana at Bronze
-    
+**Focus:** Harmony channels magical resonance into sustained support.
+- **Iron Tier:** Gain +1 Mana at Iron Rank 1 and again at Iron Rank 6
+- **Bronze Tier:** Gain +1 Mana at Bronze Rank 1
 
 ---
 
 ### Essence Mastery Milestones
+**Rank 3 — Resonant Presence** Gain +1 Will.  
+**Rank 5 — Harmonious Spirit** Increase Charisma by +1.  
+**Rank 9 — Perfect Synchronization** Gain +1 Will AND +1 to Saving Throws while adjacent to at least one ally.  
 
-**Rank 3 — Resonant Presence**  
-Gain **+1 Will**.
-
-**Rank 5 — Harmonious Spirit**  
-Increase **Charisma** **OR** **Wisdom** by **+1**.
-
-**Rank 9 — Perfect Synchronization**  
-Choose one:
-
-- Gain a **+1 bonus to all saving throws while adjacent to an ally**, **OR**
-    
-- Whenever you grant a bonus to an ally, increase that bonus by **1** (to a maximum of +3 from this effect).
-    
-
----
-
-## Design Philosophy
-
-Harmony is **not** "the bard Essence." It is the Essence of **resonance and synchronization**. Music is simply one of its most recognizable expressions.
-
-Harmony naturally excels at:
-
-- Buffs
-    
-- Healing
-    
-- Temporary Hit Points
-    
-- Morale
-    
-- Shared defenses
-    
-- Coordinated movement
-    
-- Action-granting effects
-    
-- Auras
-    
-- Inspiration
-    
-- Resonance
-    
-- Sonic magic used to unite rather than destroy
-    
-
-It should avoid:
-
-- Direct battlefield control
-    
-- Domination
-    
-- Heavy personal offense
-    
-- Brutal force
-    
-- Solitary combat styles
-    
-- Chaotic or unpredictable effects
-    
-
----
-
-### Why Harmony instead of Music?
-
-"Music" describes a **medium**. "Harmony" describes a **principle**.
-
-A choir, synchronized soldiers, interlocking gears, magical resonance, celestial choirs, crystalline vibrations, coordinated spellcasting, and perfectly timed attacks all express **Harmony** without requiring literal music.
-
-That gives the Essence a much broader identity and makes it feel at home alongside conceptual Essences like **Order**, **Renewal**, and **Reflection**. It also opens interesting Confluence space—**Storm + Harmony** could become a perfectly coordinated tempest, while **Mind + Harmony** could represent a psychic network or shared consciousness—without every power needing to involve songs or instruments.
+> [!note]- Dungeon Master Only
+> The existing GitHub draft grants unusually large Bronze resource bonuses and an option to increase every ally bonus by 1. This entry recalibrates those values to match the current Essence templates and avoids broad bonus amplification.

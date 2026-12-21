@@ -39,8 +39,8 @@ _These supple leather boots are infused with aetheric energy that enhances the w
 > **Batch Size** 1 pair
 >
 > **Supplies**
-> - Dungeon-bound Boots ×1
-> - Iron Rank Creature Core (Agility or Balance) ×1
+> - Boots ×1
+> - Iron Rank Creature Core (Swift or Balance) ×1
 > - [[Quintessence]] ×2
 > - Gold 52 gp
 >

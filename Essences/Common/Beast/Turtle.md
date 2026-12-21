@@ -25,6 +25,7 @@ Turtle endures by waiting out opposition. It emphasizes protection, restraint, a
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Hardened Shell** Turtle reinforces its defensive posture early. Gain +1 AC.
 **Rank 5 — Enduring Body** Increase Constitution by +1.
 **Rank 9 — Unbreakable Patience** Gain +1 Fortitude AND +1 AC.

@@ -25,7 +25,6 @@ Wood is strength that bends rather than breaks. It favors reinforcement, adaptat
 ---
 
 ### Essence Mastery Milestones
-
 **Rank 3 — Flexible Grain** Wood yields without giving way. Gain +1 Fortitude.  
 **Rank 5 — Heartwood Strength** Increase Strength by +1.  
 **Rank 9 — Living Framework** Gain +1 Fortitude AND +1 to Attack Rolls with Staff or Ranged weapon powers.

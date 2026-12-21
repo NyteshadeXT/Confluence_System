@@ -13,26 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Crafting Resources/Creature Core - Hunt.md",
+                "file": "Equipment/Consumables/Potion of Healing.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Creature Core - Hunt"
-            }
-          },
-          {
-            "id": "c820af749ab40e12",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Equipment/Consumables/Awakening Stone - Foundational.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Awakening Stone - Foundational"
+              "title": "Potion of Healing"
             }
           },
           {
@@ -41,26 +27,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bestiary/Homebrew/Myconid Sporekin.md",
+                "file": "Essences/Common/Beast/Lizard.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Myconid Sporekin"
+              "title": "Lizard"
             }
           },
           {
-            "id": "c00806be33ff98eb",
+            "id": "e441f8e541961b0a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Training Manuals/1) Training Manuals.md",
+                "file": "Essence Powers/Powers Query.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "1) Training Manuals"
+              "title": "Powers Query"
             }
           },
           {
@@ -69,15 +55,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Equipment Notes.md",
+                "file": "Essences/Cheat Sheet - Essences - System Data Library.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Cheat Sheet - Essences - System Data Library"
+            }
+          },
+          {
+            "id": "c00806be33ff98eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dungeons/Deep Wilds.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Equipment Notes"
+              "title": "Deep Wilds"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -283,53 +284,53 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "c5ef35b672e71eb1",
+  "active": "b3210b5061077ddf",
   "lastOpenFiles": [
-    "Dungeons/Deep Wilds.md",
-    "Bestiary/Homebrew/Myconid Sporekin.md",
-    "Equipment/Armor & Shields/Heavy Shield (Dungeon-Born).md",
-    "Equipment/Consumables/Awakening Stone - Foundational.md",
-    "Equipment/Consumables/Foundation Sigil.md",
-    "Equipment/Consumables/Potion of Healing.md",
-    "zz-attachments/awakening-stone.png",
-    "Rules/Rules for Dungeons.md",
-    "Equipment/Training Manuals/Doctrine of the Fleeting Step.md",
-    "Equipment/Weapon Properties/Weapon Property - Versatile.md",
-    "Equipment/Weapon Properties/Weapon Property - Small.md",
-    "Equipment/Weapon Properties/Weapon Property - Reach.md",
-    "Equipment/Weapon Properties/Weapon Property - Off-Hand.md",
-    "Equipment/Weapon Properties/Weapon Property - Mighty.md",
-    "Equipment/Weapon Properties/Weapon Property - Load.md",
-    "Equipment/Weapon Properties/Weapon Property - Light Thrown.md",
-    "Equipment/Weapon Properties/Weapon Property - High Crit.md",
-    "Equipment/Weapon Properties/Weapon Property - Heavy Thrown.md",
-    "Equipment/Weapons/Bastard Sword (Dungeon-Born).md",
-    "Equipment/Weapons/Battleaxe (Dungeon-Born).md",
-    "Equipment/Weapons/Club (Dungeon-Born).md",
-    "Errors.md",
-    "Untitled.md",
-    "Equipment/Enchantments - Armor/Fortified-Faint.md",
-    "Equipment/Enchantments - Armor/Barkskin-Faint.md",
-    "Equipment/Enchantments - Armor/Barkskin-Vibrant.md",
-    "Equipment/Training Manuals/1) Training Manuals.md",
-    "ZoomMap/PlayerScreen/Fog/image-zz-attachments-deep-wilds-dungeon.png.png",
+    "Essences/Common/Beast/Wolf.md",
+    "Essences/Common/Beast/Wasp.md",
+    "Essences/Common/Beast/Turtle.md",
+    "Essences/Common/Beast/Spider.md",
+    "Essences/Common/Beast/Snake.md",
+    "Essences/Common/Beast/Lizard.md",
+    "Essences/Common/Beast/Fox.md",
+    "Essences/Cheat Sheet - Essences - System Data Library.md",
+    "Essences/Common/Beast/Dog.md",
+    "Essence Powers/Powers Query.md",
+    "Essences/Common/Beast/Crocodile.md",
+    "Essences/Common/Beast/Cat.md",
+    "Essences/Common/Beast/Bat.md",
+    "Essences/Common/Beast/Ape.md",
+    "Essences/Common/Beast/Bear.md",
+    "Essence Powers/B/Brute_Strike.md",
+    "Essence Powers/S/Staggering_Smite.md",
+    "Essence Powers/S/Split_the_Sky.md",
+    "Essence Powers/P/Passing_Attack.md",
+    "Essence Powers/N/Nimble_Strike.md",
+    "Essence Powers/E/Exacting_Strike.md",
+    "Essence Powers/D/Deft_Strike.md",
+    "Essence Powers/D/Divine_Strength.md",
+    "Essence Powers/D/Dance_of_Steel.md",
+    "Essence Powers/C/Curse_of_the_Dark_Dream.md",
+    "Essence Powers/C/Command.md",
+    "zz-attachments/rune-hazard-undead.png",
+    "zz-attachments/rune-hazard-traps.png",
+    "zz-attachments/rune-hazard-shifting.png",
+    "zz-attachments/rune-hazard-regeneration.png",
+    "zz-attachments/rune-hazard-predator.png",
+    "zz-attachments/rune-hazard-poison.png",
+    "zz-attachments/rune-hazard-organized.png",
+    "zz-attachments/rune-hazard-ooze.png",
+    "zz-attachments/rune-hazard-mind.png",
+    "zz-attachments/rune-hazard-frost.png",
+    "Essences/Uncommon/Apex Beast",
+    "Equipment/Crafting Resources/Creature Cores",
     "Equipment/Hand Slot Items",
     "Equipment/Feet Slot Items",
-    "zz-attachments/wyrmtooth_weapon.png",
-    "zz-attachments/barkskin_armor.png",
     "Equipment/Enchantments - Armor",
     "Equipment/Enchantments - Weapon",
     "Equipment/Defenses",
     "Equipment/New folder",
-    "zz-attachments/Pasted image 20260816110700.png",
-    "zz-attachments/Pasted image 20261201152159.png",
-    "zz-attachments/placeholder - item.png",
-    "zz-attachments/placeholder - creature.png",
-    "zz-attachments/tubs.jpg",
-    "zz-attachments/xevious.png",
     "zz_attachments",
-    "Equipment/Weapon Properties",
-    "Players/Shattering",
-    "Players"
+    "Equipment/Weapon Properties"
   ]
 }

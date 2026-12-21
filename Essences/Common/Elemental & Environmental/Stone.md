@@ -24,7 +24,7 @@ Stone represents permanence and refusal. It is harder to move, harder to break, 
 
 ---
 
-**Essence Mastery Milestones**
+### **Essence Mastery Milestones**
 **Rank 3 — Granite Frame** Gain +1 Fortitude.
 **Rank 5 — Immutable Body** Increase Constitution by +1.
 **Rank 9 — Unbreakable Form** Choose one: +1 AC OR +1 to Saving Throws against forced movement effects.

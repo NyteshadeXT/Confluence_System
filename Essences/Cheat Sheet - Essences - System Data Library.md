@@ -58,7 +58,11 @@ training | Athletics | Trained
 
 Those last two are deliberately different. `skill` modifies the numerical result; `training` changes proficiency.
 
----
+**+1 bonus to Shield AC (only)**
+
+```text
+shield_ac | AC | 1
+```
 
 ## Weapon Attack Bonuses
 

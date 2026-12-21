@@ -8,7 +8,7 @@ The oldest carvings depict the Draconian form standing against impossible odds, 
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|12|
+|Hit Points|24|
 |Mana|3|
 |Stamina|5|
 |Healing Surges|4|

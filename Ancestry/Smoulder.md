@@ -8,7 +8,7 @@ Dungeon records often portray the Smolder form as a reminder that creation and d
 
 |Resource|Baseline|
 |---|--:|
-|Hit Points|10|
+|Hit Points|20|
 |Mana|5|
 |Stamina|4|
 |Healing Surges|2|

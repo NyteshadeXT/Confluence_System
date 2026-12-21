@@ -27,4 +27,4 @@ Fungus thrives in hostile environments and persists through neglect. It survives
 ### Essence Mastery Milestones
 **Rank 3 — Rotting Persistence** Fungus survives through condition resistance and slow reconstitution. Gain +1 to Saving Throws.
 **Rank 5 — Spreading Body** Increase Constitution by +1.
-**Rank 9 — Indifferent to Decay** Gain +1 Fortitude AND +1 to Saving Throws.
+**Rank 9 — Indifferent to Decay** Gain +1 to Saving Throws.

@@ -1,30 +1,30 @@
-![[essence-storm.png|right hmed]]
+![[essence-storm.png|right]]
 
 **Core Concept:** Aggressive, escalating, and relentless
 
-Storm overwhelms by unleashing relentless, dynamic force that is difficult to predict or withstand. It wins by disrupting the battlefield and forcing opponents to react rather than execute their own plans.
+Storm overwhelms by unleashing relentless, dynamic force that is difficult to predict or withstand. It wins by disrupting the battlefield and forcing opponents to react rather than execute their own plans. Storm combines the violence of a tempest with the movement that carries it forward.
 
 **Associated Ability Score:** Strength
 
-**Durability:** Storm is difficult to pin down, but it does not rely on exceptional toughness. Its durability reflects an active combat style rather than endurance.
-- **Iron Tier:** +3 HP per Essence Rank
-- **Bronze Tier:** +4 HP per Essence Rank
+**Durability:** Storm relies on active aggression and motion rather than heavy protection.
+- **Iron Tier:** +2 HP per Essence Rank.
+- **Bronze Tier:** +2 HP per Essence Rank.
 
-**Recovery:** Storm survives through momentum and battlefield control more than sustained recovery.
-- **Iron Tier:** +1 Healing Surge at Iron Rank 3
-- **Bronze Tier:** +2 Healing Surge at Bronze
+**Recovery:** Storm survives through battlefield momentum rather than sustained recovery.
+- **Iron Tier:** Gain +1 Healing Surge at Iron Rank 3.
+- **Bronze Tier:** Gain +1 Healing Surge at Bronze Rank 1.
 
-**Exertion:** Storm favors repeated offensive actions and frequent repositioning. It naturally supports an active, high-tempo fighting style.
-- **Iron Tier:** Gain +2 Stamina at Rank 3
-- **Bronze Tier:** +3 Stamina at Bronze
+**Exertion:** Storm sustains a high-tempo, physically demanding combat style.
+- **Iron Tier:** Gain +1 Stamina at Iron Rank 1 and again at Iron Rank 6.
+- **Bronze Tier:** Gain +1 Stamina at Bronze Rank 1.
 
-**Focus:** Although rooted in elemental power, Storm is more than physical force. Directing the fury of a tempest requires significant magical focus, making it a balanced hybrid between martial exertion and elemental manipulation.
-- **Iron Tier:** Gain +1 Mana at Rank 3
-- **Bronze Tier:** +1 Stamina at Bronze
+**Focus:** A tempest is a magical force as well as a physical one.
+- **Iron Tier:** Gain +1 Mana at Iron Rank 3.
+- **Bronze Tier:** Gain +1 Mana at Bronze Rank 1.
 
 ---
 
 ### Essence Mastery Milestones
-**Rank 3 — Eye of the Tempest**  Gain +1 Reflex.
-**Rank 5 — Gathering Tempest**  Increase Dexterity **OR** Strength by +1.
-**Rank 9 — Stormborne**  Choose one: Gain a +1 bonus to Speed, **OR** gain +1 to attack rolls made after moving at least 2 squares on your turn.
+**Rank 3 — Eye of the Tempest** Gain +1 Reflex.
+**Rank 5 — Gathering Tempest** Increase Strength OR Dexterity by +1.
+**Rank 9 — Stormborne** Gain +1 Initiative AND +1 to attack rolls with Storm Essence powers on turns when you have moved at least 2 squares before the attack.

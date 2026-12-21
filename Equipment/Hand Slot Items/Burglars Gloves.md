@@ -43,7 +43,7 @@ _These fingerless black leather gloves are embroidered with dark red sigils. A s
 > **Batch Size** 1 pair
 >
 > **Supplies**
-> - Dungeon-bound Gloves ×1
+> - Gloves ×1
 > - Iron Rank Creature Core (Any) ×1
 > - [[Quintessence]] ×1
 > - Gold 36 gp

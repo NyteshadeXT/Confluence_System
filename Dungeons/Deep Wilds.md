@@ -5,6 +5,19 @@ attunements:
   - Growth
 ---
 
+# Dungeon Arch Runes
+> [!kanban|no-title]+
+> - [[Link|Apex Rune]]
+> 	- ![[rune-rank-iron.png]]
+> - [[Link|Apex Rune Right]]
+> 	- ![[rune-stability-stable.png]]
+> - [[Link|Primary Rune Left]]
+> 	- ![[attunement-fungus.png]]
+> - [[Link|Secondary Rune Left]]
+> 	- ![[attunement-hunt.png]]
+> - [[Link|Tertiary Rune Left]]
+> 	- ![[attunement-growth.png]]
+
 # Map
  - [One Page Dungeon Generator](https://watabou.github.io/one-page-dungeon/?seed=566533133&name=Deep%20Wilds%20Dungeon)
  

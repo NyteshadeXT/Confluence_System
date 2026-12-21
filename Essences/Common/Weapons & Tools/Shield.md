@@ -24,14 +24,8 @@ Shield represents the will to hold the line. It favors protection, counterpressu
 
 ---
 
-### Training Interaction
-Shield grants advanced shield discipline. At Rank 6, Shield grants one of the following: **Heavy Shield Proficiency OR Shield Mastery (increase shield AC bonus by +1).**
-
-Shield does NOT grant weapon proficiency.
-
----
-
 ### Essence Mastery Milestones
-**Rank 3 — Braced Defense** Gain +1 AC.
-**Rank 5 — Unyielding Stance** Increase Constitution by +1.
-**Rank 9 — Hold the Line** Gain +1 AC AND +1 Fortitude.
+**Rank 3 — Unyielding Stance** Gain one of the following: Shield Proficiency OR Shield Savant (increase shield AC bonus by +1).
+**Rank 5 — Unyielding Body** Increase Constitution by +1.
+**Rank 6 — Braced Defense** Increase shield AC bonus by +1.
+**Rank 9 — Hold the Line** Increase shield AC bonus by +1 AND +1 Fortitude.

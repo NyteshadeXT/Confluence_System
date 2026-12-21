@@ -25,6 +25,7 @@ Fox avoids direct confrontation through clever positioning. It excels at decepti
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Slippery Instinct** Fox acts before the trap closes. Gain +1 Initiative.
 **Rank 5 — Silver Tongue** Increase Charisma by +1.
 **Rank 9 — Turn the Tables** Gain +1 Reflex AND +1 to attack rolls against enemies that missed you since the end of your last turn.

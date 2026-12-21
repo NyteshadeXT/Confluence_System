@@ -25,6 +25,7 @@ Ape emphasizes raw physical power and vertical mobility. It favors overwhelming 
 ---
 
 ### Essence Mastery Milestones
+**Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Primal Presence** Ape withstands physical opposition. Gain +1 Fortitude.
 **Rank 5 — Crushing Strength** Increase Strength by +1.
-**Rank 9 — Alpha Force** Gain +1 Fortitude AND +1 to Attack Rolls with Unarmed or Two-Handed weapon powers.
+**Rank 9 — Alpha Force** Gain +1 Fortitude AND +1 to Attack Rolls with Hammer weapons.
