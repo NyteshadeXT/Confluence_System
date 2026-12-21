@@ -12,7 +12,7 @@ Earth emphasizes holding ground and enduring pressure through sheer stability. I
 
 **Recovery:** Earth recovers slowly. It expects to survive through toughness rather than rapid healing.
 - **Iron Tier:** +1 Healing Surge at Iron Rank 3 and 7
-- **Bronze Tier:** Gain **+**1 Healing Surge at Bronze Rank 1
+- **Bronze Tier:** Gain +1 Healing Surge at Bronze Rank 1
 
 **Exertion:** Earth supports physical exertion tied to holding position and resisting force, but not repeated bursts.
 - **Iron Tier:** Gain +1 Stamina at Rank 1

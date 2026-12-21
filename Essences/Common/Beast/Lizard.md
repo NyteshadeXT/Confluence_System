@@ -28,4 +28,4 @@ Lizard survives where others fail. It favors endurance through regeneration, env
 **Rank 1 — Natural Weapon Training** Gain Trained proficiency in the Unarmed Weapon Group. This benefit does not increase existing Unarmed proficiency and does not stack with Natural Weapon Training granted by other Essences.
 **Rank 3 — Adaptive Instinct** Lizard withstands physical stress. Gain +1 Fortitude.
 **Rank 5 — Regenerative Frame** Increase Constitution by +1.
-**Rank 9 — Persistent Survivor** Gain +1 Fortitude AND +1 to saving throws.
+**Rank 9 — Persistent Survivor** Gain +1 to saving throws.

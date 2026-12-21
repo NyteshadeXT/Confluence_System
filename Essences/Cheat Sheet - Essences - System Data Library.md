@@ -82,6 +82,28 @@ Likewise:
 attack | Hammer | 1
 ```
 
+**Power Attack Keyword**
+
+gives the listed bonus to attack rolls made with powers tagged
+
+For example:
+
+```text
+power_attack_keyword | Fire | 1
+```
+
+gives +1 to attack rolls made with powers tagged Fire.
+
+**Armor-Dependent AC**
+
+In a milestone choice, select **Armor-Dependent AC**, enter `Leather, Cloth, No Armor` in **Target**, and set **Bonus** to `1`. For an always-on milestone, enter:
+
+```text
+armor_ac | Leather, Cloth, No Armor | 1
+```
+
+meaning +1 to AC when wearing Leather, Cloth or No Armor.
+
 ### Avoid broad categories the engine doesn't understand
 
 Don't currently use something like:

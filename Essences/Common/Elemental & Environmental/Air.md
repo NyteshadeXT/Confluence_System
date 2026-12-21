@@ -19,7 +19,7 @@ Air emphasizes avoidance over endurance and control through movement, not durabi
 - **Bronze Tier:** Gain +1 additional Stamina at Bronze Rank 1. No further Stamina gained from Air in Bronze
 
 **Focus:** Mana mirrors Stamina: Air supports occasional exertion, not sustained casting.
-- **Iron Tier:** Gain +1 Mana at Rank 1**.** No further Mana gained from Air in Iron
+- **Iron Tier:** Gain +1 Mana at Rank 1. No further Mana gained from Air in Iron
 - **Bronze Tier:** Gain +1 additional Mana at Bronze Rank 1. No further Mana gained from Air in Bronze
 
 ---

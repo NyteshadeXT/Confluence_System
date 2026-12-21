@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Common/Beast/Lizard.md",
+                "file": "Essences/Common/Elemental & Environmental/Water.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Lizard"
+              "title": "Water"
             }
           },
           {
@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Cheat Sheet - Essences - System Data Library.md",
+                "file": "Essences/Common/Weapons & Tools/Tail.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Cheat Sheet - Essences - System Data Library"
+              "title": "Tail"
             }
           },
           {
@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -284,34 +284,34 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "b3210b5061077ddf",
+  "active": "82734b87a1103b06",
   "lastOpenFiles": [
-    "Essences/Common/Beast/Wolf.md",
-    "Essences/Common/Beast/Wasp.md",
-    "Essences/Common/Beast/Turtle.md",
-    "Essences/Common/Beast/Spider.md",
+    "Essences/Common/Weapons & Tools/Tentacle.md",
+    "Essences/Common/Weapons & Tools/Tail.md",
+    "Essences/Common/Weapons & Tools/Shield.md",
+    "Essences/Common/Weapons & Tools/Ranged.md",
+    "Essences/Common/Weapons & Tools/Polearm.md",
+    "Essences/Common/Weapons & Tools/Horn.md",
+    "Essences/Common/Weapons & Tools/Fang.md",
+    "Essences/Common/Weapons & Tools/Claw.md",
+    "Essences/Common/Weapons & Tools/Bludgeon.md",
+    "Essences/Common/Weapons & Tools/Blade.md",
+    "Essences/Common/Weapons & Tools/Stinger.md",
+    "Essences/Cheat Sheet - Essences - System Data Library.md",
+    "Essences/Common/Elemental & Environmental/Water.md",
+    "Essences/Common/Elemental & Environmental/Stone.md",
+    "Essences/Common/Elemental & Environmental/Fire.md",
+    "Essences/Common/Elemental & Environmental/Earth.md",
+    "Essences/Common/Elemental & Environmental/Air.md",
+    "Essences/Common/Elemental & Environmental/Acid.md",
     "Essences/Common/Beast/Snake.md",
     "Essences/Common/Beast/Lizard.md",
     "Essences/Common/Beast/Fox.md",
-    "Essences/Cheat Sheet - Essences - System Data Library.md",
     "Essences/Common/Beast/Dog.md",
-    "Essence Powers/Powers Query.md",
     "Essences/Common/Beast/Crocodile.md",
     "Essences/Common/Beast/Cat.md",
-    "Essences/Common/Beast/Bat.md",
-    "Essences/Common/Beast/Ape.md",
     "Essences/Common/Beast/Bear.md",
-    "Essence Powers/B/Brute_Strike.md",
-    "Essence Powers/S/Staggering_Smite.md",
-    "Essence Powers/S/Split_the_Sky.md",
-    "Essence Powers/P/Passing_Attack.md",
-    "Essence Powers/N/Nimble_Strike.md",
-    "Essence Powers/E/Exacting_Strike.md",
-    "Essence Powers/D/Deft_Strike.md",
-    "Essence Powers/D/Divine_Strength.md",
-    "Essence Powers/D/Dance_of_Steel.md",
-    "Essence Powers/C/Curse_of_the_Dark_Dream.md",
-    "Essence Powers/C/Command.md",
+    "Essences/Common/Beast/Bat.md",
     "zz-attachments/rune-hazard-undead.png",
     "zz-attachments/rune-hazard-traps.png",
     "zz-attachments/rune-hazard-shifting.png",
