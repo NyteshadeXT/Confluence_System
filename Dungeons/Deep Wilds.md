@@ -237,7 +237,7 @@ Characters who examine the area before or after combat may attempt the following
 > As the final manifestation dissolves, the last of the purple-and-gold wisps do not fade. Instead, they circle one another before condensing into a pair of softly glowing orb suspended just above the moss.  One is emerald in color and the other Violet. Touching the orb causes it to dissolve into harmless light, leaving behind:
 > 
 > - consumable::[[Potion of Healing]] [rank::iron] [gp::50] [qty::001]
-> - consumable::[[Treatise of the Woodsman]] [rank::iron] [gp::???]
+> - consumable::[[Manual of the Woodsman]] [rank::iron] [gp::???]
 
 
 
@@ -245,7 +245,7 @@ Characters who examine the area before or after combat may attempt the following
 >
 > As the encounter ends, the remaining purple-and-gold wisps circle one another before condensing into 3 softly glowing orbs (violet ×2, bronze) suspended just above the ground. Touching the orbs causes them to dissolve into harmless light, leaving behind:
 >
-> - consumable::[[Treatise of the Woodsman]] [rank::iron] [gp::???] [qty::001]
+> - consumable::[[Manual of the Woodsman]] [rank::iron] [gp::???] [qty::001]
 > - consumable::[[Codex of the Living World]] [rank::iron] [gp::???] [qty::001]
 > - permanent::[[Quarterstaff (Dungeon-Born)]] [rank::iron] [gp::???] [qty::001]
 
@@ -318,7 +318,7 @@ Characters examining the grove may attempt the following:
 > As the encounter ends, the remaining purple-and-gold wisps circle one another before condensing into 2 softly glowing orbs (bronze, violet) suspended just above the ground. Touching the orbs causes them to dissolve into harmless light, leaving behind:
 >
 > - permanent::[[Warhammer (Dungeon-Born)]] [rank::iron] [gp::???] [qty::001]
-> - consumable::[[Treatise of the Long Reach]] [rank::iron] [gp::???] [qty::001]
+> - consumable::[[Manual of Long Reach]] [rank::iron] [gp::???] [qty::001]
 
 
 
@@ -1077,8 +1077,8 @@ Instead:
 
 > [!tip]+ Treasure
 > Successfully completing the puzzle causes a pair of violet Dungeon Orbs to appear
-> - consumable::[[Treatise of the Long Reach]] [rank::iron] [qty::001]
-> - consumable::[[Treatise of the Archers Measure]] [rank::iron] [qty::001]
+> - consumable::[[Manual of Long Reach]] [rank::iron] [qty::001]
+> - consumable::[[Manual of the Archers Measure]] [rank::iron] [qty::001]
 > 
 > The section of the Dungeon becomes an herb garden upon defeat of the Bloodthorn Vine.  The following herbs can be gathered.
 > - consumable::[[Heartleaf]] [rank::iron] [qty::003]
@@ -1324,7 +1324,7 @@ Reaching the cocoon requires climbing into the lower canopy or bringing the sect
 > As the final manifestation dissolves, some of its purple-and-gold light gathers rather than fading. Two Dungeon Orbs slowly condense among the fallen webs.
 > 
 > The violet orb dissolves into:
-> - consumable::[[Treatise of the Dancing Blade]] [rank::iron] [qty::001]
+> - consumable::[[Manual of the Dancing Blade]] [rank::iron] [qty::001]
 > 
 > The azure orb dissolves into:
 > - consumable::[[Quintessence]] [rank::iron] [qty::001]

@@ -27,4 +27,4 @@ Life resists finality through restoration and continuity. It favors endurance, r
 ### Essence Mastery Milestones
 **Rank 3 — Vital Presence** Gain +1 to saving throws against ongoing damage.  
 **Rank 5 — Living Spirit** Increase Wisdom by +1.  
-**Rank 9 — Refusal of Finality** Gain +1 Will AND regain 2 additional HP whenever you spend a Healing Surge to regain HP.
+**Rank 9 — Refusal of Finality** Gain +1 Will AND whenever you spend a Healing Surge to regain HP, regain additional HP equal to 20% of your base Healing Surge value, rounded down.

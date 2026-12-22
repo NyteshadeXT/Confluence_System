@@ -34,7 +34,7 @@ type: Beast
 subtype: Natural
 prim_essence: Hunt
 sec_essence: Stone, Venom
-assoc_essence: Trap, Devouring, Ambush, Hunger
+assoc_essence: Trap, Devouring, Ambush, Hunger, Fang
 ac: 15
 hp: 1
 speed: 6, burrow 2 (tunneling)

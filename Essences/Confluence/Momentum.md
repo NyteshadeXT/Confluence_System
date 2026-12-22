@@ -1,3 +1,5 @@
+![[essence-momentum.png|hm-sm right]]
+
 **Nature:** Escalation / Flow
 **Core Concept** Continuation, carried force, unstoppable progression
 

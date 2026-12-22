@@ -23,7 +23,7 @@ views:
 
 ```
 
-# Treatise of the Long Reach
+# Manual of Long Reach
 
 > [!metadata]
 > **Training Manual** • **??? gp**

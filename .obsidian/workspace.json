@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Equipment/Consumables/Potion of Healing.md",
-                "mode": "source",
+                "file": "Rules/Skills Reference.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Potion of Healing"
+              "title": "Skills Reference"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Common/Elemental & Environmental/Water.md",
+                "file": "Essences/Uncommon/Conceptual Refinement/Gathering.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Water"
+              "title": "Gathering"
             }
           },
           {
@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Common/Weapons & Tools/Tail.md",
+                "file": "Essences/Cheat Sheet - Essences - System Data Library.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Tail"
+              "title": "Cheat Sheet - Essences - System Data Library"
             }
           },
           {
@@ -77,8 +77,7 @@
               "title": "Deep Wilds"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -284,34 +283,37 @@
       "pf2e-initiative-tracker:PF2e Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "82734b87a1103b06",
+  "active": "c5ef35b672e71eb1",
   "lastOpenFiles": [
-    "Essences/Common/Weapons & Tools/Tentacle.md",
-    "Essences/Common/Weapons & Tools/Tail.md",
-    "Essences/Common/Weapons & Tools/Shield.md",
-    "Essences/Common/Weapons & Tools/Ranged.md",
-    "Essences/Common/Weapons & Tools/Polearm.md",
-    "Essences/Common/Weapons & Tools/Horn.md",
-    "Essences/Common/Weapons & Tools/Fang.md",
-    "Essences/Common/Weapons & Tools/Claw.md",
-    "Essences/Common/Weapons & Tools/Bludgeon.md",
-    "Essences/Common/Weapons & Tools/Blade.md",
-    "Essences/Common/Weapons & Tools/Stinger.md",
-    "Essences/Cheat Sheet - Essences - System Data Library.md",
-    "Essences/Common/Elemental & Environmental/Water.md",
-    "Essences/Common/Elemental & Environmental/Stone.md",
-    "Essences/Common/Elemental & Environmental/Fire.md",
-    "Essences/Common/Elemental & Environmental/Earth.md",
-    "Essences/Common/Elemental & Environmental/Air.md",
-    "Essences/Common/Elemental & Environmental/Acid.md",
-    "Essences/Common/Beast/Snake.md",
-    "Essences/Common/Beast/Lizard.md",
-    "Essences/Common/Beast/Fox.md",
-    "Essences/Common/Beast/Dog.md",
-    "Essences/Common/Beast/Crocodile.md",
-    "Essences/Common/Beast/Cat.md",
-    "Essences/Common/Beast/Bear.md",
-    "Essences/Common/Beast/Bat.md",
+    "Rules/Conditions.md",
+    "Rules/Skills Reference.md",
+    "Rules/Concealment.md",
+    "Rules/Rules for Dungeons.md",
+    "Rules/Vision and Light.md",
+    "Rules/Important Charts.md",
+    "Rules/Crafting.md",
+    "Equipment/Training Manuals/Treatise of the Hearth.md",
+    "Equipment/Training Manuals/Treatise of the Faceted Gem.md",
+    "Equipment/Training Manuals/Treatise of the Crucible.md",
+    "Equipment/Training Manuals/Treatise of Hide and Stitch.md",
+    "Equipment/Training Manuals/Treatise of Grain and Bow.md",
+    "Equipment/Training Manuals/Treatise of Bound Resonance.md",
+    "Equipment/Training Manuals/Manual of the Woodsman.md",
+    "Equipment/Training Manuals/Treatise of Thread and Loom.md",
+    "Equipment/Training Manuals/Treatise of the Perfect Sigil.md",
+    "Equipment/Training Manuals/Treatise of the Articulated Gear.md",
+    "Equipment/Training Manuals/Treatise of Hammer and Anvil.md",
+    "Equipment/Training Manuals/Codex of the Unseen Pattern.md",
+    "Equipment/Training Manuals/Codex of the Gentle Rein.md",
+    "Equipment/Training Manuals/Codex of the Convincing Guise.md",
+    "Equipment/Training Manuals/Codex of Forgotten Tongues.md",
+    "Equipment/Training Manuals/Manual of Long Reach.md",
+    "Equipment/Training Manuals/Manual of the Dancing Blade.md",
+    "Equipment/Training Manuals/Manual of the Archers Measure.md",
+    "Equipment/Training Manuals/Manual of the Whirling Chain.md",
+    "zz-attachments/essence-tail.png",
+    "zz-attachments/essence-horn.png",
+    "zz-attachments/essence-fang.png",
     "zz-attachments/rune-hazard-undead.png",
     "zz-attachments/rune-hazard-traps.png",
     "zz-attachments/rune-hazard-shifting.png",
@@ -319,9 +321,6 @@
     "zz-attachments/rune-hazard-predator.png",
     "zz-attachments/rune-hazard-poison.png",
     "zz-attachments/rune-hazard-organized.png",
-    "zz-attachments/rune-hazard-ooze.png",
-    "zz-attachments/rune-hazard-mind.png",
-    "zz-attachments/rune-hazard-frost.png",
     "Essences/Uncommon/Apex Beast",
     "Equipment/Crafting Resources/Creature Cores",
     "Equipment/Hand Slot Items",

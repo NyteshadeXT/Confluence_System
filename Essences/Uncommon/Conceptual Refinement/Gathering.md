@@ -27,5 +27,5 @@ Gathering builds power through collection and patience. It rewards preparation t
 ### Essence Mastery Milestones
 **Rank 3 — Patient Collection** Gain +1 Will.  
 **Rank 5 — Accumulated Insight** Increase Wisdom by +1.  
-**Rank 7 — Held Reserve** Gain +1 additional Mana. This bonus is part of your maximum Mana and follows the normal rules for restoring Mana.  
+**Rank 7 — **Overgrowth** Increase the size of Burst and Blast areas created by your Growth Essence powers by 1.
 **Rank 9 — Moment of Convergence** Gain +1 Will AND +1 to attack rolls with Encounter powers against a creature you have already hit this encounter.  

@@ -7,6 +7,27 @@ Your movements become clumsy and inexact. Clumsy always includes a value. You ta
 # Concealed
 You are difficult for one or more creatures to see due to thick fog or some other obscuring feature. You can be concealed to some creatures but not others. While concealed, you can still be [[#Observed]], but you're tougher to target. A creature that you're concealed from must succeed at a DC 5 flat check when targeting you with an attack, spell, or other effect. If the check fails, you aren't affected. Area effects aren't subject to this flat check.
 
+> [!callout | no-i bg-gray c-blue]  OBSCURED SQUARES
+> ✦ Lightly Obscured: Squares of dim light, foliage, fog, smoke, heavy falling snow, or rain are lightly obscured.
+> ✦ Heavily Obscured: Squares of heavy fog, heavy smoke, or heavy foliage are heavily obscured.
+> ✦ Totally Obscured: Squares of darkness are totally obscured.
+
+Effects that cause concealment obscure vision without preventing attacks.
+
+> [!callout | no-i bg-gray c-blue] CONCEALMENT
+> ✦ Concealment (–2 Penalty to Attack Rolls): The target is in a lightly obscured square or in a heavily obscured square but adjacent to you.
+> ✦ Total Concealment (–5 Penalty to Attack Rolls): You can’t see the target. The target is invisible, in a totally obscured square, or in a heavily obscured square and not adjacent to you.
+> ✦ Melee Attacks and Ranged Attacks Only: Attack penalties from concealment apply only to the targets of melee or ranged attacks.
+
+Part of the challenge of attacking a target you can’t see is knowing where to direct your attack. You have to choose a square to attack, and the target might not even be in that square.
+
+A variety of powers and other effects can render you invisible, effectively giving you total concealment.
+
+> [!callout | no-i bg-gray c-blue] INVISIBLE
+> ✦ You can’t be seen by normal forms of vision.
+> ✦ You have combat advantage against any enemy that can’t see you.
+> ✦ You don’t provoke opportunity attacks from enemies that can’t see you.
+1
 # Confused
 You don't have your wits about you, and you attack wildly. You are [[#Off-Guard]], you don't treat anyone as your ally (though they might still treat you as theirs), and you can't *Delay*, *Ready*, or use reactions.  
   
@@ -18,7 +39,7 @@ Each time you take damage from an attack or spell, you can attempt a DC 11 flat 
 You have been commanded, magically dominated, or otherwise had your will subverted. The controller dictates how you act and can make you use any of your actions, including attacks, reactions, or even *Delay*. The controller usually doesn't have to spend their own actions when controlling you.
 
 # Dazzled
-Your eyes are overstimulated or your vision is swimming. If vision is your only precise sense, all creatures and objects are [[Concealment|concealed]] from you.
+Your eyes are overstimulated or your vision is swimming. If vision is your only precise sense, all creatures and objects are [[#Concealed]] from you.
 
 # Doomed
 Your soul has been gripped by a powerful force that calls you closer to death. Doomed always includes a value. The [[#Dying]] value at which you die is reduced by your doomed value. If your maximum dying value is reduced to 0, you instantly die. When you die, you're no longer doomed.  

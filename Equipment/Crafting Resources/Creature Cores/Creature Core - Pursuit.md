@@ -1,7 +1,7 @@
 ---
 cssclasses:
   - dnd4e-item
-art: zz_attachments/creature-core-pursuit.png
+art: zz-attachments/creature-core.png
 rank: Iron
 rarity: Rare
 type: Crafting Resource

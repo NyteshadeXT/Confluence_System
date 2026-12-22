@@ -32,8 +32,8 @@ encounter_role: Standard
 type: Beast
 subtype: Natural
 prim_essence: Gathering
-sec_essence: Hunt, Swift
-assoc_essence: Pursuit, Devouring, Ambush, Blood
+sec_essence: Hunt, Fang
+assoc_essence: Pursuit, Devouring, Ambush, Blood, Swift
 ac: 18
 hp: 38
 speed: 7

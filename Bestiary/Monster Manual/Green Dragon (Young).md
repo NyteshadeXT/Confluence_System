@@ -35,7 +35,7 @@ type: Magical Beast (dragon)
 subtype: Natural
 prim_essence: Venom
 sec_essence: Mind, Dragon
-assoc_essence: Lizard, Might, Dominion, Malign, Wing
+assoc_essence: Lizard, Might, Dominion, Malign, Wing, Tail
 ac: 21
 hp: 260
 speed: 8, fly 10 (hover), overland flight 15; see also flyby attack

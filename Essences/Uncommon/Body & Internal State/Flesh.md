@@ -30,5 +30,5 @@ Flesh survives through change. It favors responsiveness, regeneration, and livin
 ### Essence Mastery Milestones
 **Rank 3 — Living Resilience** Gain +1 Fortitude.  
 **Rank 5 — Mutable Body** Increase Constitution by +1.  
-**Rank 7 — Accelerated Repair** Whenever you spend a Healing Surge to regain HP, regain 2 additional HP.  
+**Rank 7 — Accelerated Repair** Whenever you spend a Healing Surge to regain HP, regain additional HP equal to 20% of your base Healing Surge value, rounded down.
 **Rank 9 — Adaptive Form** Gain +1 Reflex AND +1 to Saving Throws against ongoing damage.  

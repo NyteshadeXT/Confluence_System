@@ -27,5 +27,5 @@ Renewal restores what should be lost. It challenges consequence by reasserting c
 ### Essence Mastery Milestones
 **Rank 3 — Resilient Continuity** Gain +1 Fortitude.  
 **Rank 5 — Restoring Spirit** Increase Wisdom by +1.  
-**Rank 7 — Strength Reclaimed** Regain 2 additional HP whenever you spend a Healing Surge to regain HP.  
+**Rank 7 — Strength Reclaimed** Whenever you spend a Healing Surge to regain HP, regain additional HP equal to 30% of your base Healing Surge value, rounded down.
 **Rank 9 — Defy the Lasting Wound** Gain +1 Will AND +1 to saving throws against ongoing damage and effects that cause you to be slowed, immobilized, or restrained.

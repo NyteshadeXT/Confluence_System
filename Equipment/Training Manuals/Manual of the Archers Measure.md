@@ -23,7 +23,7 @@ views:
 
 ```
 
-# The Archer's Measure
+# Manual of the Archers Measure
 
 > [!metadata]  
 > **Training Manual** • **??? gp**

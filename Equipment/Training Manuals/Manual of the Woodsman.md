@@ -23,7 +23,7 @@ views:
 
 ```
 
-# Treatise of the Woodsman
+# Manual of the Woodsman
 
 > [!metadata]
 > **Training Manual** • **??? gp**
