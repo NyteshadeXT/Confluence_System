@@ -10,7 +10,7 @@ Training Manuals represent learned skill, not supernatural power while a charact
 
 # Categories of Training Manuals
 
-Training Manuals fall into four broad categories.
+Training Manuals fall into six broad categories.
 
 ## Weapon Training
 Weapon Manuals teach the proper use of an entire family of weapons.
@@ -35,9 +35,9 @@ Weapon Manuals teach the proper use of an entire family of weapons.
 Armor Manuals teach proper movement, balance, maintenance, and defensive techniques.
 
 ### Armor Groups
-- Cloth
-- Leather
-- Hide
+- Cloth Armor
+- Leather Armor
+- Hide Armor
 - Chainmail
 - Scale Armor
 - Plate Armor
@@ -56,13 +56,17 @@ Skill Manuals cover specialized fields of knowledge and practical expertise.
 - Acrobatics
 - Arcana
 - Athletics
+- Beast Handling
 - Deception
+- Decipher Script
 - Diplomacy
 - Dungeoneering
 - Insight
 - Intimidate
+- Investigation
 - Medicine
 - Nature
+- Occultism
 - Perception
 - Performance
 - Religion
@@ -73,15 +77,16 @@ Skill Manuals cover specialized fields of knowledge and practical expertise.
 ## Crafting Training
 Crafting Manuals teach specialized fields of knowledge required to create mundane and magical items and food.
 
-- Blacksmithing
-- Bowyer & Fletcher
-- Leatherworking
-- Tailoring
-- Jeweling
-- Runesmithing
-- Enchanting
 - Alchemy
+- Blacksmithing
 - Cooking
+- Enchanting
+- Engineering
+- Jewelcrafting
+- Leatherworking
+- Runesmithing
+- Tailoring
+- Woodworking
 
 ## Defense Training
 Defense manuals cover specialized defensive techniques that teach resistance poison, evasion of deadly effects, and how to withstand assaults against the body and mind.  
