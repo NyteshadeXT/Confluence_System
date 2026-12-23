@@ -9,7 +9,8 @@ Apotheosis defines power as the right to rise above all constraint. It seeks god
 
 |   |   |
 |---|---|
-|||
+| Growth + Zeal + Order | Growth + Might + Oath |
+| Zeal + Might + Order |  |
 
 Any triad that elevates self above consequence, rejects external authority and claims supremacy without responsibility risks resolving into **Apotheosis**.
 

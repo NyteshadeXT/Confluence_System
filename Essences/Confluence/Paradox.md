@@ -13,6 +13,7 @@ Paradox embodies the coexistence of opposing truths. It strengthens through cont
 |Life + Entropy + Flesh|Order + Wind + Force|
 |Iron + Wind + Rune|Growth + Stone + Force|
 |Life + Stone + Entropy|Shield + Force + Entropy|
+|Void + Dimension + Fate| |
 
 A triad resolves into Paradox only if it contains two opposing conceptual Essences, gains strength through contradiction and becomes weaker when unified or simplified.
 

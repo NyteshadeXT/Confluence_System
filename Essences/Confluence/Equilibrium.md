@@ -10,7 +10,6 @@ Equilibrium defines power as the ability to maintain balance in the presence of 
 |   |   |
 |---|---|
 |Balance + Order + Force|Balance + Light + Shadow|
-|Light + Shadow + Structure||
 
 Any triad that contains opposing or contradictory impulses, seeks stability without dominance and responds to excess with correction rather than punishment naturally resolves into Equilibrium.
 
