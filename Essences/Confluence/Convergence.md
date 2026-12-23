@@ -11,8 +11,7 @@ Convergence forms when unity, resonance, and alignment intersect. Representative
 
 |   |   |
 |---|---|
-|**Bond + Balance + Light**|**Harmony + Life + Order**|
-|**Light + Sound + Awareness**|Light + Order + Harmony|
+| Harmony + Life + Order|Light + Order + Harmony|
 
 Any triad that dissolves boundaries between participants, aligns separate forces into singular purpose, and strengthens through unity rather than hierarchy naturally resolves into Convergence.
 

@@ -9,9 +9,8 @@ Assimilation defines power as the ability to incorporate external forces into th
 
 |   |   |
 |---|---|
-|**Plant + Growth + Balance**|**Fungus + Life + Momentum**|
-|**Coral + Stone + Growth**|Growth + Water + Knowledge|
-|**Fungus + Decay + Life**|Coral + Order + Growth|
+|Plant + Growth + Balance| Coral + Order + Growth |
+|Coral + Stone + Growth|Growth + Water + Knowledge|
 
 Any triad that strengthens through incorporation rather than destruction, adapts through integration, and expands identity by absorbing external influence naturally resolves into Assimilation.
 

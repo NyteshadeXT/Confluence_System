@@ -9,7 +9,6 @@ Apotheosis defines power as the right to rise above all constraint. It seeks god
 
 |   |   |
 |---|---|
-|Ascendance + Dominion + Force|Ascendance + Dominion + Force|
 |Dominion, Order, Oath||
 
 Any triad that elevates self above consequence, rejects external authority and claims supremacy without responsibility risks resolving into **Apotheosis**.
