@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Confluence/Devouring.md",
+                "file": "Essences/Confluence/Siege.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Devouring"
+              "title": "Siege"
             }
           },
           {
@@ -286,8 +286,8 @@
   "active": "c5ef35b672e71eb1",
   "lastOpenFiles": [
     "Essences/Confluence/Alchemy.md",
-    "Essences/Confluence/Dominion.md",
     "Essences/Confluence/Devouring.md",
+    "Essences/Confluence/Dominion.md",
     "Essences/Confluence/Convergence.md",
     "Essences/Confluence/Bond.md",
     "Essences/Confluence/Ascendance.md",

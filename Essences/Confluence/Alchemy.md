@@ -11,10 +11,9 @@ Alchemy forms when knowledge, mutable substance, and deliberate alteration inter
 |   |   |
 |---|---|
 |Adept + Venom + Water|Knowledge + Venom + Glass|
-|Adept + Blood + Water|Magic + Venom + Flesh|
+|Adept + Blood + Water|Adept + Magic + Glass|
 |Glass + Water + Knowledge|Knowledge + Water + Magic|
 |Adept + Glass + Water|Knowledge + Flesh + Water|
-|Adept + Magic + Glass||
 
 Any triad that converts one resource or state into another, requires preparation or refinement and risks instability when rushed is prone to resolve into Alchemy. A triad resolves into Alchemy only if it contains Knowledge or Adept and at least one mutable substance Essence (Water, Glass, Flesh, Venom, Blood).
 

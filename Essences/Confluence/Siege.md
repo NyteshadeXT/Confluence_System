@@ -11,8 +11,7 @@ Siege reframes conflict as a test of time rather than force. It applies steady, 
 |---|---|
 |Stone + Iron + Force|Ruin + Earth + Order|
 |Stone + Ruin + Iron|Iron + Force + Earth|
-|Chain + Stone + Iron|Earth + Order + Iron|
-|Stone + Order + Force||
+|Stone + Order + Force|Earth + Order + Iron|
 
 Any triad that degrades rather than overwhelms, converts time into advantage, or makes defense unsustainable naturally resolves into Siege.
 
