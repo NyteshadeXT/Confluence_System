@@ -38,7 +38,7 @@ A triad resolves into Freedom only if it contains at least one movement Essence 
 
 ## RANK MILESTONES
 **Rank 3 — Fluid Reflexes** You gain a +1 bonus to Reflex defense.
-**Rank 5 — Unbound Spirit** Increase Dexterity or Wisdom by +1 (based on selection during Essence acquisition).
+**Rank 5 — Unbound Spirit** Increase Dexterity or Wisdom by +1.
 **Rank 7 — Unhindered Motion** You gain a +1 bonus to saving throws against immobilized or restrained effects.
 **Rank 9 — Elusive Form** You gain a +1 bonus to Will defense.
 

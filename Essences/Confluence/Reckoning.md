@@ -35,7 +35,7 @@ A triad resolves into Reckoning only if it contains **Echo or Omen**, and at lea
 
 ## RANK MILESTONES
 **Rank 3 — Unavoidable Memory** You gain a +1 bonus to Will defense.
-**Rank 5 — Measured Judgment** Increase Wisdom or Charisma by +1 (based on selection during Essence acquisition).
+**Rank 5 — Measured Judgment** Increase Wisdom or Charisma by +1.
 **Rank 7 — Patient Resolve** You gain a +1 bonus to saving throws.
 **Rank 9 — Inevitable Presence** You gain a +1 bonus to Fortitude defense.
 

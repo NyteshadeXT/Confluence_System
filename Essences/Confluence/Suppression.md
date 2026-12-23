@@ -36,7 +36,7 @@ A triad resolves into Suppression only if it contains at least one direct restri
 
 ## RANK MILESTONES
 **Rank 3 — Restrictive Presence** Gain +1 to Fortitude.
-**Rank 5 — Controlled Endurance** Increase Wisdom or Constitution by +1 (based on selection during Essence acquisition).
+**Rank 5 — Controlled Endurance** Increase Wisdom or Constitution by +1.
 **Rank 7 — Fatiguing Pressure** Gain +1 to attack rolls against slowed, immobilized, or restrained creatures.
 **Rank 9 — Exhaustive Engagement** Gain +1 to all defenses against creatures adjacent to you.
 

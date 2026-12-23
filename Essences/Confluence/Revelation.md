@@ -35,7 +35,7 @@ A triad resolves into Revelation only if it contains **Eye**, and at least one c
 
 ## RANK MILESTONES
 **Rank 3 — Clear Sight** You gain a +1 bonus to Will defense.
-**Rank 5 — Enlightened Mind** Increase Wisdom or Intelligence by ++1 (based on selection during Essence acquisition).
+**Rank 5 — Enlightened Mind** Increase Wisdom or Intelligence by +1.
 **Rank 7 — Steady Perception** You gain a +1 bonus to saving throws.
 **Rank 9 — Unclouded Awareness** You gain a +1 bonus to Reflex defense.
 

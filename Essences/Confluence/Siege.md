@@ -35,7 +35,7 @@ A triad resolves into Siege only if it contains at least one structural enduranc
 
 ## RANK MILESTONES
 **Rank 3 — Unyielding Frame** You gain a +1 bonus to Fortitude saving throws.
-**Rank 5 — Structural Resolve** Increase Constitution or Strength by +1 (based on selection during Essence acquisition).
+**Rank 5 — Structural Resolve** Increase Constitution or Strength by +1.
 **Rank 7 — Slow Pressure** You gain a +1 bonus to checks made to damage objects, barriers, or structures.
 **Rank 9 — Endurance Beyond Impulse** You gain a +1 bonus to saving throws against fear effects.
 

@@ -35,7 +35,7 @@ A triad resolves into Pursuit only if it contains **Hunt** or **Wolf** and at le
 
 ## RANK MILESTONES
 **Rank 3 — Focused Quarry** You gain a +1 bonus to Perception checks made to track a creature you have previously encountered within the last 24 hours.
-**Rank 5 — Predator’s Discipline** Increase Wisdom or Dexterity by +1 (based on selection during Essence acquisition).
+**Rank 5 — Predator’s Discipline** Increase Wisdom or Dexterity by +1.
 **Rank 7 — Sustained Presence** You gain a +1 bonus to saving throws against effects that would forcibly move you.
 **Rank 9 — Relentless Awareness** You gain a +1 bonus to initiative rolls.
 

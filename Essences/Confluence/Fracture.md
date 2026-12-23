@@ -34,7 +34,7 @@ A triad resolves into Fracture only if it contains **Glass or Ruin**, and at lea
 
 ## RANK MILESTONES
 **Rank 3 — Cracked Foundation** You gain a +1 bonus to Reflex defense.
-**Rank 5 — Weaponized Insight** Increase Intelligence or Strength by +1 (based on selection during Essence acquisition).
+**Rank 5 — Weaponized Insight** Increase Intelligence or Strength by +1.
 **Rank 7 — Unstable Footing** You gain a +1 bonus to saving throws against effects that would knock you prone.
 **Rank 9 — Cascading Force** You gain a +1 bonus to Fortitude defense.
 

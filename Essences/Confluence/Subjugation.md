@@ -37,7 +37,7 @@ Many Dungeons will react violently to its presence.
 
 ## RANK MILESTONES
 **Rank 3 — Hardened Will** You gain a +1 bonus to Will defense.
-**Rank 5 — Imposing Presence** Increase Charisma or Intelligence by +1 (based on selection during Essence acquisition).
+**Rank 5 — Imposing Presence** Increase Charisma or Intelligence by +1.
 **Rank 7 — Unyielding Authority** You gain a +1 bonus to saving throws against charm and fear effects.
 **Rank 9 — Absolute Bearing** You gain a +1 bonus to Fortitude defense.
 

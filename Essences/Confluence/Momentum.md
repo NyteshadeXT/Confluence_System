@@ -37,7 +37,7 @@ A triad resolves into Momentum only if it contains at least one motion Essence (
 
 ## RANK MILESTONES
 **Rank 3 — Driving Start** Gain +1 Initiative.
-**Rank 5 — Carried Force** Increase Dexterity or Strength by +1 (based on selection during Essence acquisition).
+**Rank 5 — Carried Force** Increase Dexterity or Strength by +1.
 **Rank 7 — Sustained Pressure** Gain +1 to attack rolls against a creature you have hit on your previous turn.
 **Rank 9 — Relentless Advance** If you moved 4 or more squares on your turn, gain +1 to attack rolls until the end of that turn.
 

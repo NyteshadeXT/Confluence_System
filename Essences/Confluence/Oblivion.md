@@ -36,7 +36,7 @@ Many Dungeons will seek to actively exterminate bearers of this Confluence.
 
 ## ESSENCE MASTERY MILESTONES
 **Rank 3 — Final Strike** Gain +1 to damage rolls against bloodied creatures.
-**Rank 5 — Cold Resolve** Increase Intelligence or Constitution by +1 (based on selection during Essence acquisition).
+**Rank 5 — Cold Resolve** Increase Intelligence or Constitution by +1.
 **Rank 7 — Unyielding End** Gain +1 to attack rolls against bloodied creatures.
 **Rank 9 — Denial of Recovery** Creatures you hit cannot regain HP until the start of your next turn.
 

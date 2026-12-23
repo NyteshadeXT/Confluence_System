@@ -41,7 +41,7 @@ A triad resolves into Ascendance only if it contains at least one elevation Esse
 
 ## ESSENCE MASTERY MILESTONES
 **Rank 3 — Elevated Reaction** Gain +1 Initiative.
-**Rank 5 — Transcendent Form** Increase Charisma or Strength by +1 (based on selection during Essence acquisition).
+**Rank 5 — Transcendent Form** Increase Charisma or Strength by +1.
 **Rank 7 — Above Limitation** Gain +1 to saving throws against slowed, immobilized, or restrained effects.
 **Rank 9 — Overwhelming Presence** Gain +1 to attack rolls against bloodied creatures or creatures that are granting combat advantage.
 

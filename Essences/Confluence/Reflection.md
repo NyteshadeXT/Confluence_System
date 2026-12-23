@@ -35,7 +35,7 @@ A triad resolves into Reflection only if it contains **Mirror or Eye**, and at l
 
 ## RANK MILESTONES
 **Rank 3 — Composed Awareness** You gain a +1 bonus to Will saving throws.
-**Rank 5 — Measured Mind** Increase Wisdom or Intelligence by +1 (based on selection during Essence acquisition).
+**Rank 5 — Measured Mind** Increase Wisdom or Intelligence by +1.
 **Rank 7 — Unshaken Poise** You gain a +1 bonus to saving throws against forced movement.
 **Rank 9 — Perfect Timing** You gain a +1 bonus to initiative rolls when you are not surprised.
 

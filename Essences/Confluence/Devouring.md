@@ -38,7 +38,7 @@ Any triad that feeds upon its own success, lacks an internal stopping condition 
 
 ## RANK MILESTONES
 **Rank 3 — Ravenous Assault** Gain +1 to damage rolls against bloodied creatures.
-**Rank 5 — Growing Hunger** Increase Strength or Constitution by +1 (based on selection during Essence acquisition).
+**Rank 5 — Growing Hunger** Increase Strength or Constitution by +1.
 **Rank 7 — Escalating Pressure** Gain +1 to attack rolls against bloodied creatures.
 **Rank 9 — Predatory Momentum** When you reduce a creature to 0 HP, gain +1 to attack rolls until the end of your next turn.
 

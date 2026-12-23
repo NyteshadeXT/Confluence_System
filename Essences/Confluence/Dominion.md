@@ -34,7 +34,7 @@ Any triad that defines space as _owned, e_nforces behavior through presence and 
 
 ## RANK MILESTONES
 **Rank 3 — Established Presence** Gain +1 to Fortitude.
-**Rank 5 — Imposing Form** Increase Constitution or Strength by +1 (based on selection during Essence acquisition).
+**Rank 5 — Imposing Form** Increase Constitution or Strength by +1.
 **Rank 7 — Unyielding Ground** Gain +1 to AC while you did not move more than 1 square on your previous turn.
 **Rank 9 — Authority of Presence** Gain +1 to attack rolls against creatures adjacent to you.
 

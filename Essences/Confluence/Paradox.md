@@ -35,7 +35,7 @@ A triad resolves into Paradox only if it contains two opposing conceptual Essenc
 
 ## RANK MILESTONES
 **Rank 3 — Tension Awareness** Gain +1 to Reflex.
-**Rank 5 — Sharpened Contradiction** Increase Charisma or Intelligence by +1 (based on selection during Essence acquisition).
+**Rank 5 — Sharpened Contradiction** Increase Charisma or Intelligence by +1.
 **Rank 7 — Edge of Imbalance** Gain +1 to attack rolls while bloodied.
 **Rank 9 — Reinforced Opposition** Gain +1 to all defenses while not bloodied.
 
