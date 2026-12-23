@@ -12,14 +12,11 @@ All essence combinations resulting in the Ascendance Essence are considered forb
 |   |   |
 |---|---|
 |Wing + Light + Force|Wing + Star + Force|
-|Sun + Wing + Oath|Star + Zeal + Light|
+||Star + Zeal + Light|Moon + Light + Force|
 |Light + Oath + Force|Light + Oath + Zeal|
-|Sun + Oath + Force|Star + Rune + Light|
-|Light + Pure + Wing|Star + Crystal + Force|
-|Light + Rune + Wing|Moon + Light + Force|
+|Sun + Oath + Force|Star + Crystal + Force|
 |Crystal + Zeal + Star|Wing + Might + Zeal|
-|Wing + Magic + Light|Zeal + Omen + Force|
-|Force + Zeal + Pure||
+|Wing + Magic + Light||
 
 A triad resolves into Ascendance only if it contains at least one elevation Essence (Wing, Light, Star, or Sun) and one expression Essence (Force, Zeal, Might, or Magic), and expresses identity through expansion rather than control, consumption, or negation.
 

@@ -13,7 +13,7 @@ Equilibrium defines power as the ability to maintain balance in the presence of 
 
 Any triad that contains opposing or contradictory impulses, seeks stability without dominance and responds to excess with correction rather than punishment naturally resolves into Equilibrium.
 
-A triad resolves into Equilibrium only if it contains Balance, and at least one stabilizing Essence (Order, Shield, Stone). If excess is punished rather than corrected, it resolves into Reflection or Reckoning. If dominance is imposed, it resolves into Dominion.
+A triad resolves into Equilibrium only if it contains Balance and either a stabilizing Essence (Order, Shield, Stone) or two conceptually opposing Essences. The combination must seek stability without dominance and respond to excess through correction rather than punishment.
 
 **Durability** Equilibrium favors steady resilience.
 ·         **Iron Tier:** +2 HP per Essence Rank

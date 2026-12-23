@@ -18,7 +18,7 @@ Freedom defines power as the ability to move without obligation. It prioritizes 
 
 Any triad that enables movement without pursuit, values disengagement and autonomy and avoids escalation or follow-through resolves into **Freedom**.
 
-A triad resolves into Freedom only if it contains at least one movement Essence (Wind, Swift, Wing) and avoids pressure-oriented Essences like Hunt or Momentum. If movement reinforces engagement, it resolves into Pursuit. If movement escalates action chains, it resolves into Momentum.
+A triad resolves into Freedom only if it contains at least one movement Essence (Air, Wind, Swift, Wing) and avoids pressure-oriented Essences like Hunt or Momentum. If movement reinforces engagement, it resolves into Pursuit. If movement escalates action chains, it resolves into Momentum.
 
 **Durability** Freedom does not emphasize endurance.
 ·         **Iron Tier:** +1 HP per Essence Rank

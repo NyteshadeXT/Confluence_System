@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Confluence/Suppression.md",
+                "file": "Essences/Confluence/Freedom.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Suppression"
+              "title": "Freedom"
             }
           },
           {
@@ -285,6 +285,10 @@
   },
   "active": "c5ef35b672e71eb1",
   "lastOpenFiles": [
+    "Essences/Confluence/Equilibrium.md",
+    "Essences/Confluence/Freedom.md",
+    "Essences/Confluence/Ascendance.md",
+    "Essences/Confluence/Suppression.md",
     "Essences/Confluence/Subjugation.md",
     "Essences/Confluence/Siege.md",
     "Essences/Confluence/Revelation.md",
@@ -294,12 +298,9 @@
     "Essences/Confluence/Paradox.md",
     "Essences/Confluence/Oblivion.md",
     "Essences/Confluence/Momentum.md",
-    "Essences/Confluence/Freedom.md",
     "Essences/Confluence/Fracture.md",
-    "Essences/Confluence/Equilibrium.md",
     "Essences/Confluence/Dominion.md",
     "Essences/Confluence/Devouring.md",
-    "Essences/Confluence/Ascendance.md",
     "Essence Powers/Potential New Powers.md",
     "Essences/Rare/Cosmic & Celestial Forces/Void.md",
     "Essences/Rare/Malice & Spiritual Corruption/Malign.md",
@@ -310,7 +311,6 @@
     "Essences/Confluence/Assimilation.md",
     "Essences/Confluence/Ambush.md",
     "Essences/Confluence/Alchemy.md",
-    "Essence Powers/C/Command.md",
     "zz-attachments/essence-tail.png",
     "zz-attachments/essence-horn.png",
     "zz-attachments/essence-fang.png",
