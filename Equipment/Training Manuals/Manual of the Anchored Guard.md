@@ -28,7 +28,7 @@ views:
 > [!metadata]
 > **Training Manual** • **??? gp**
 
-*Learn how to brace a heavy shield, receive a blow without losing your footing, and recover your guard afterward.*
+*This weathered tome contains far more than ink and parchment. As you read its pages, the practiced movements of countless guardians, sentinels, and shield bearers flow through your mind. You instinctively learn how to brace a heavy shield, receive a blow without losing your footing, and recover your guard afterward. Every block, brace, and measured step becomes second nature, transforming your shield into an extension of your will. When the final page is turned, the knowledge settles into your memory, granting proficiency with heavy shields forever.*
 
 > [!power|consumable]-
 > **10 minutes**

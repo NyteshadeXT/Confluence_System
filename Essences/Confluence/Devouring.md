@@ -15,8 +15,8 @@ Devouring manifests when self-reinforcing need, growth without restraint, and di
 |---|---|
 |Hunger + Growth + Force|Hunger + Might + Life|
 |Hunger + Blood + Growth|Entropy + Hunger + Might|
-|Hunger + Flesh + Momentum|Hunger + Force + Flesh|
-|Hunger + Blood + Might|Entropy + Hunger + Growth|
+|Entropy + Hunger + Growth|Hunger + Force + Flesh|
+|Hunger + Blood + Might|
 
 Any triad that feeds upon its own success, lacks an internal stopping condition and converts consumption directly into escalation is likely to resolve into Devouring, whether intended or not.
 

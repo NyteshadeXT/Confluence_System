@@ -14,7 +14,7 @@ essences:
 # `VIEW[{alias}][text]`
 Attack ✦ Signature Strike  
 
-**ENCOUNTER DIVINE CHARM IMPLEMENT**
+**Encounter Divine Charm Implement**
 
 **Eligible Essences:** Order, Oath, Chain, Sound, Rune, Revelation, Dominion  
 
@@ -33,7 +33,7 @@ Your word carries divine authority that cannot be ignored.
 > - Wisdom vs. Will
 
 > [!Hit|background-color-green]
-> - The target is dazed until the end of your next turn.You choose one:
+> - The target is dazed until the end of your next turn. You choose one:
 > 	- The target falls prone.
 > 	- You slide the target up to 3 squares.
 
@@ -44,9 +44,9 @@ Your word carries divine authority that cannot be ignored.
 >> [!info] ### RANK EXPRESSIONS (IRON TIER)
 >> - **Rank 3 — Sovereign Rebuke** You may slide the target up to 5 squares instead.
 >> - **Rank 6 — Crushing Authority** If the target is bloodied, it is also weakened until the end of your next turn.
->> - **Rank 9 — Absolute Word** If the target fails its first saving throw against the dazed condition, it is stunned until the end of your next turn.
+>> - **Rank 9 — Absolute Word** If the target is already dazed when you hit it with this power, it is stunned until the end of your next turn instead.
 >
 >> [!note] ### TIER EXPRESSIONS
 >> - **Bronze / Paragon:** The dazed condition becomes (save ends).
 >> - **Silver / Epic:** On hit, the target is stunned until the end of your next turn instead of dazed.
->> - **Gold / Post-Epic (Optional):** The target is dominated until the end of your next turn (save ends at end of turn).
+>> - **Gold / Post-Epic (Optional):** The target is controlled until the end of your next turn (save ends at end of turn).

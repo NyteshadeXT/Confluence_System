@@ -6,7 +6,7 @@ essences:
 - Steel
 - Might
 - Bear
-- Resulute
+- Resolute
 - Zeal
 ---
 
@@ -45,5 +45,5 @@ You commit to a single, devastating blow, shattering defenses through sheer forc
 >
 >> [!note] ### TIER EXPRESSIONS
 >> - **Bronze / Paragon:** Damage becomes 5[W] + ability modifier.
->> - **Silver / Epic:** Dam If the target is marked by you, increase damage by your Wisdom modifier.
+>> - **Silver / Epic:** If the target is marked by you, increase damage by your Wisdom modifier.
 >> - **Gold / Post-Epic (Optional):** On a hit, the target grants combat advantage until the end of your next turn.

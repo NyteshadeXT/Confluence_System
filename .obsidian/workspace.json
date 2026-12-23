@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rules/Skills Reference.md",
-                "mode": "preview",
+                "file": "Essences/Confluence/Devouring.md",
+                "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Skills Reference"
+              "title": "Devouring"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Essences/Uncommon/Conceptual Refinement/Gathering.md",
-                "mode": "source",
+                "file": "Equipment/Weapons/Battleaxe (Dungeon-Born).md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Gathering"
+              "title": "Battleaxe (Dungeon-Born)"
             }
           },
           {
@@ -285,32 +285,32 @@
   },
   "active": "c5ef35b672e71eb1",
   "lastOpenFiles": [
-    "Rules/Conditions.md",
-    "Rules/Skills Reference.md",
-    "Rules/Concealment.md",
-    "Rules/Rules for Dungeons.md",
-    "Rules/Vision and Light.md",
-    "Rules/Important Charts.md",
-    "Rules/Crafting.md",
-    "Equipment/Training Manuals/Treatise of the Hearth.md",
-    "Equipment/Training Manuals/Treatise of the Faceted Gem.md",
-    "Equipment/Training Manuals/Treatise of the Crucible.md",
-    "Equipment/Training Manuals/Treatise of Hide and Stitch.md",
-    "Equipment/Training Manuals/Treatise of Grain and Bow.md",
-    "Equipment/Training Manuals/Treatise of Bound Resonance.md",
-    "Equipment/Training Manuals/Manual of the Woodsman.md",
-    "Equipment/Training Manuals/Treatise of Thread and Loom.md",
-    "Equipment/Training Manuals/Treatise of the Perfect Sigil.md",
-    "Equipment/Training Manuals/Treatise of the Articulated Gear.md",
-    "Equipment/Training Manuals/Treatise of Hammer and Anvil.md",
-    "Equipment/Training Manuals/Codex of the Unseen Pattern.md",
-    "Equipment/Training Manuals/Codex of the Gentle Rein.md",
-    "Equipment/Training Manuals/Codex of the Convincing Guise.md",
-    "Equipment/Training Manuals/Codex of Forgotten Tongues.md",
-    "Equipment/Training Manuals/Manual of Long Reach.md",
-    "Equipment/Training Manuals/Manual of the Dancing Blade.md",
-    "Equipment/Training Manuals/Manual of the Archers Measure.md",
-    "Equipment/Training Manuals/Manual of the Whirling Chain.md",
+    "Essences/Confluence/Alchemy.md",
+    "Essences/Confluence/Dominion.md",
+    "Essences/Confluence/Devouring.md",
+    "Essences/Confluence/Convergence.md",
+    "Essences/Confluence/Bond.md",
+    "Essences/Confluence/Ascendance.md",
+    "Essences/Confluence/Ambush.md",
+    "Essence Powers/C/Command.md",
+    "Essence Powers/C/Cleave.md",
+    "Essence Powers/C/Comeback_Strike.md",
+    "Essence Powers/B/Brute_Strike.md",
+    "Essence Powers/C/Chill_Wind.md",
+    "Equipment/Weapons/Battleaxe (Dungeon-Born).md",
+    "Essences/Uncommon/Conceptual Refinement/Gathering.md",
+    "Essences/Common/Physical Prowess & Tactics/Hunt.md",
+    "Essences/Common/Physical Prowess & Tactics/Might.md",
+    "Equipment/Training Manuals/Manual of the Anchored Guard.md",
+    "Equipment/Training Manuals/Manual of the Bulwark.md",
+    "Equipment/Training Manuals/Manual of the Turning Guard.md",
+    "Equipment/Training Manuals/Manual of the Iron Wall.md",
+    "Equipment/Training Manuals/Manual of the Hidebound.md",
+    "Equipment/Training Manuals/Manual of the Living Weapon.md",
+    "Equipment/Training Manuals/Manual of the Piercing Edge.md",
+    "Equipment/Training Manuals/Manual of the Relentless Thrust.md",
+    "Equipment/Training Manuals/Manual of the Scaled Guard.md",
+    "Equipment/Training Manuals/Manual of the Sweeping Blade.md",
     "zz-attachments/essence-tail.png",
     "zz-attachments/essence-horn.png",
     "zz-attachments/essence-fang.png",
