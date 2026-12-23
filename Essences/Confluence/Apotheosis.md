@@ -9,11 +9,11 @@ Apotheosis defines power as the right to rise above all constraint. It seeks god
 
 |   |   |
 |---|---|
-|Dominion, Order, Oath||
+|||
 
 Any triad that elevates self above consequence, rejects external authority and claims supremacy without responsibility risks resolving into **Apotheosis**.
 
-A triad resolves into Apotheosis only if it contains a self-elevating Essence (Ascendance, Growth, Zeal, Will-aligned) and an authority or domination Essence (Dominion, Order, Oath bent inward). If transcendence rejects domination, it resolves into Ascendance. If authority governs territory rather than self, it resolves into Dominion.
+A triad resolves into Apotheosis only if it contains a self-elevating Essence (Growth, Zeal, Will-aligned) and an authority or domination Essence (Order, Oath bent inward). If transcendence rejects domination, it resolves into Ascendance. If authority governs territory rather than self, it resolves into Dominion.
 
 Apotheosis is not merely powerful. It is self-exalting.
 

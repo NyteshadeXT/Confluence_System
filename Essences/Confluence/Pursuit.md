@@ -10,9 +10,8 @@ Pursuit defines conflict as something that cannot be escaped. It transforms awar
 |   |   |
 |---|---|
 |Hunt + Wolf + Swift|Hunt + Wind + Eye|
-|Wolf + Momentum + Hunt|Hunt + Chain + Wind|
+|Hunt + Snake + Swift|Hunt + Chain + Wind|
 |Dog + Hunt + Swift|Eye + Hunt + Wind|
-|Hunt + Snake + Swift|Wolf + Hunt + Momentum|
 
 Any triad that prevents escape over time, converts awareness into pressure and rewards continued engagement naturally resolves into **Pursuit**.
 

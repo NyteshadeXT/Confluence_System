@@ -9,9 +9,8 @@ Fracture weakens systems until collapse becomes self-propagating. It undermines 
 
 |   |   |
 |---|---|
-|Ruin + Glass + Force|Glass + Momentum + Ruin|
+|Ruin + Glass + Force|Glass + Ruin + Order|
 |Ruin + Knowledge + Force|Ruin + Force + Balance|
-|Glass + Ruin + Order||
 
 Any triad that causes cascading failure, weakens integrity faster than repair and turns damage into spread tends to resolve into **Fracture**.
 

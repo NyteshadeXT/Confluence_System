@@ -11,7 +11,6 @@ All essence combinations resulting in the Subjugation Essence are considered for
 
 |   |   |
 |---|---|
-|Oath + Structure + Power|Oath + Dominion + Force|
 |Oath + Order + Force|Oath + Rune + Force|
 
 Any triad that removes agency as a function of power, enforces obedience without consent, or treats will as a resource to be spent naturally risks resolving into Subjugation.
